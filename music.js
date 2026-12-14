@@ -5,7 +5,10 @@
 (() => {
   const MUSIC = [
     { id: "K4Fk9Clc12w", title: "Shotput (slowed + reverb)", artist: "Still Woozy" },
-    { id: "hb24kZ0fiEA", title: "Flight's Booked", artist: "Drake", start: 55 },
+    { id: "d06dtkI_id4", title: "Flight's Booked (slowed + reverb)", artist: "Drake" },
+    { id: "mbXvhmGwumw", title: "Tally", artist: "Twenty One Pilots" },
+    { id: "dqt8Z1k0oWQ", title: "Can't Feel My Face", artist: "The Weeknd" },
+    { id: "UwBhmeq8NlM", title: "Helium", artist: "Glass Animals" },
     { id: "1_w9ZtbHj_E", title: "Link Up", artist: "Don Toliver" },
     { id: "nfJReXaXkTY", title: "Passionfruit (slowed + reverb)", artist: "Drake", start: 72 },
     { id: "wTPWI3qkx5c", title: "Heat Waves (8D slowed)", artist: "Glass Animals" },
