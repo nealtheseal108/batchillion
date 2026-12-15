@@ -7,6 +7,11 @@ What it does, given today's date in America/New_York:
      round; 2-3 "star" one-in-a-batchillions (the single fewest is a high-playing-time player, fame 1.10+); no
      player is the one in a batchillion twice on one sheet; no two questions of the same kind; at most one
      question per game and two per tournament. Tiers use tools/sheetlib.py (the same rules as the game).
+     Questions about last season ("basis": "last") and both seasons added together ("both") are tiered, tie-broken and
+     capped with that basis's own points played and pt_fame (candidates.json "bases"); their prompts carry that cap
+     ("cap") and the season wording ("season") so the game's own tier rules agree. A sheet mixes them in: at most 3
+     last-season and 2 combined questions, so at least 2 are about this season (once this season's questions run low,
+     up to 5 last-season ones), and this season's newest games come first.
   3. It appends "Stat sheet <next numeral>" (id stats<N>, unlock today) to window.ROUNDS, retires every older
      stat sheet (retired: they still score and keep their leaderboards), refreshes
      window.PT_CAP and bumps the asset version in index.html.
@@ -53,8 +58,21 @@ PER_PLAYER = ('to', 'from', 'goalfrom', 'tour-to', 'tour-from', 'oline-from', 'o
 
 def kind(c):
     """Two questions of the same kind about the same game, tournament or season stat only differ by a threshold
-    ("3+ points in the Duke scrim" vs "5+ points in the Duke scrim"), so once one is used the rest count as used."""
-    return (base(c), c['id'] if c['concept'] in PER_PLAYER else c['game'] or c['tour'] or '')
+    ("3+ points in the Duke scrim" vs "5+ points in the Duke scrim"), so once one is used the rest count as used.
+    Last season's and the combined questions are their own kinds ("5+ goals last season" is new after "2+ goals")."""
+    return (base(c), c['id'] if c['concept'] in PER_PLAYER else c['game'] or c['tour'] or '') + ((c['basis'],) if c.get('basis') else ())
+
+
+MIX = {'last': 3, 'both': 2}   # most questions per sheet from last season / both seasons combined
+MIX_LOOSE = {'last': 5, 'both': 2}   # once this season's non-star questions run out: still 2+ not from last season alone
+
+
+def basis_of(pool, c):
+    """(points played, pt_fame, season wording or None) that question c is tiered with."""
+    b = c.get('basis')
+    if not b: return pool['points'], pool['pt_fame'], None
+    B = pool['bases'][b]
+    return B['points'], B['pt_fame'], B['season']
 
 
 def base(c):
@@ -71,43 +89,52 @@ def build(day, js, pool):
     used_ids = {m.group(1) for m in PROMPT.finditer(js)}
     used_text = {m.group(3) for m in PROMPT.finditer(js)}
     used_kinds = {kind(c) for c in pool['candidates'] if slug(c['id']) in used_ids or c['text'] in used_text}
-    pp, ptf = pool['points'], pool['pt_fame']
     cands = []
     for c in pool['candidates']:
         n = len(c['values'])
         if not (LO <= n <= HI) or kind(c) in used_kinds or 'scored' in c['text']: continue
+        pp, ptf, season = basis_of(pool, c)
         tm, ob = S.tier_question(c['values'], c['ratio'], pp, ptf)
         kr = [p for p, t in tm.items() if t == 'krillion']
         best = max(S.TP[t] for t in tm.values())
-        cands.append({**c, 'tm': tm, 'ob': ob, 'n': n, 'kr': kr[0] if kr else None, 'star': bool(kr) and ptf.get(kr[0], 0) >= STAR_FAME, 'best': best})
+        cap = {p: S.cap_for(p, ptf) for p in c['values']} if season else None
+        cands.append({**c, 'tm': tm, 'ob': ob, 'n': n, 'kr': kr[0] if kr else None, 'star': bool(kr) and ptf.get(kr[0], 0) >= STAR_FAME, 'best': best,
+                      'cap': cap, 'season': season})
     stars = [c for c in cands if c['star']]
     others = [c for c in cands if not c['star'] and c['best'] >= 85]
     if len(stars) < 2:
         raise NoSheet(f'no sheet for {day}: only {len(stars)} unused star questions left (need 2). Run tools/refresh_candidates.py with new stats.')
     rng = random.Random(day)
     found = []
-    for attempt in range(4000):
-        k = 2 if attempt < 3000 else 3   # spend stars slowly: 2 a day unless only 3 makes a sheet
-        key = lambda c: abs(c['n'] - AIM) / 2 + (0 if c['best'] == 100 else 3) + rng.random() * 6 - (4 if c['concept'] in NEW_KINDS else 0)   # near 13 answers, a single fewest, some variety, Neal's Nov 7 kinds first
-        pick = []
-        def fits(c):
-            if any(base(c) == base(p) for p in pick): return False
-            if c['game'] and any(c['game'] == p['game'] for p in pick): return False
-            if c['tour'] and sum(1 for p in pick if p['tour'] == c['tour']) >= 2: return False
-            if c['kr'] and any(c['kr'] == p['kr'] for p in pick): return False
-            return True
-        for c in sorted(stars, key=key):
-            if len(pick) == k: break
-            if fits(c): pick.append(c)
-        if len(pick) < 2: continue
-        for c in sorted(others, key=key):
-            if len(pick) == 7: break
-            if fits(c): pick.append(c)
-        if len(pick) < 7 or not (2 <= sum(p['star'] for p in pick) <= 3): continue
-        mx = S.distinct_max([p['tm'] for p in pick])
-        if mx < MIN_MAX: continue
-        found.append((sum(abs(p['n'] - AIM) for p in pick) + rng.random(), mx, pick))
-        if len(found) >= 40: break
+    # Try in order, and stop at the first phase that makes a sheet: the season mix (MIX) with 2 stars, then 3; the looser
+    # mix (MIX_LOOSE); then no mix. Spend stars slowly: 2 a day unless only 3 makes a sheet.
+    for mix, k in ((MIX, 2), (MIX, 3), (MIX_LOOSE, 2), (MIX_LOOSE, 3), (None, 2), (None, 3)):
+        for attempt in range(1500):
+            key = lambda c: (abs(c['n'] - AIM) / 2 + (0 if c['best'] == 100 else 3) + rng.random() * 6 - (4 if c['concept'] in NEW_KINDS else 0)   # near 13 answers, a single fewest, some variety, Neal's Nov 7 kinds first
+                             - (5 if c.get('recent') else 0))   # Neal (12/14): include the most recent results
+            pick = []
+            def fits(c):
+                if any(base(c) == base(p) for p in pick): return False
+                if mix and c.get('basis') and sum(1 for p in pick if p.get('basis') == c['basis']) >= mix[c['basis']]: return False
+                if c['game'] and any(c['game'] == p['game'] for p in pick): return False
+                if c['tour'] and sum(1 for p in pick if p['tour'] == c['tour']) >= 2: return False
+                if c['kr'] and any(c['kr'] == p['kr'] for p in pick): return False
+                return True
+            # stars are plentiful and this season's other questions are not, so a mixed sheet takes its stars from this
+            # season first, then from the combined ones
+            for c in sorted(stars, key=(lambda c: (('', 'both', 'last').index(c.get('basis', '')), key(c))) if mix else key):
+                if len(pick) == k: break
+                if fits(c): pick.append(c)
+            if len(pick) < 2: continue
+            for c in sorted(others, key=key):
+                if len(pick) == 7: break
+                if fits(c): pick.append(c)
+            if len(pick) < 7 or not (2 <= sum(p['star'] for p in pick) <= 3): continue
+            mx = S.distinct_max([p['tm'] for p in pick])
+            if mx < MIN_MAX: continue
+            found.append((sum(abs(p['n'] - AIM) for p in pick) + rng.random(), mx, pick))
+            if len(found) >= 40: break
+        if found: break
     if not found:
         raise NoSheet(f'no sheet for {day}: {len(cands)} unused questions with {LO}-{HI} answers ({len(stars)} star) could not make a sheet '
                          f'that reaches {MIN_MAX} yards under the rules. Run tools/refresh_candidates.py with new stats.')
@@ -118,7 +145,8 @@ def build(day, js, pool):
     y, m, d = (int(x) for x in day.split('-'))
     unlock = f'{y}-{m}-{d}'
     sheet = {'id': f'stats{n}', 'title': f'Stat sheet {roman(n)}', 'unlock': unlock, 'max': mx, 'prompts': pick}
-    lines = [S.prompt_js(slug(p['id']), p['short'], p['text'], p['tm'], p['ob'], p['values'], p['ratio'], p.get('parts'), p.get('nf', '')) for p in pick]
+    lines = [S.prompt_js(slug(p['id']), p['short'], p['text'], p['tm'], p['ob'], p['values'], p['ratio'], p.get('parts'), p.get('nf', ''), p['cap'], p['season'])
+             for p in pick]
     block = f'  {{ id: "{sheet["id"]}", title: "{sheet["title"]}", unlock: "{unlock}", prompts: [\n' + ',\n'.join(lines) + ',\n    ] },'
     return sheet, block
 

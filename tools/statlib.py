@@ -1,10 +1,17 @@
-"""Batchillion stat-question library: reads the BatCH season stats CSV and builds every candidate stat-sheet
+"""Batchillion stat-question library: reads the BatCH season stats CSVs and builds every candidate stat-sheet
 question (per game, per tournament, passer/receiver links, line splits, score situations, season ratios and
-counts). Standard library only. Used by refresh_candidates.py on Neal's Mac; the CSV itself is never committed.
+counts). Standard library only. Used by refresh_candidates.py on Neal's Mac; the CSVs themselves are never committed.
 
 A candidate is (short, text, {player: value}, is_ratio, concept, game, tour). Ratio questions are ranked with
 points played (sheetlib.prior); everything else ranks by the raw value (more = more obvious).
 Keys of questions already used on sheets V-VIII are kept exactly as they were (stat_lib4), so they count as used.
+
+Seasons (Neal, 12/14: "mix in questions regarding last year as well and you can like combined shit too"):
+  cur   this season (2026-27), keys and wording exactly as before ("this season")
+  last  last season (2025-26), keys start "ls-", every question says "last season" and dates carry the year
+  both  both seasons added together, keys start "both-", season-wide questions only (no per-game/tournament)
+Names are mapped to the game's roster names (roster.js) when a CSV is read, with each season's own map, because
+the stat keeper used different short names each year ("Michael" was Michael Hopfinger in 2025-26, Michael Sun now).
 """
 import csv, collections
 
@@ -13,27 +20,66 @@ ok = lambda n: bool(n) and n != 'Anonymous'
 MAP = {'Aashay': 'Aashay Rathi', 'Andrew C': 'Andrew Carneiro', 'Ben H': 'Ben Horton', 'Carson': 'Carson Jewell', 'Centurio': 'Centurion',
        'Dylan': 'Dylan Edwards', 'Eli C': 'Eli Card', 'Ethan B': 'Ethan Berson', 'Jack': 'Jack Herring', 'Luke S': 'Luke Sellers', 'Neal P': 'Neal',
        'Noah G': 'Noah Goldblatt', 'Matthew': 'Matthew Bain', 'Michael': 'Michael Sun', 'Noah N': 'Noah Biggers'}
-full = lambda n: MAP.get(n, n)
+# 2025-26 stat-keeper names -> roster.js names. Checked against the USA Ultimate 2025-26 North Carolina-B roster
+# (~/Downloads/north-carolina-b-usau-rosters.json): Brian Chen, Michael Hopfinger, Matthew Bain, Isaac Ho, Joshua Lo,
+# Jeremy Ferraro, Ethan Berson, Caleb Promislow, Adam Eligator and Andrew Carneiro are on it (its "Andrew Hanson" has no
+# roster.js entry and looks like Parker Hanson, who is in the stats as "Parker"). Inferred, not on that roster: "Noah"
+# (Barebones Oct 2025 only) = Noah Judd, the one Noah who had started university by then; "Neal K"/"Neil k" = Neil K
+# (Neil Khot: "Neal K" and "Neil K" are never on the field together, and Neal Parekh is "Neal"). "Kyle" and "Landon"
+# (Bankrun Sept 2025 only) are not in roster.js; they stay as first names, which the game accepts as stats-only names.
+MAP_2526 = {'Aashay': 'Aashay Rathi', 'Adam': 'Adam Eligator', 'Aidan': 'Aidan Menickelli', 'Andrew': 'Andrew Carneiro', 'Brian': 'Brian Chen',
+            'Caleb': 'Caleb Promislow', 'Centurio': 'Centurion', 'Dylan E': 'Dylan Edwards', 'Ethan': 'Ethan Berson', 'Isaac': 'Isaac Ho',
+            'Jeremy': 'Jeremy F', 'Josh': 'Josh Lo', 'Matthew': 'Matthew Bain', 'Michael': 'Michael Hopfinger', 'Neal K': 'Neil Khot',
+            'Neil K': 'Neil Khot', 'Neil k': 'Neil Khot', 'Noah': 'Noah Judd'}
+full = lambda n: n   # names are mapped when the CSV is read (read())
 on = lambda o: 'App State' if o in ('App st', 'App St', 'App') else o
 SLUG = lambda s: ''.join(c for c in s.lower() if c.isalnum())
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'June', 'July', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec']
+SEASONS = {
+    'cur': {'map': MAP, 'phrase': 'this season', 'tour_names': {}, 'opp_names': {},
+            'tours': {'Bankrun': 'the Bankrun tournament (Sept 19-20)', 'Barebones': 'the Barebones tournament (Oct 3-4)',
+                      'Feasterns': 'the Feasterns tournament (Oct 16-18)', 'Hucksgiving': 'the Davidson Hucksgiving tournament (Nov 15)'},
+            # games newer than the last refresh (Hucksgiving, the Darkside scrim): daily_sheet.py picks these first
+            'recent_from': '2026-11-06'},
+    'last': {'map': MAP_2526, 'phrase': 'last season (2025-26)', 'tag': 'last season', 'prefix': 'ls-',
+             'tour_names': {'': 'Scrim', 'Bank Run': 'Bankrun', 'Bare Bones': 'Barebones', 'Kickoff': 'Carolina Kickoff',
+                            'Commonwealth': 'Commonwealth Cup', 'Needle': 'Needle in a Ho-Stack'},
+             'opp_names': {'GA Southern': 'Georgia Southern', 'Crown Royale': 'Crown Royal', 'Cedarvile': 'Cedarville',
+                           'GA Tech': 'Georgia Tech', 'Maryland (B)': 'Maryland B', 'UMiami (FL)': 'Miami (FL)', 'Wake': 'Wake Forest',
+                           'Georgia st': 'Georgia State', 'App': 'App State', 'App Round 2': 'App State', 'Six Pack': 'Sixpack'}},
+    'both': {'phrase': 'last season and this season combined (2025-26 + 2026-27)', 'tag': 'both seasons', 'prefix': 'both-'},
+}
 # Kinds that are too basic for a daily sheet (Neal, 11/7): played at a tournament, played in a game with no
 # threshold, threw an assist / caught a goal season-wide, season "played N points" filler.
-BANNED = {'tp-Bankrun', 'tp-Barebones', 'tp-Feasterns', 'ast1', 'usc-played', 'pts-season',
+BANNED = {'tp-Bankrun', 'tp-Barebones', 'tp-Feasterns', 'tp-Hucksgiving', 'ast1', 'usc-played', 'pts-season',
           'c2t', 't2c'}   # catches vs completions (Neal, 11/8): every cutter catches more than they complete; only pickup handlers don't
-BANNED_PREFIX = ('g-',)
+BANNED_PREFIX = ('g-', 'tp-')
 
 
 def banned(key):
     return key in BANNED or key.startswith(BANNED_PREFIX)
 
 
-def load(path):
+def read(path, season='cur'):
+    """The CSV's rows with every player name mapped to its roster name (and last season's tournament and
+    opponent names spelled the way this season's are)."""
+    cfg = SEASONS[season]; m = cfg['map']
     rows = list(csv.DictReader(open(path, encoding='utf-8-sig')))
+    for x in rows:
+        for c in x:
+            if c and (c.startswith('Player ') or c in ('Passer', 'Receiver', 'Defender')) and g(x, c): x[c] = m.get(g(x, c), g(x, c))
+        if 'Tournamemnt' in x: x['Tournamemnt'] = cfg['tour_names'].get(g(x, 'Tournamemnt'), g(x, 'Tournamemnt'))
+        if 'Opponent' in x: x['Opponent'] = cfg['opp_names'].get(g(x, 'Opponent'), g(x, 'Opponent'))
+    return rows
+
+
+def load(rows):
     S = collections.defaultdict(collections.Counter)
     pts = collections.defaultdict(set)
     scored = set()
-    pkey = lambda x: (g(x, 'Tournamemnt'), g(x, 'Opponent'), g(x, 'Our Score - End of Point'), g(x, 'Their Score - End of Point'), g(x, 'Line'))
+    # a point is its game (tournament, opponent, date) and the score; the date keeps BatCH's two USC games at
+    # Barebones (Oct 3 and Oct 4) apart
+    pkey = lambda x: (g(x, 'Tournamemnt'), g(x, 'Opponent'), g(x, 'Date/Time')[:10], g(x, 'Our Score - End of Point'), g(x, 'Their Score - End of Point'), g(x, 'Line'))
     for x in rows:
         k = pkey(x)
         for c in x:
@@ -54,7 +100,7 @@ def load(path):
             if a in ('Pull', 'PullOb') and ok(df): S[df]['pull'] += 1
     for n, ks in pts.items():
         S[n]['pts'] = len(ks)
-        S[n]['o'] = sum(1 for k in ks if k[4] == 'O'); S[n]['dp'] = sum(1 for k in ks if k[4] == 'D')
+        S[n]['o'] = sum(1 for k in ks if k[5] == 'O'); S[n]['dp'] = sum(1 for k in ks if k[5] == 'D')
     return rows, S
 
 
@@ -74,8 +120,12 @@ def pt_fame(rows):
     return {full(n): round(sum(v) / len(v), 3) for n, v in share.items()}
 
 
-def candidates(path):
-    rows, S = load(path)
+def candidates(path, season='cur', rows=None):
+    """Every candidate question for one season (path: its CSV) or, with season='both', for rows already read from
+    both seasons' CSVs. Returns (candidates by key, points played, pt_fame, keys about games newer than the last refresh)."""
+    if rows is None: rows = read(path, season)
+    cfg = SEASONS[season]
+    rows, S = load(rows)
     s = lambda n, k: S[n].get(k, 0)
     N = [n for n in S if ok(n)]
     R = lambda v: round(v, 3)
@@ -93,18 +143,32 @@ def candidates(path):
         d = {full(n): v for n, v in d.items() if ok(n) and v}
         C[k] = (short, text, d, ratio, concept, game, tour, None, '')
 
-    # game labels from the data: "the UNCCX game at Bankrun (Sept 20)"; the Duke scrim is "the Duke scrim (Nov 5)"
+    # game labels from the data: "the UNCCX game at Bankrun (Sept 20)"; the Duke scrim is "the Duke scrim (Nov 5)".
+    # Last season's say so and carry the month and year: "the Elon game at Barebones last season (Oct 2025)" (that
+    # CSV's times are often when the game was typed in, days later, so the day of the month is left out).
     dates = collections.defaultdict(set)
     for x in rows: dates[gk(x)].add(g(x, 'Date/Time')[:10])
+    sw = ' last season' if season == 'last' else ''
+    def when_of(ds):
+        m = [int(d[5:7]) for d in ds]; dd = [int(d[8:10]) for d in ds]
+        if season == 'last': return f'{MON[m[0] - 1]} {ds[0][:4]}'
+        return f'{MON[m[0] - 1]} {dd[0]}' if len(ds) == 1 else f'{MON[m[0] - 1]} {dd[0]}-{dd[-1]}'
     def label(key):
         t, o = key
-        ds = sorted(dates[key]); m = [int(d[5:7]) for d in ds]; dd = [int(d[8:10]) for d in ds]
-        when = f'{MON[m[0] - 1]} {dd[0]}' if len(ds) == 1 else f'{MON[m[0] - 1]} {dd[0]}-{dd[-1]}'
-        if t == 'Scrim': return f'the {o} scrim ({when})'
+        ds = sorted(dates[key]); when = when_of(ds)
+        if t == 'Scrim': return f'the {o} scrim{sw} ({when})'
         o2 = 'William & Mary' if o == 'W&M' else o
-        return f'the {o2} game{"s" if len(ds) > 1 else ""} at {t} ({when})'
-    GAMES = {k: label(k) for k in dates}
-    TOURS = {'Bankrun': 'the Bankrun tournament (Sept 19-20)', 'Barebones': 'the Barebones tournament (Oct 3-4)', 'Feasterns': 'the Feasterns tournament (Oct 16-18)'}
+        return f'the {o2} game{"s" if len(ds) > 1 else ""} at {t}{sw} ({when})'
+    if season == 'both':   # per-game and per-tournament questions belong to one season
+        GAMES, TOURS = {}, {}
+    else:
+        GAMES = {k: label(k) for k in dates}
+        # a tournament without a hand-written label (a new one, or any of last season's) gets one from its dates
+        TOURS = {t: cfg.get('tours', {}).get(t) or f'the {t} tournament{sw} ({when_of(sorted({g(x, "Date/Time")[:10] for x in rows if g(x, "Tournamemnt") == t}))})'
+                 for t in sorted({g(x, 'Tournamemnt') for x in rows}) if t != 'Scrim'}
+    rf = cfg.get('recent_from')
+    recent_games = {SLUG(k[0] + k[1]) for k, ds in dates.items() if rf and max(ds) >= rf}
+    recent_tours = {t for t in TOURS if rf and min(g(x, 'Date/Time')[:10] for x in rows if g(x, 'Tournamemnt') == t) >= rf}
 
     gp = collections.defaultdict(lambda: collections.defaultdict(set))
     for x in rows:
@@ -149,7 +213,7 @@ def candidates(path):
         add('td-' + t, f'got a D at {t}', f'who got a D (block) at {lab}', collections.Counter(g(x, 'Defender') for x in T if E(x) == ('Defense', 'D')), False, 'tour-d', '', t)
         add('tta-' + t, f'threw it away at {t}', f'who threw it away at {lab}', collections.Counter(g(x, 'Passer') for x in T if E(x) == ('Offense', 'Throwaway')), False, 'tour-ta', '', t)
         add('tpull-' + t, f'pulled at {t}', f'who pulled at {lab}', collections.Counter(g(x, 'Defender') for x in T if E(x)[1] in ('Pull', 'PullOb')), False, 'tour-pull', '', t)
-        add('tcpp-' + t, f'a catch every 2 points at {t}', f'who caught the disc at least once every 2 points they played at {t} ({lab.split("(")[1][:-1]}, min 5 points there)',
+        add('tcpp-' + t, f'a catch every 2 points at {t}', f'who caught the disc at least once every 2 points they played at {t}{sw} ({lab.split("(")[1][:-1]}, min 5 points there)',
             {n: R(c / len(tp[t][n])) for n, c in collections.Counter(g(x, 'Receiver') for x in T if catch(x)).items() if ok(n) and len(tp[t][n]) >= 5 and c / len(tp[t][n]) >= .5}, True, 'tour-catchrate', '', t)
         for k in (3, 5, 8):
             hit = {n: v for n, v in collections.Counter(n for x in T for n in touch(x)).items() if v >= k}
@@ -194,18 +258,19 @@ def candidates(path):
     for p in sorted({g(x, 'Passer') for x in goals}):
         nm = full(p)
         add('gfrom-' + SLUG(nm), f'caught a goal from {nm}', f'who caught a goal from {nm} this season', collections.Counter(g(x, 'Receiver') for x in goals if g(x, 'Passer') == p), False, 'goalfrom')
-    # ---- vs an opponent, across tournaments
-    app = [x for x in rows if on(g(x, 'Opponent')) == 'App State']
-    usc = [x for x in rows if g(x, 'Opponent') == 'USC']
     atleast = lambda c, t: {n: v for n, v in c.items() if ok(n) and v >= t}
-    add('vs-app-touch', 'touched it vs App State', 'who touched the disc (a catch or a throw) against App State this season (any tournament)', collections.Counter(n for x in app for n in touch(x)), False, 'vs-app')
-    add('vs-usc-catch', 'caught it vs USC', 'who caught the disc against USC at Barebones (Oct 3-4)', collections.Counter(g(x, 'Receiver') for x in usc if catch(x)), False, 'vs-usc')
-    add('usc-touch', 'touched it vs USC', 'who touched the disc (a catch or a throw) against USC at Barebones (Oct 3-4)', collections.Counter(n for x in usc for n in touch(x)), False, 'vs-usc')
-    add('usc-played', 'played vs USC', 'who played against USC at Barebones (Oct 3-4)', {n: len(v) for n, v in gp[('Barebones', 'USC')].items()}, False, 'vs-usc')
-    add('app-catch3', 'caught it 3+ times vs App State', 'who caught the disc 3 or more times against App State this season (any tournament)', atleast(collections.Counter(g(x, 'Receiver') for x in app if catch(x)), 3), False, 'vs-app')
-    add('app-touch5', 'touched it 5+ times vs App State', 'who touched the disc 5 or more times against App State this season (any tournament)', atleast(collections.Counter(n for x in app for n in touch(x)), 5), False, 'vs-app')
-    add('app-comp', 'completed a throw vs App State', 'who completed a throw against App State this season (any tournament)', collections.Counter(g(x, 'Passer') for x in app if catch(x)), False, 'vs-app')
-    add('app-goal', 'caught a goal vs App State', 'who caught a goal against App State this season (any tournament)', collections.Counter(g(x, 'Receiver') for x in app if goal(x)), False, 'vs-app')
+    # ---- vs an opponent, across tournaments (this season's opponents)
+    if season == 'cur':
+        app = [x for x in rows if on(g(x, 'Opponent')) == 'App State']
+        usc = [x for x in rows if g(x, 'Opponent') == 'USC']
+        add('vs-app-touch', 'touched it vs App State', 'who touched the disc (a catch or a throw) against App State this season (any tournament)', collections.Counter(n for x in app for n in touch(x)), False, 'vs-app')
+        add('vs-usc-catch', 'caught it vs USC', 'who caught the disc against USC at Barebones (Oct 3-4)', collections.Counter(g(x, 'Receiver') for x in usc if catch(x)), False, 'vs-usc')
+        add('usc-touch', 'touched it vs USC', 'who touched the disc (a catch or a throw) against USC at Barebones (Oct 3-4)', collections.Counter(n for x in usc for n in touch(x)), False, 'vs-usc')
+        add('usc-played', 'played vs USC', 'who played against USC at Barebones (Oct 3-4)', {n: len(v) for n, v in gp[('Barebones', 'USC')].items()}, False, 'vs-usc')
+        add('app-catch3', 'caught it 3+ times vs App State', 'who caught the disc 3 or more times against App State this season (any tournament)', atleast(collections.Counter(g(x, 'Receiver') for x in app if catch(x)), 3), False, 'vs-app')
+        add('app-touch5', 'touched it 5+ times vs App State', 'who touched the disc 5 or more times against App State this season (any tournament)', atleast(collections.Counter(n for x in app for n in touch(x)), 5), False, 'vs-app')
+        add('app-comp', 'completed a throw vs App State', 'who completed a throw against App State this season (any tournament)', collections.Counter(g(x, 'Passer') for x in app if catch(x)), False, 'vs-app')
+        add('app-goal', 'caught a goal vs App State', 'who caught a goal against App State this season (any tournament)', collections.Counter(g(x, 'Receiver') for x in app if goal(x)), False, 'vs-app')
     # ---- line splits and score situations
     dl = [x for x in rows if g(x, 'Line') == 'D']; ol = [x for x in rows if g(x, 'Line') == 'O']
     add('dtouch13', '13+ touches on D points', 'who touched the disc (a catch or a throw) 13 or more times on D points this season', atleast(collections.Counter(n for x in dl for n in touch(x)), 13), False, 'dtouch')
@@ -272,7 +337,18 @@ def candidates(path):
     add('rec50', '50+ catches', 'who has made 50 or more catches this season (goals included)', cnt('rec', 50), False, 'catches')
     add('comp8', '8+ completed throws', 'who has completed 8 or more throws this season (assists included)', cnt('comp', 8), False, 'comps')
     add('comp40', '40+ completed throws', 'who has completed 40 or more throws this season (assists included)', cnt('comp', 40), False, 'comps')
-    add('g3-bankrununccx', '3+ points vs UNCCX', 'who played 3 or more points in the UNCCX game at Bankrun (Sept 20)', {n: len(v) for n, v in gp[('Bankrun', 'UNCCX')].items() if len(v) >= 3}, False, 'game-pts', 'bankrununccx', 'Bankrun')
+    if season != 'cur':   # last season's and the two seasons' totals: the cut that leaves about 13 answers
+        TS = (2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 60, 75, 100, 125, 150, 200, 250, 300)
+        for st, short, text, concept in (('goal', '{t}+ goals', 'who has caught {t} or more goals this season', 'goals'),
+                                         ('ast', '{t}+ assists', 'who has thrown {t} or more assists this season', 'assists'),
+                                         ('d', '{t}+ Ds', 'who has gotten {t} or more Ds (blocks) this season', 'ds'),
+                                         ('ta', '{t}+ throwaways', 'who has thrown {t} or more throwaways this season', 'tas'),
+                                         ('rec', '{t}+ catches', 'who has made {t} or more catches this season (goals included)', 'catches'),
+                                         ('comp', '{t}+ completed throws', 'who has completed {t} or more throws this season (assists included)', 'comps'),
+                                         ('pull', '{t}+ pulls', 'who pulled {t} or more times this season', 'pulls')):
+            t, hit = max(((t, cnt(st, t)) for t in TS), key=lambda th: (10 <= len(th[1]) <= 19, -abs(len(th[1]) - 13)))
+            if 10 <= len(hit) <= 19: add(f'{st}{t}', short.format(t=t), text.format(t=t), hit, False, concept)
+    if season == 'cur': add('g3-bankrununccx', '3+ points vs UNCCX', 'who played 3 or more points in the UNCCX game at Bankrun (Sept 20)', {n: len(v) for n, v in gp[('Bankrun', 'UNCCX')].items() if len(v) >= 3}, False, 'game-pts', 'bankrununccx', 'Bankrun')
     # ---- the two real counts behind every ratio, so explanations can say "9 catches in 17 points"
     raw = {full(n): n for n in S}
     tch = lambda n: s(n, 'rec') + thr(n)
@@ -297,7 +373,14 @@ def candidates(path):
             t = c[6]; got = collections.Counter(g(x, 'Receiver') for x in rows if g(x, 'Tournamemnt') == t and catch(x))
             C[k] = c[:7] + ({n: [got[raw[n]], len(tp[t][raw[n]])] for n in c[2] if n in raw}, '{a} catches in {b} points at ' + t)
     situations(rows, add, lineup, catch, goal, E, touch)
-    return C, {full(n): s(n, 'pts') for n in N}, pt_fame(rows)
+    if season != 'cur':   # say which season: "last season (2025-26)" / "last season and this season combined (...)"
+        for k, c in list(C.items()):
+            text = c[1].replace('this season', cfg['phrase']).replace(') (', ', ')   # "(2025-26) (min 5 throws)" -> "(2025-26, min 5 throws)"
+            if season == 'both': assert 'this season combined (' in text, k
+            elif cfg['tag'] not in text: raise SystemExit(f'{k}: last-season question without "last season": {text}')
+            C[k] = (c[0] if cfg['tag'] in c[0] else c[0] + ' ' + cfg['tag'], text) + c[2:]
+    recent = {k for k, c in C.items() if (c[5] and c[5] in recent_games) or (not c[5] and c[6] in recent_tours)}
+    return C, {full(n): s(n, 'pts') for n in N}, pt_fame(rows), recent
 
 
 def situations(rows, add, lineup, catch, goal, E, touch):

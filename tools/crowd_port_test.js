@@ -13,7 +13,8 @@ let bad = 0, n = 0;
 for (const R of window.ROUNDS) for (const q of R.prompts) {
   if (!q.ob || (only && !only.has(R.id))) continue; n++;
   const ob = Object.fromEntries(Object.entries(q.ob).map(([k, v]) => [norm(k), v]));
-  const got = capTiers(tierize(ob), ob), want = Object.fromEntries(Object.entries(q.tiers).map(([k, v]) => [norm(k), v]));
+  const qq = { capOf: q.cap ? Object.fromEntries(Object.entries(q.cap).map(([k, v]) => [norm(k), v])) : null };   // last-season/combined cap
+  const got = capTiers(tierize(ob), ob, qq), want = Object.fromEntries(Object.entries(q.tiers).map(([k, v]) => [norm(k), v]));
   const diff = Object.keys(want).filter((k) => got[k] !== want[k]);
   if (diff.length) { bad++; console.log(R.id, q.id, diff.map((k) => `${k}: js ${got[k]} vs py ${want[k]}`).join("; ")); }
 }

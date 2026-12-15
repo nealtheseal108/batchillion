@@ -14,7 +14,8 @@
   // Round types: "classes" asks by starting year; stat rounds list each prompt's answers with their own tiers.
   const ROUNDS = (window.ROUNDS || [{ id: "classes", title: "Players", prompts: P }]).map((r) => ({
     ...r, prompts: r.prompts.map((q) => ({ ...q, tierOf: q.tiers ? Object.fromEntries(Object.entries(q.tiers).map(([n, t]) => [norm(n), t])) : null,
-      obOf: q.ob ? Object.fromEntries(Object.entries(q.ob).map(([n, v]) => [norm(n), v])) : null })),
+      obOf: q.ob ? Object.fromEntries(Object.entries(q.ob).map(([n, v]) => [norm(n), v])) : null,
+      capOf: q.cap ? Object.fromEntries(Object.entries(q.cap).map(([n, c]) => [norm(n), c])) : null })),
   }));
   const setOf = (id) => ROUNDS.find((r) => r.id === id) || ROUNDS[0];
   const fits = (q, p) => (q.tierOf ? !!q.tierOf[p.key] : p.years.some(q.test));
@@ -232,13 +233,14 @@
     return out;
   }
   // Playing-time fame cap (roster.js PT_CAP, from points played per game vs that game's average).
+  // Last-season and combined questions carry their own cap (q.cap, from those seasons' minutes) in place of PT_CAP.
   const PT_CAP = Object.fromEntries(Object.entries(window.PT_CAP || {}).map(([n, c]) => [norm(n), c]));
-  const capOf = (key) => PT_CAP[key] || "schooler";
-  function capTiers(tm, ob) {
+  const capOf = (key, q) => (q && q.capOf ? q.capOf[key] : PT_CAP[key]) || "schooler";
+  function capTiers(tm, ob, q) {
     const out = {};
-    Object.entries(tm).forEach(([n, t]) => { const c = capOf(n); out[n] = ORDER.indexOf(t) >= ORDER.indexOf(c) ? t : c; });
+    Object.entries(tm).forEach(([n, t]) => { const c = capOf(n, q); out[n] = ORDER.indexOf(t) >= ORDER.indexOf(c) ? t : c; });
     if (!Object.values(out).includes("plankton")) {
-      const ok = Object.keys(out).filter((n) => out[n] === "schooler" && capOf(n) === "plankton");
+      const ok = Object.keys(out).filter((n) => out[n] === "schooler" && capOf(n, q) === "plankton");
       if (ok.length) { const top = Math.max(...ok.map((n) => ob[n])); ok.forEach((n) => { if (ob[n] === top) out[n] = "plankton"; }); }
     }
     return out;
@@ -262,7 +264,7 @@
         const top = Math.max(1, ...Object.values(hits));
         const vals = {};
         Object.keys(q.obOf).forEach((n) => { vals[n] = Math.round(((1 - CROWD_W) * q.obOf[n] + CROWD_W * ((hits[n] || 0) / top)) * 1000) / 1000; });
-        return capTiers(tierize(vals), vals);
+        return capTiers(tierize(vals), vals, q);
       });
     }
     crowdCache.set(key, out);
@@ -712,11 +714,11 @@
       const counts = pr && q.nf ? ` (${q.nf.replace("{a}", pr[1][0]).replace("{b}", pr[1][1])})` : "";
       out = `${statSentence(q, name, v)}${counts}: ${where}${!more || !less ? ` of the ${n} teammates who fit` : " teammates who fit"}.`;
     } else out = `${n} teammates fit this one.`;
-    const raw = q.obOf ? tierize(q.obOf)[person.key] : null, c = capOf(person.key);
+    const raw = q.obOf ? tierize(q.obOf)[person.key] : null, c = capOf(person.key, q), season = q.season || "this season";
     const capped = raw && ORDER.indexOf(raw) < ORDER.indexOf(tier) && tier === c;
-    if (capped) out += ` That alone would make them ${lbl(raw)}, but ${name} plays fewer minutes than the team's regulars this season, so the highest they can be is ${lbl(c)}.`;
+    if (capped) out += ` That alone would make them ${lbl(raw)}, but ${name} ${q.season ? "played" : "plays"} fewer minutes than the team's regulars ${season}, so the highest they can be is ${lbl(c)}.`;
     else if (tier === "krillion") out += vOf && Object.values(vOf).filter((x) => x === vOf[person.key]).length > 1
-      ? ` Several teammates are tied for the fewest, and ${name} has played the most points of them this season, so ${name} is the one in a batchillion.`
+      ? ` Several teammates are tied for the fewest, and ${name} has played the most points of them ${season}, so ${name} is the one in a batchillion.`
       : " Nobody else is that low on this question, so one in a batchillion.";
     else if (q.obOf && q.obOf[person.key] != null) {
       // Spell out the ranking: where they sit, the spot ranges for each tier, and why not the next tier down.
@@ -737,7 +739,7 @@
       const split = vOf && kKey && kKey !== person.key && vOf[kKey] != null && vOf[kKey] === vOf[person.key];
       const rawTied = vOf ? Object.values(vOf).filter((x) => x === vOf[person.key]).length : 0;
       const lead = q.ratio ? " On that ranking," : "";
-      if (split) out += ` The tie-break puts the one of those ${rawTied} who has played the most points this season at spot ${total}, the one in a batchillion.`;
+      if (split) out += ` The tie-break puts the one of those ${rawTied} who has played the most points ${season} at spot ${total}, the one in a batchillion.`;
       out += tied > 1
         ? `${lead} ${name} and ${tied === 2 ? `the one other ${split ? "still tied" : "tied with them"}` : `the ${tied - 1} others ${split ? "still tied" : "tied with them"}`} share spots ${pos}–${pos + tied - 1} of ${total}.`
         : `${lead || " On this question's ranking,"} ${name} is spot ${pos} of ${total}.`;

@@ -69,7 +69,7 @@ def prior(cnt, ratio, pp):
 
 def break_bottom_tie(ob, pp):
     """Neal (11/8): when several answers tie for the lowest score, the one with the most points played this season
-    is the one in a batchillion (doing it least despite the most minutes is the rarest answer). The rest of the tied
+    (or in the question's own seasons, for last-season and combined questions) is the one in a batchillion (doing it least despite the most minutes is the rarest answer). The rest of the tied
     group moves up 0.001 so the game's own tier rules (app.js tierize) see a single lowest too."""
     lo = min(ob.values()); low = [n for n, v in ob.items() if v == lo]
     above = [v for v in ob.values() if v > lo]
@@ -98,8 +98,11 @@ def distinct_max(tier_maps):
     return best[0]
 
 
-def prompt_js(pid, short, text, tm, ob, values=None, ratio=False, parts=None, nf=''):
+def prompt_js(pid, short, text, tm, ob, values=None, ratio=False, parts=None, nf='', cap=None, season=None):
+    """cap/season: for a last-season or combined question, its own playing-time cap per answer (the game uses it in place
+    of window.PT_CAP, which is this season's) and the season wording for the answer explanations."""
     extra = (f', v: {json.dumps(dict(sorted(values.items())))}' if values else '') + (', ratio: true' if ratio else '')
     if parts: extra += f', parts: {json.dumps(dict(sorted(parts.items())))}, nf: {json.dumps(nf)}'
+    if cap: extra += f', cap: {json.dumps(dict(sorted(cap.items())))}, season: {json.dumps(season)}'
     return (f'      {{ id: {json.dumps(pid)}, short: {json.dumps(short)}, text: {json.dumps(text)}, '
             f'tiers: {json.dumps(dict(sorted(tm.items())))}, ob: {json.dumps(dict(sorted(ob.items())))}{extra} }}')
