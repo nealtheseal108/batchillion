@@ -13,7 +13,7 @@ Seasons (Neal, 12/14: "mix in questions regarding last year as well and you can 
 Names are mapped to the game's roster names (roster.js) when a CSV is read, with each season's own map, because
 the stat keeper used different short names each year ("Michael" was Michael Hopfinger in 2025-26, Michael Sun now).
 """
-import csv, collections
+import csv, collections, re
 
 g = lambda x, k: (x.get(k) or '').strip()
 ok = lambda n: bool(n) and n != 'Anonymous'
@@ -54,6 +54,10 @@ SEASONS = {
 BANNED = {'tp-Bankrun', 'tp-Barebones', 'tp-Feasterns', 'tp-Hucksgiving', 'ast1', 'usc-played', 'pts-season',
           'c2t', 't2c'}   # catches vs completions (Neal, 11/8): every cutter catches more than they complete; only pickup handlers don't
 BANNED_PREFIX = ('g-', 'tp-')
+# Tournaments where catches weren't recorded (Neal, 12/14: Hucksgiving logged goals, throwaways, drops and Ds
+# but only 4 catches). Their catches, completions and touches are left out of every stat, and the throwaways,
+# drops, goals, assists and points there are left out of any ratio built on catches or throws.
+NOCATCH = {'Hucksgiving'}
 
 
 def banned(key):
@@ -85,22 +89,24 @@ def load(rows):
         for c in x:
             if c and c.startswith('Player ') and ok(g(x, c)): pts[g(x, c)].add(k)
         a, e, pa, rc, df = g(x, 'Action'), g(x, 'Event Type'), g(x, 'Passer'), g(x, 'Receiver'), g(x, 'Defender')
+        nc = g(x, 'Tournamemnt') in NOCATCH; X = '_x' if nc else ''
         if e == 'Offense':
-            if a in ('Catch', 'Goal'):
+            if a in ('Catch', 'Goal') and not nc:
                 if ok(pa): S[pa]['comp'] += 1
                 if ok(rc): S[rc]['rec'] += 1
             if a == 'Goal':
                 scored.add(k)
-                if ok(pa): S[pa]['ast'] += 1
-                if ok(rc): S[rc]['goal'] += 1
-            if a in ('Throwaway', 'Stall') and ok(pa): S[pa]['ta'] += 1
-            if a == 'Drop' and ok(rc): S[rc]['drop'] += 1
+                if ok(pa): S[pa]['ast'] += 1; S[pa]['ast' + X] += bool(X)
+                if ok(rc): S[rc]['goal'] += 1; S[rc]['goal' + X] += bool(X)
+            if a in ('Throwaway', 'Stall') and ok(pa): S[pa]['ta'] += 1; S[pa]['ta' + X] += bool(X)
+            if a == 'Drop' and ok(rc): S[rc]['drop'] += 1; S[rc]['drop' + X] += bool(X)
         else:
             if a == 'D' and ok(df): S[df]['d'] += 1
             if a in ('Pull', 'PullOb') and ok(df): S[df]['pull'] += 1
     for n, ks in pts.items():
         S[n]['pts'] = len(ks)
         S[n]['o'] = sum(1 for k in ks if k[5] == 'O'); S[n]['dp'] = sum(1 for k in ks if k[5] == 'D')
+        S[n]['pts_x'] = sum(1 for k in ks if k[0] in NOCATCH); S[n]['o_x'] = sum(1 for k in ks if k[0] in NOCATCH and k[5] == 'O')
     return rows, S
 
 
@@ -129,14 +135,15 @@ def candidates(path, season='cur', rows=None):
     s = lambda n, k: S[n].get(k, 0)
     N = [n for n in S if ok(n)]
     R = lambda v: round(v, 3)
-    thr = lambda n: s(n, 'comp') + s(n, 'ta')
+    s2 = lambda n, k: S[n].get(k, 0) - S[n].get(k + '_x', 0)   # without the NOCATCH tournaments, for ratios built on catches or throws
+    thr = lambda n: s(n, 'comp') + s2(n, 'ta')
     E = lambda x: (g(x, 'Event Type'), g(x, 'Action'))
     gk = lambda x: (g(x, 'Tournamemnt'), on(g(x, 'Opponent')))
     pkey = lambda x: (g(x, 'Tournamemnt'), on(g(x, 'Opponent')), g(x, 'Date/Time')[:10], g(x, 'Our Score - End of Point'), g(x, 'Their Score - End of Point'))
     lineup = lambda x: [g(x, c) for c in x if c and c.startswith('Player ') and ok(g(x, c))]
-    catch = lambda x: E(x) in (('Offense', 'Catch'), ('Offense', 'Goal'))
+    catch = lambda x: E(x) in (('Offense', 'Catch'), ('Offense', 'Goal')) and g(x, 'Tournamemnt') not in NOCATCH
     goal = lambda x: E(x) == ('Offense', 'Goal')
-    touch = lambda x: ([g(x, 'Receiver')] if catch(x) else []) + ([g(x, 'Passer')] if E(x)[0] == 'Offense' and E(x)[1] in ('Catch', 'Goal', 'Throwaway') else [])
+    touch = lambda x: [] if g(x, 'Tournamemnt') in NOCATCH else ([g(x, 'Receiver')] if catch(x) else []) + ([g(x, 'Passer')] if E(x)[0] == 'Offense' and E(x)[1] in ('Catch', 'Goal', 'Throwaway') else [])
     C = {}
 
     def add(k, short, text, d, ratio, concept, game='', tour=''):
@@ -290,37 +297,37 @@ def candidates(path, season='cur', rows=None):
     add('ast-tied', 'threw an assist on a tied score', 'who threw an assist when the game was tied this season', collections.Counter(g(x, 'Passer') for x in level), False, 'ast-tied')
     # ---- season ratios
     add('finish5', 'goals on 5%+ of catches', 'who caught a goal on 5% or more of their catches this season (min 5 catches)',
-        {n: R(s(n, 'goal') / s(n, 'rec')) for n in N if s(n, 'rec') >= 5 and s(n, 'goal') / s(n, 'rec') >= .05}, True, 'finish')
+        {n: R(s2(n, 'goal') / s2(n, 'rec')) for n in N if s2(n, 'rec') >= 5 and s2(n, 'goal') / s2(n, 'rec') >= .05}, True, 'finish')
     add('astshare3', 'assists on 3%+ of completions', 'who threw an assist on 3% or more of their completed throws this season (min 5 completions)',
-        {n: R(s(n, 'ast') / s(n, 'comp')) for n in N if s(n, 'comp') >= 5 and s(n, 'ast') / s(n, 'comp') >= .03}, True, 'astshare')
+        {n: R(s2(n, 'ast') / s2(n, 'comp')) for n in N if s2(n, 'comp') >= 5 and s2(n, 'ast') / s2(n, 'comp') >= .03}, True, 'astshare')
     add('c2t', 'more catches than completions', 'who made more catches than completed throws this season (min 10 touches)',
-        {n: R(s(n, 'rec') / max(1, s(n, 'comp'))) for n in N if s(n, 'rec') + thr(n) >= 10 and s(n, 'rec') > s(n, 'comp')}, True, 'c2t')
+        {n: R(s2(n, 'rec') / max(1, s2(n, 'comp'))) for n in N if s2(n, 'rec') + thr(n) >= 10 and s2(n, 'rec') > s2(n, 'comp')}, True, 'c2t')
     add('t2c', 'more completions than catches', 'who completed more throws than they caught this season (min 10 touches)',
-        {n: R(s(n, 'comp') / max(1, s(n, 'rec'))) for n in N if s(n, 'rec') + thr(n) >= 10 and s(n, 'comp') >= s(n, 'rec')}, True, 't2c')
+        {n: R(s2(n, 'comp') / max(1, s2(n, 'rec'))) for n in N if s2(n, 'rec') + thr(n) >= 10 and s2(n, 'comp') >= s2(n, 'rec')}, True, 't2c')
     add('touchO1', 'a touch every O point', 'who averaged at least one touch (a catch or a throw) per O point they played this season (min 5 O points)',
-        {n: R((s(n, 'rec') + thr(n)) / s(n, 'o')) for n in N if s(n, 'o') >= 5 and (s(n, 'rec') + thr(n)) / s(n, 'o') >= 1}, True, 'touchO')
+        {n: R((s2(n, 'rec') + thr(n)) / s2(n, 'o')) for n in N if s2(n, 'o') >= 5 and (s2(n, 'rec') + thr(n)) / s2(n, 'o') >= 1}, True, 'touchO')
     add('ddp25', 'a D every 25 D points', 'who got a D at least once every 25 D points they played this season (min 10 D points played)',
         {n: R(s(n, 'd') / s(n, 'dp')) for n in N if s(n, 'dp') >= 10 and s(n, 'd') / s(n, 'dp') >= 1 / 25}, True, 'drate')
     add('ddp12', 'a D every 12 D points', 'who got a D at least once every 12 D points they played this season (min 10 D points played)',
         {n: R(s(n, 'd') / s(n, 'dp')) for n in N if s(n, 'dp') >= 10 and s(n, 'd') / s(n, 'dp') >= 1 / 12}, True, 'drate')
     add('comp75', 'completed 75%+ of throws', 'who completed 75% or more of their throws this season (min 5 throws)',
-        {n: R(s(n, 'comp') / thr(n)) for n in N if thr(n) >= 5 and s(n, 'comp') / thr(n) >= .75}, True, 'comp%')
+        {n: R(s2(n, 'comp') / thr(n)) for n in N if thr(n) >= 5 and s2(n, 'comp') / thr(n) >= .75}, True, 'comp%')
     add('comp85', 'completed 85%+ of throws', 'who completed 85% or more of their throws this season (min 10 throws)',
-        {n: R(s(n, 'comp') / thr(n)) for n in N if thr(n) >= 10 and s(n, 'comp') / thr(n) >= .85}, True, 'comp%')
+        {n: R(s2(n, 'comp') / thr(n)) for n in N if thr(n) >= 10 and s2(n, 'comp') / thr(n) >= .85}, True, 'comp%')
     add('catch92', 'caught 92%+ of passes', 'who caught 92% or more of the passes thrown to them this season, drops counted (min 5 catches)',
-        {n: R(s(n, 'rec') / (s(n, 'rec') + s(n, 'drop'))) for n in N if s(n, 'rec') >= 5 and s(n, 'rec') / (s(n, 'rec') + s(n, 'drop')) >= .92}, True, 'catch%')
+        {n: R(s2(n, 'rec') / (s2(n, 'rec') + s2(n, 'drop'))) for n in N if s2(n, 'rec') >= 5 and s2(n, 'rec') / (s2(n, 'rec') + s2(n, 'drop')) >= .92}, True, 'catch%')
     add('goal40', 'a goal every 40 points', 'who caught a goal at least once every 40 points they played this season (min 15 points played)',
         {n: R(s(n, 'goal') / s(n, 'pts')) for n in N if s(n, 'pts') >= 15 and s(n, 'goal') / s(n, 'pts') >= 1 / 40}, True, 'goalrate')
     add('goal15', 'a goal every 15 points', 'who caught a goal at least once every 15 points they played this season (min 15 points played)',
         {n: R(s(n, 'goal') / s(n, 'pts')) for n in N if s(n, 'pts') >= 15 and s(n, 'goal') / s(n, 'pts') >= 1 / 15}, True, 'goalrate')
     add('touch2', 'a touch every 2 points', 'who touched the disc (a catch or a throw) at least once every 2 points they played this season (min 15 points played)',
-        {n: R((s(n, 'rec') + thr(n)) / s(n, 'pts')) for n in N if s(n, 'pts') >= 15 and (s(n, 'rec') + thr(n)) / s(n, 'pts') >= .5}, True, 'touchrate')
+        {n: R((s2(n, 'rec') + thr(n)) / s2(n, 'pts')) for n in N if s2(n, 'pts') >= 15 and (s2(n, 'rec') + thr(n)) / s2(n, 'pts') >= .5}, True, 'touchrate')
     add('touch1', 'a touch every point', 'who touched the disc (a catch or a throw) at least once per point they played this season (min 15 points played)',
-        {n: R((s(n, 'rec') + thr(n)) / s(n, 'pts')) for n in N if s(n, 'pts') >= 15 and (s(n, 'rec') + thr(n)) / s(n, 'pts') >= 1}, True, 'touchrate')
+        {n: R((s2(n, 'rec') + thr(n)) / s2(n, 'pts')) for n in N if s2(n, 'pts') >= 15 and (s2(n, 'rec') + thr(n)) / s2(n, 'pts') >= 1}, True, 'touchrate')
     add('ta10', 'threw it away on 10%+ of throws', 'who threw it away on 10% or more of their throws this season (min 5 throws)',
-        {n: R(s(n, 'ta') / thr(n)) for n in N if thr(n) >= 5 and s(n, 'ta') / thr(n) >= .1}, True, 'ta%')
+        {n: R(s2(n, 'ta') / thr(n)) for n in N if thr(n) >= 5 and s2(n, 'ta') / thr(n) >= .1}, True, 'ta%')
     add('drop5', 'dropped 5%+ of passes', 'who dropped 5% or more of the passes thrown to them this season (min 5 catches)',
-        {n: R(s(n, 'drop') / (s(n, 'rec') + s(n, 'drop'))) for n in N if s(n, 'rec') >= 5 and s(n, 'drop') / (s(n, 'rec') + s(n, 'drop')) >= .05}, True, 'drop%')
+        {n: R(s2(n, 'drop') / (s2(n, 'rec') + s2(n, 'drop'))) for n in N if s2(n, 'rec') >= 5 and s2(n, 'drop') / (s2(n, 'rec') + s2(n, 'drop')) >= .05}, True, 'drop%')
     # ---- season counts that are real stats (not minutes)
     cnt = lambda k, t: {n: s(n, k) for n in N if s(n, k) >= t}
     add('goal2', '2+ goals', 'who has caught 2 or more goals this season', cnt('goal', 2), False, 'goals')
@@ -352,15 +359,16 @@ def candidates(path, season='cur', rows=None):
     # ---- the two real counts behind every ratio, so explanations can say "9 catches in 17 points"
     raw = {full(n): n for n in S}
     tch = lambda n: s(n, 'rec') + thr(n)
+    s = s2   # ratio explanations use the same counts as the ratios
     PARTS = {'finish': (lambda n: (s(n, 'goal'), s(n, 'rec')), '{a} goals on {b} catches'),
              'astshare': (lambda n: (s(n, 'ast'), s(n, 'comp')), '{a} assists on {b} completed throws'),
              'c2t': (lambda n: (s(n, 'rec'), s(n, 'comp')), '{a} catches and {b} completed throws'),
              't2c': (lambda n: (s(n, 'comp'), s(n, 'rec')), '{a} completed throws and {b} catches'),
              'touchO': (lambda n: (tch(n), s(n, 'o')), '{a} touches over {b} O points (all touches)'),
-             'drate': (lambda n: (s(n, 'd'), s(n, 'dp')), '{a} Ds in {b} D points'),
+             'drate': (lambda n: (S[n].get('d', 0), S[n].get('dp', 0)), '{a} Ds in {b} D points'),
              'comp%': (lambda n: (s(n, 'comp'), thr(n)), '{a} completions on {b} throws'),
              'catch%': (lambda n: (s(n, 'rec'), s(n, 'rec') + s(n, 'drop')), '{a} catches on {b} passes thrown to them'),
-             'goalrate': (lambda n: (s(n, 'goal'), s(n, 'pts')), '{a} goals in {b} points'),
+             'goalrate': (lambda n: (S[n].get('goal', 0), S[n].get('pts', 0)), '{a} goals in {b} points'),
              'touchrate': (lambda n: (tch(n), s(n, 'pts')), '{a} touches in {b} points'),
              'ta%': (lambda n: (s(n, 'ta'), thr(n)), '{a} throwaways on {b} throws'),
              'drop%': (lambda n: (s(n, 'drop'), s(n, 'rec') + s(n, 'drop')), '{a} drops on {b} passes thrown to them')}
@@ -380,7 +388,10 @@ def candidates(path, season='cur', rows=None):
             elif cfg['tag'] not in text: raise SystemExit(f'{k}: last-season question without "last season": {text}')
             C[k] = (c[0] if cfg['tag'] in c[0] else c[0] + ' ' + cfg['tag'], text) + c[2:]
     recent = {k for k, c in C.items() if (c[5] and c[5] in recent_games) or (not c[5] and c[6] in recent_tours)}
-    return C, {full(n): s(n, 'pts') for n in N}, pt_fame(rows), recent
+    # no catch, completion or touch questions about a game or tournament where catches weren't recorded
+    for k, c in list(C.items()):
+        if c[6] in NOCATCH and re.search(r'touch|catch|comp|from|to$', c[4]): del C[k]
+    return C, {full(n): S[n].get('pts', 0) for n in N}, pt_fame(rows), recent
 
 
 def situations(rows, add, lineup, catch, goal, E, touch):

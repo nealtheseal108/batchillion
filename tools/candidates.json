@@ -477,16 +477,16 @@
      43
     ],
     "Andrew Carneiro": [
-     2,
-     10
+     1,
+     9
     ],
     "Ben Horton": [
      2,
      17
     ],
     "Bryce": [
-     23,
-     99
+     16,
+     91
     ],
     "Carson Jewell": [
      3,
@@ -497,32 +497,28 @@
      41
     ],
     "Daniel": [
-     9,
-     68
-    ],
-    "Dylan Edwards": [
-     2,
-     5
+     8,
+     67
     ],
     "Elliot": [
      1,
      7
     ],
     "Gavin": [
-     14,
-     151
+     11,
+     148
     ],
     "JT": [
      1,
      6
     ],
     "Kent": [
-     7,
-     73
+     4,
+     69
     ],
     "Matthew Bain": [
-     2,
-     14
+     1,
+     13
     ],
     "Max": [
      6,
@@ -534,27 +530,27 @@
     ],
     "Nate": [
      13,
-     272
+     271
     ],
     "Neal": [
-     40,
-     171
+     36,
+     167
     ],
     "Noah Goldblatt": [
-     12,
-     113
+     9,
+     110
     ],
     "Oliver": [
-     21,
-     152
+     17,
+     147
     ],
     "Owen": [
-     15,
-     90
+     10,
+     85
     ],
     "Parker": [
-     10,
-     106
+     8,
+     104
     ]
    },
    "ratio": true,
@@ -563,26 +559,25 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.116,
-    "Andrew Carneiro": 0.2,
+    "Andrew Carneiro": 0.111,
     "Ben Horton": 0.118,
-    "Bryce": 0.232,
+    "Bryce": 0.176,
     "Carson Jewell": 0.032,
     "Centurion": 0.073,
-    "Daniel": 0.132,
-    "Dylan Edwards": 0.4,
+    "Daniel": 0.119,
     "Elliot": 0.143,
-    "Gavin": 0.093,
+    "Gavin": 0.074,
     "JT": 0.167,
-    "Kent": 0.096,
-    "Matthew Bain": 0.143,
+    "Kent": 0.058,
+    "Matthew Bain": 0.077,
     "Max": 0.113,
     "Micah": 0.056,
     "Nate": 0.048,
-    "Neal": 0.234,
-    "Noah Goldblatt": 0.106,
-    "Oliver": 0.138,
-    "Owen": 0.167,
-    "Parker": 0.094
+    "Neal": 0.216,
+    "Noah Goldblatt": 0.082,
+    "Oliver": 0.116,
+    "Owen": 0.118,
+    "Parker": 0.077
    }
   },
   {
@@ -1566,12 +1561,12 @@
      56
     ],
     "Andrew Carneiro": [
-     19,
-     19
+     16,
+     16
     ],
     "Bryce": [
-     126,
-     133
+     123,
+     128
     ],
     "Carson Jewell": [
      74,
@@ -1583,39 +1578,39 @@
     ],
     "Daniel": [
      65,
-     68
+     67
     ],
     "Drake": [
      5,
      5
     ],
     "Dylan Edwards": [
-     9,
-     9
+     5,
+     5
     ],
     "Elliot": [
      6,
      6
     ],
     "Ethan Berson": [
-     9,
-     9
+     8,
+     8
     ],
     "Gavin": [
-     165,
-     171
+     162,
+     166
     ],
     "Kent": [
-     59,
-     62
+     54,
+     56
     ],
     "King": [
-     15,
-     16
+     14,
+     14
     ],
     "Matthew Bain": [
-     16,
-     17
+     14,
+     15
     ],
     "Max": [
      57,
@@ -1626,24 +1621,24 @@
      42
     ],
     "Nate": [
-     228,
-     231
+     226,
+     228
     ],
     "Neal": [
      106,
-     112
+     110
     ],
     "Noah Goldblatt": [
      108,
      113
     ],
     "Oliver": [
-     140,
-     143
+     136,
+     139
     ],
     "Parker": [
-     126,
-     133
+     123,
+     130
     ],
     "Riley": [
      5,
@@ -1657,25 +1652,25 @@
    "values": {
     "Aashay Rathi": 0.982,
     "Andrew Carneiro": 1.0,
-    "Bryce": 0.947,
+    "Bryce": 0.961,
     "Carson Jewell": 0.974,
     "Centurion": 0.961,
-    "Daniel": 0.956,
+    "Daniel": 0.97,
     "Drake": 1.0,
     "Dylan Edwards": 1.0,
     "Elliot": 1.0,
     "Ethan Berson": 1.0,
-    "Gavin": 0.965,
-    "Kent": 0.952,
-    "King": 0.938,
-    "Matthew Bain": 0.941,
+    "Gavin": 0.976,
+    "Kent": 0.964,
+    "King": 1.0,
+    "Matthew Bain": 0.933,
     "Max": 1.0,
     "Micah": 0.976,
-    "Nate": 0.987,
-    "Neal": 0.946,
+    "Nate": 0.991,
+    "Neal": 0.964,
     "Noah Goldblatt": 0.956,
-    "Oliver": 0.979,
-    "Parker": 0.947,
+    "Oliver": 0.978,
+    "Parker": 0.946,
     "Riley": 1.0
    }
   },
@@ -1689,19 +1684,19 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 43,
-    "Bryce": 99,
+    "Bryce": 91,
     "Carson Jewell": 95,
     "Centurion": 41,
-    "Daniel": 68,
-    "Gavin": 151,
-    "Kent": 73,
+    "Daniel": 67,
+    "Gavin": 148,
+    "Kent": 69,
     "Max": 53,
-    "Nate": 272,
-    "Neal": 171,
-    "Noah Goldblatt": 113,
-    "Oliver": 152,
-    "Owen": 90,
-    "Parker": 106
+    "Nate": 271,
+    "Neal": 167,
+    "Noah Goldblatt": 110,
+    "Oliver": 147,
+    "Owen": 85,
+    "Parker": 104
    }
   },
   {
@@ -1715,12 +1710,12 @@
      53
     ],
     "Andrew Carneiro": [
-     10,
-     11
+     9,
+     9
     ],
     "Bryce": [
-     99,
-     123
+     91,
+     113
     ],
     "Carson Jewell": [
      95,
@@ -1731,36 +1726,36 @@
      46
     ],
     "Daniel": [
-     68,
-     88
+     67,
+     83
     ],
     "Elliot": [
      7,
      7
     ],
     "Gavin": [
-     151,
-     174
+     148,
+     167
     ],
     "JT": [
      6,
      8
     ],
     "Kent": [
-     73,
-     85
+     69,
+     78
     ],
     "King": [
      13,
-     16
+     15
     ],
     "Matthew Bain": [
-     14,
-     14
+     13,
+     13
     ],
     "Max": [
      53,
-     66
+     63
     ],
     "Micah": [
      36,
@@ -1771,24 +1766,28 @@
      6
     ],
     "Nate": [
-     272,
-     295
+     271,
+     292
+    ],
+    "Neal": [
+     167,
+     221
     ],
     "Noah Goldblatt": [
-     113,
-     134
+     110,
+     130
     ],
     "Oliver": [
-     152,
-     180
+     147,
+     172
     ],
     "Owen": [
-     90,
-     105
+     85,
+     100
     ],
     "Parker": [
-     106,
-     120
+     104,
+     116
     ],
     "Riley": [
      5,
@@ -1801,25 +1800,26 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.811,
-    "Andrew Carneiro": 0.909,
+    "Andrew Carneiro": 1.0,
     "Bryce": 0.805,
     "Carson Jewell": 0.833,
     "Centurion": 0.891,
-    "Daniel": 0.773,
+    "Daniel": 0.807,
     "Elliot": 1.0,
-    "Gavin": 0.868,
+    "Gavin": 0.886,
     "JT": 0.75,
-    "Kent": 0.859,
-    "King": 0.812,
+    "Kent": 0.885,
+    "King": 0.867,
     "Matthew Bain": 1.0,
-    "Max": 0.803,
+    "Max": 0.841,
     "Micah": 0.878,
     "Michael Sun": 0.833,
-    "Nate": 0.922,
-    "Noah Goldblatt": 0.843,
-    "Oliver": 0.844,
-    "Owen": 0.857,
-    "Parker": 0.883,
+    "Nate": 0.928,
+    "Neal": 0.756,
+    "Noah Goldblatt": 0.846,
+    "Oliver": 0.855,
+    "Owen": 0.85,
+    "Parker": 0.897,
     "Riley": 0.833
    }
   },
@@ -1833,24 +1833,24 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 43,
-    "Andrew Carneiro": 10,
+    "Andrew Carneiro": 9,
     "Ben Horton": 17,
-    "Bryce": 99,
+    "Bryce": 91,
     "Carson Jewell": 95,
     "Centurion": 41,
-    "Daniel": 68,
-    "Gavin": 151,
-    "Kent": 73,
+    "Daniel": 67,
+    "Gavin": 148,
+    "Kent": 69,
     "King": 13,
-    "Matthew Bain": 14,
+    "Matthew Bain": 13,
     "Max": 53,
     "Micah": 36,
-    "Nate": 272,
-    "Neal": 171,
-    "Noah Goldblatt": 113,
-    "Oliver": 152,
-    "Owen": 90,
-    "Parker": 106
+    "Nate": 271,
+    "Neal": 167,
+    "Noah Goldblatt": 110,
+    "Oliver": 147,
+    "Owen": 85,
+    "Parker": 104
    }
   },
   {
@@ -1859,41 +1859,45 @@
    "id": "comp85",
    "nf": "{a} completions on {b} throws",
    "parts": {
-    "Andrew Carneiro": [
-     10,
-     11
-    ],
     "Centurion": [
      41,
      46
     ],
     "Gavin": [
-     151,
-     174
+     148,
+     167
     ],
     "Kent": [
-     73,
-     85
+     69,
+     78
+    ],
+    "King": [
+     13,
+     15
     ],
     "Matthew Bain": [
-     14,
-     14
+     13,
+     13
     ],
     "Micah": [
      36,
      41
     ],
     "Nate": [
-     272,
-     295
+     271,
+     292
+    ],
+    "Oliver": [
+     147,
+     172
     ],
     "Owen": [
-     90,
-     105
+     85,
+     100
     ],
     "Parker": [
-     106,
-     120
+     104,
+     116
     ]
    },
    "ratio": true,
@@ -1901,15 +1905,16 @@
    "text": "who completed 85% or more of their throws this season (min 10 throws)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 0.909,
     "Centurion": 0.891,
-    "Gavin": 0.868,
-    "Kent": 0.859,
+    "Gavin": 0.886,
+    "Kent": 0.885,
+    "King": 0.867,
     "Matthew Bain": 1.0,
     "Micah": 0.878,
-    "Nate": 0.922,
-    "Owen": 0.857,
-    "Parker": 0.883
+    "Nate": 0.928,
+    "Oliver": 0.855,
+    "Owen": 0.85,
+    "Parker": 0.897
    }
   },
   {
@@ -2050,19 +2055,19 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 23,
-    "Andrew Carneiro": 17,
-    "Ben Horton": 17,
+    "Andrew Carneiro": 14,
+    "Ben Horton": 15,
     "Bryce": 10,
     "Centurion": 32,
     "Daniel": 46,
     "Gavin": 35,
-    "King": 13,
-    "Matthew Bain": 13,
+    "King": 12,
+    "Matthew Bain": 11,
     "Max": 34,
-    "Nate": 16,
+    "Nate": 15,
     "Neal": 69,
     "Noah Goldblatt": 56,
-    "Parker": 52
+    "Parker": 49
    }
   },
   {
@@ -2075,26 +2080,26 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 23,
-    "Andrew Carneiro": 17,
-    "Ben Horton": 17,
+    "Andrew Carneiro": 14,
+    "Ben Horton": 15,
     "Bryce": 10,
     "Carson Jewell": 8,
     "Centurion": 32,
     "Daniel": 46,
     "Elliot": 5,
-    "Ethan Berson": 7,
+    "Ethan Berson": 6,
     "Gavin": 35,
     "JT": 6,
     "Kent": 9,
-    "King": 13,
-    "Matthew Bain": 13,
+    "King": 12,
+    "Matthew Bain": 11,
     "Max": 34,
-    "Nate": 16,
+    "Nate": 15,
     "Neal": 69,
     "Noah Goldblatt": 56,
     "Oliver": 9,
     "Owen": 8,
-    "Parker": 52
+    "Parker": 49
    }
   },
   {
@@ -2107,23 +2112,23 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 23,
-    "Andrew Carneiro": 17,
-    "Ben Horton": 17,
+    "Andrew Carneiro": 14,
+    "Ben Horton": 15,
     "Bryce": 10,
     "Carson Jewell": 8,
     "Centurion": 32,
     "Daniel": 46,
     "Gavin": 35,
     "Kent": 9,
-    "King": 13,
-    "Matthew Bain": 13,
+    "King": 12,
+    "Matthew Bain": 11,
     "Max": 34,
-    "Nate": 16,
+    "Nate": 15,
     "Neal": 69,
     "Noah Goldblatt": 56,
     "Oliver": 9,
     "Owen": 8,
-    "Parker": 52
+    "Parker": 49
    }
   },
   {
@@ -2382,7 +2387,7 @@
     "Aashay Rathi": 1,
     "Carson Jewell": 1,
     "Eli Card": 1,
-    "Ethan Berson": 2,
+    "Ethan Berson": 1,
     "Neal": 2,
     "Noah Goldblatt": 1
    }
@@ -2466,7 +2471,6 @@
    "text": "who caught a pass from Daniel on D points this season",
    "tour": "",
    "values": {
-    "Ben Horton": 1,
     "Centurion": 1,
     "Drake": 1,
     "Elliot": 2,
@@ -2568,7 +2572,7 @@
     "Neal": 2,
     "Noah Goldblatt": 3,
     "Oliver": 1,
-    "Parker": 2
+    "Parker": 1
    }
   },
   {
@@ -2645,7 +2649,6 @@
    "text": "who caught a pass from Matthew Bain on D points this season",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Centurion": 2,
     "Daniel": 1,
@@ -2730,8 +2733,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 6,
-    "Andrew Carneiro": 12,
-    "Ben Horton": 7,
+    "Andrew Carneiro": 11,
+    "Ben Horton": 6,
     "Bryce": 1,
     "Carson Jewell": 1,
     "Centurion": 10,
@@ -2743,7 +2746,7 @@
     "JT": 2,
     "Kent": 1,
     "King": 6,
-    "Matthew Bain": 6,
+    "Matthew Bain": 5,
     "Max": 12,
     "Micah": 1,
     "Michael Sun": 1,
@@ -2751,7 +2754,7 @@
     "Noah Goldblatt": 16,
     "Oliver": 1,
     "Owen": 1,
-    "Parker": 11,
+    "Parker": 10,
     "Peter D": 1,
     "Ryan B": 2
    }
@@ -2766,7 +2769,6 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2,
-    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Bryce": 1,
     "Centurion": 8,
@@ -2775,13 +2777,12 @@
     "Ethan Berson": 2,
     "Gavin": 2,
     "King": 1,
-    "Matthew Bain": 1,
     "Max": 4,
     "Nate": 1,
     "Neal": 16,
     "Oliver": 1,
     "Owen": 2,
-    "Parker": 10
+    "Parker": 9
    }
   },
   {
@@ -2831,14 +2832,13 @@
     "Ben Horton": 4,
     "Centurion": 2,
     "Daniel": 7,
-    "Eli Card": 1,
     "Gavin": 2,
     "JT": 1,
     "Kent": 1,
     "King": 2,
     "Matthew Bain": 2,
     "Max": 3,
-    "Nate": 2,
+    "Nate": 1,
     "Neal": 6,
     "Noah Goldblatt": 8,
     "Riley": 2
@@ -2853,7 +2853,6 @@
    "text": "who caught a pass from Peter D on D points this season",
    "tour": "",
    "values": {
-    "King": 1,
     "Max": 1
    }
   },
@@ -2907,40 +2906,28 @@
    "nf": "{a} drops on {b} passes thrown to them",
    "parts": {
     "Ben Horton": [
-     7,
-     39
-    ],
-    "Bryce": [
-     7,
-     133
+     5,
+     35
     ],
     "JT": [
      2,
      12
     ],
-    "King": [
-     1,
-     16
-    ],
     "Matthew Bain": [
      1,
-     17
+     15
     ],
     "Michael Sun": [
      3,
      12
     ],
-    "Neal": [
-     6,
-     112
-    ],
     "Owen": [
-     14,
-     133
+     13,
+     125
     ],
     "Parker": [
      7,
-     133
+     130
     ]
    },
    "ratio": true,
@@ -2948,15 +2935,12 @@
    "text": "who dropped 5% or more of the passes thrown to them this season (min 5 catches)",
    "tour": "",
    "values": {
-    "Ben Horton": 0.179,
-    "Bryce": 0.053,
+    "Ben Horton": 0.143,
     "JT": 0.167,
-    "King": 0.062,
-    "Matthew Bain": 0.059,
+    "Matthew Bain": 0.067,
     "Michael Sun": 0.25,
-    "Neal": 0.054,
-    "Owen": 0.105,
-    "Parker": 0.053
+    "Owen": 0.104,
+    "Parker": 0.054
    }
   },
   {
@@ -2993,9 +2977,7 @@
     "Aashay Rathi": 1,
     "Carson Jewell": 1,
     "Gavin": 1,
-    "Matthew Bain": 1,
-    "Neal": 12,
-    "Noah Goldblatt": 1
+    "Neal": 11
    }
   },
   {
@@ -3009,10 +2991,9 @@
    "values": {
     "Bryce": 1,
     "Centurion": 1,
-    "Daniel": 1,
     "King": 1,
     "Matthew Bain": 1,
-    "Neal": 7,
+    "Neal": 6,
     "Noah Goldblatt": 1,
     "Parker": 4
    }
@@ -3135,8 +3116,7 @@
    "tour": "",
    "values": {
     "Andrew Carneiro": 1,
-    "Neal": 1,
-    "Parker": 1
+    "Neal": 1
    }
   },
   {
@@ -3163,7 +3143,7 @@
    "text": "who completed a pass to Ethan Berson on D points this season",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "King": 1,
     "Noah Goldblatt": 2,
     "Oliver": 1,
@@ -3241,8 +3221,7 @@
     "Gavin": 1,
     "Neal": 6,
     "Noah Goldblatt": 1,
-    "Parker": 2,
-    "Peter D": 1
+    "Parker": 2
    }
   },
   {
@@ -3256,8 +3235,7 @@
    "values": {
     "Centurion": 3,
     "Max": 1,
-    "Neal": 6,
-    "Noah Goldblatt": 1,
+    "Neal": 5,
     "Parker": 2
    }
   },
@@ -3329,7 +3307,7 @@
     "Neal": 1,
     "Noah Goldblatt": 1,
     "Oliver": 4,
-    "Parker": 2
+    "Parker": 1
    }
   },
   {
@@ -3433,13 +3411,13 @@
     "Centurion": 5,
     "Daniel": 3,
     "Ethan Berson": 1,
-    "Gavin": 2,
+    "Gavin": 1,
     "Kent": 1,
     "Matthew Bain": 3,
     "Max": 4,
     "Nate": 2,
-    "Neal": 11,
-    "Noah Goldblatt": 10,
+    "Neal": 10,
+    "Noah Goldblatt": 9,
     "Oliver": 1,
     "Owen": 2,
     "Riley": 1
@@ -3491,24 +3469,23 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 45,
-    "Andrew Carneiro": 26,
-    "Ben Horton": 31,
+    "Andrew Carneiro": 21,
+    "Ben Horton": 28,
     "Bryce": 20,
     "Carson Jewell": 18,
     "Centurion": 63,
-    "Daniel": 107,
-    "Ethan Berson": 13,
-    "Gavin": 73,
+    "Daniel": 102,
+    "Gavin": 71,
     "Kent": 20,
-    "King": 25,
-    "Matthew Bain": 24,
-    "Max": 75,
-    "Nate": 34,
-    "Neal": 236,
-    "Noah Goldblatt": 129,
+    "King": 23,
+    "Matthew Bain": 21,
+    "Max": 72,
+    "Nate": 33,
+    "Neal": 226,
+    "Noah Goldblatt": 125,
     "Oliver": 18,
     "Owen": 16,
-    "Parker": 102
+    "Parker": 95
    }
   },
   {
@@ -3521,27 +3498,27 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 45,
-    "Andrew Carneiro": 26,
-    "Ben Horton": 31,
+    "Andrew Carneiro": 21,
+    "Ben Horton": 28,
     "Bryce": 20,
     "Carson Jewell": 18,
     "Centurion": 63,
-    "Daniel": 107,
+    "Daniel": 102,
     "Elliot": 11,
-    "Ethan Berson": 13,
-    "Gavin": 73,
+    "Ethan Berson": 12,
+    "Gavin": 71,
     "JT": 12,
     "Kent": 20,
-    "King": 25,
-    "Matthew Bain": 24,
-    "Max": 75,
+    "King": 23,
+    "Matthew Bain": 21,
+    "Max": 72,
     "Micah": 6,
-    "Nate": 34,
-    "Neal": 236,
-    "Noah Goldblatt": 129,
+    "Nate": 33,
+    "Neal": 226,
+    "Noah Goldblatt": 125,
     "Oliver": 18,
     "Owen": 16,
-    "Parker": 102
+    "Parker": 95
    }
   },
   {
@@ -3555,16 +3532,16 @@
      55
     ],
     "Andrew Carneiro": [
-     10,
-     19
+     7,
+     16
     ],
     "Ben Horton": [
-     7,
-     32
+     5,
+     30
     ],
     "Bryce": [
-     19,
-     126
+     17,
+     123
     ],
     "Carson Jewell": [
      4,
@@ -3583,32 +3560,28 @@
      5
     ],
     "Dylan Edwards": [
-     6,
-     9
-    ],
-    "Ethan Berson": [
-     1,
-     9
+     2,
+     5
     ],
     "Gavin": [
-     19,
-     165
+     16,
+     162
     ],
     "JT": [
      2,
      10
     ],
     "Kent": [
-     11,
-     59
+     7,
+     54
     ],
     "King": [
-     2,
-     15
+     1,
+     14
     ],
     "Matthew Bain": [
-     3,
-     16
+     1,
+     14
     ],
     "Max": [
      7,
@@ -3631,16 +3604,16 @@
      108
     ],
     "Oliver": [
-     11,
-     140
+     8,
+     136
     ],
     "Owen": [
-     22,
-     119
+     16,
+     112
     ],
     "Parker": [
-     15,
-     126
+     12,
+     123
     ]
    },
    "ratio": true,
@@ -3649,28 +3622,27 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.127,
-    "Andrew Carneiro": 0.526,
-    "Ben Horton": 0.219,
-    "Bryce": 0.151,
+    "Andrew Carneiro": 0.438,
+    "Ben Horton": 0.167,
+    "Bryce": 0.138,
     "Carson Jewell": 0.054,
     "Centurion": 0.102,
     "Daniel": 0.062,
     "Drake": 0.6,
-    "Dylan Edwards": 0.667,
-    "Ethan Berson": 0.111,
-    "Gavin": 0.115,
+    "Dylan Edwards": 0.4,
+    "Gavin": 0.099,
     "JT": 0.2,
-    "Kent": 0.186,
-    "King": 0.133,
-    "Matthew Bain": 0.188,
+    "Kent": 0.13,
+    "King": 0.071,
+    "Matthew Bain": 0.071,
     "Max": 0.123,
     "Micah": 0.146,
     "Michael Sun": 0.333,
     "Neal": 0.057,
     "Noah Goldblatt": 0.083,
-    "Oliver": 0.079,
-    "Owen": 0.185,
-    "Parker": 0.119
+    "Oliver": 0.059,
+    "Owen": 0.143,
+    "Parker": 0.098
    }
   },
   {
@@ -3754,7 +3726,7 @@
     "Aashay Rathi": 1,
     "Carson Jewell": 1,
     "Eli Card": 1,
-    "Ethan Berson": 2,
+    "Ethan Berson": 1,
     "Neal": 3,
     "Noah Goldblatt": 1,
     "Ryan B": 1
@@ -3792,19 +3764,18 @@
     "Ben Horton": 4,
     "Carson Jewell": 3,
     "Centurion": 1,
-    "Dylan Edwards": 1,
     "Ethan Berson": 2,
-    "Gavin": 11,
+    "Gavin": 9,
     "JT": 1,
-    "Kent": 3,
+    "Kent": 2,
     "Max": 2,
     "Micah": 4,
     "Michael Sun": 3,
     "Nate": 19,
     "Neal": 3,
     "Noah Goldblatt": 1,
-    "Oliver": 18,
-    "Owen": 13,
+    "Oliver": 15,
+    "Owen": 12,
     "Parker": 5
    }
   },
@@ -3870,7 +3841,6 @@
    "text": "who caught a pass from Daniel this season",
    "tour": "",
    "values": {
-    "Ben Horton": 1,
     "Bryce": 1,
     "Carson Jewell": 2,
     "Centurion": 1,
@@ -3909,10 +3879,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Bryce": 1,
     "Max": 1,
-    "Noah Goldblatt": 1,
-    "Owen": 1
+    "Noah Goldblatt": 1
    }
   },
   {
@@ -3977,12 +3945,12 @@
     "King": 1,
     "Max": 1,
     "Micah": 4,
-    "Nate": 44,
+    "Nate": 43,
     "Neal": 3,
     "Noah Goldblatt": 9,
     "Oliver": 17,
-    "Owen": 13,
-    "Parker": 9,
+    "Owen": 12,
+    "Parker": 8,
     "Riley": 1
    }
   },
@@ -4016,14 +3984,13 @@
     "Bryce": 8,
     "Carson Jewell": 3,
     "Daniel": 1,
-    "Dylan Edwards": 1,
     "Gavin": 8,
     "JT": 1,
     "Nate": 21,
     "Neal": 2,
     "Noah Goldblatt": 3,
     "Oliver": 8,
-    "Owen": 8,
+    "Owen": 5,
     "Parker": 4
    }
   },
@@ -4069,7 +4036,6 @@
    "text": "who caught a pass from Matthew Bain this season",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Centurion": 2,
     "Daniel": 1,
@@ -4158,7 +4124,7 @@
     "Daniel": 2,
     "Elliot": 1,
     "Gavin": 41,
-    "Kent": 21,
+    "Kent": 20,
     "King": 1,
     "Max": 5,
     "Micah": 10,
@@ -4180,8 +4146,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 9,
-    "Andrew Carneiro": 13,
-    "Ben Horton": 9,
+    "Andrew Carneiro": 12,
+    "Ben Horton": 8,
     "Bryce": 3,
     "Carson Jewell": 1,
     "Centurion": 11,
@@ -4193,7 +4159,7 @@
     "JT": 2,
     "Kent": 4,
     "King": 7,
-    "Matthew Bain": 6,
+    "Matthew Bain": 5,
     "Max": 16,
     "Micah": 3,
     "Michael Sun": 1,
@@ -4201,7 +4167,7 @@
     "Noah Goldblatt": 21,
     "Oliver": 5,
     "Owen": 6,
-    "Parker": 14,
+    "Parker": 13,
     "Peter D": 1,
     "Ryan B": 2
    }
@@ -4216,7 +4182,6 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2,
-    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Bryce": 3,
     "Carson Jewell": 2,
@@ -4229,14 +4194,13 @@
     "JT": 1,
     "Kent": 1,
     "King": 1,
-    "Matthew Bain": 1,
     "Max": 4,
     "Micah": 1,
     "Nate": 4,
     "Neal": 25,
     "Oliver": 7,
     "Owen": 6,
-    "Parker": 16,
+    "Parker": 15,
     "Riley": 1
    }
   },
@@ -4251,18 +4215,18 @@
    "values": {
     "Aashay Rathi": 4,
     "Ben Horton": 2,
-    "Bryce": 15,
+    "Bryce": 13,
     "Carson Jewell": 6,
     "Ethan Berson": 1,
-    "Gavin": 23,
-    "Kent": 12,
+    "Gavin": 22,
+    "Kent": 11,
     "Max": 4,
     "Micah": 5,
     "Michael Sun": 1,
     "Nate": 47,
     "Neal": 1,
     "Noah Goldblatt": 5,
-    "Owen": 19,
+    "Owen": 18,
     "Parker": 6
    }
   },
@@ -4279,17 +4243,17 @@
     "Andrew Carneiro": 1,
     "Bryce": 19,
     "Carson Jewell": 6,
-    "Dylan Edwards": 3,
+    "Dylan Edwards": 1,
     "Ethan Berson": 1,
     "Gavin": 10,
-    "Kent": 3,
+    "Kent": 1,
     "Matthew Bain": 1,
     "Max": 1,
     "Micah": 6,
     "Nate": 14,
     "Neal": 1,
     "Noah Goldblatt": 2,
-    "Oliver": 8,
+    "Oliver": 7,
     "Parker": 13
    }
   },
@@ -4309,14 +4273,13 @@
     "Centurion": 4,
     "Daniel": 10,
     "Drake": 1,
-    "Eli Card": 1,
     "Gavin": 4,
     "JT": 3,
     "Kent": 1,
     "King": 2,
     "Matthew Bain": 2,
     "Max": 3,
-    "Nate": 19,
+    "Nate": 18,
     "Neal": 7,
     "Noah Goldblatt": 10,
     "Oliver": 8,
@@ -4333,7 +4296,6 @@
    "text": "who caught a pass from Peter D this season",
    "tour": "",
    "values": {
-    "King": 1,
     "Max": 1
    }
   },
@@ -4362,8 +4324,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 14,
-    "Ben Horton": 13,
-    "Bryce": 18,
+    "Ben Horton": 12,
+    "Bryce": 17,
     "Carson Jewell": 15,
     "Centurion": 13,
     "Daniel": 16,
@@ -4374,7 +4336,7 @@
     "Neal": 20,
     "Noah Goldblatt": 19,
     "Oliver": 15,
-    "Owen": 13,
+    "Owen": 12,
     "Parker": 18
    }
   },
@@ -5575,69 +5537,6 @@
     "Noah Goldblatt": 4,
     "Oliver": 7,
     "Owen": 8
-   }
-  },
-  {
-   "concept": "game-catch",
-   "game": "hucksgivingdavidson",
-   "id": "gc-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "caught it in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who caught the disc in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 2,
-    "Gavin": 1,
-    "Kent": 3,
-    "Matthew Bain": 1,
-    "Nate": 1,
-    "Oliver": 3,
-    "Owen": 2,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "game-catch",
-   "game": "hucksgivingdavidsonalum",
-   "id": "gc-hucksgivingdavidsonalum",
-   "ratio": false,
-   "recent": true,
-   "short": "caught it in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "text": "who caught the disc in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Dylan Edwards": 2,
-    "Eli Card": 1,
-    "Gavin": 1,
-    "Kent": 2,
-    "Nate": 1,
-    "Owen": 3,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "game-catch",
-   "game": "hucksgivingelon",
-   "id": "gc-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "caught it in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who caught the disc in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 2,
-    "Ben Horton": 2,
-    "Bryce": 1,
-    "Dylan Edwards": 2,
-    "Ethan Berson": 1,
-    "Gavin": 1,
-    "King": 1,
-    "Matthew Bain": 1,
-    "Oliver": 1,
-    "Owen": 2,
-    "Parker": 1
    }
   },
   {
@@ -7424,67 +7323,6 @@
   },
   {
    "concept": "game-comp",
-   "game": "hucksgivingdavidson",
-   "id": "gk-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a throw in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who completed a throw in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 3,
-    "Dylan Edwards": 1,
-    "Kent": 1,
-    "Nate": 1,
-    "Neal": 2,
-    "Oliver": 3,
-    "Owen": 2,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "game-comp",
-   "game": "hucksgivingdavidsonalum",
-   "id": "gk-hucksgivingdavidsonalum",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a throw in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "text": "who completed a throw in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 4,
-    "Gavin": 2,
-    "Kent": 2,
-    "Matthew Bain": 1,
-    "Owen": 2,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "game-comp",
-   "game": "hucksgivingelon",
-   "id": "gk-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a throw in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who completed a throw in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Bryce": 1,
-    "Daniel": 1,
-    "Dylan Edwards": 1,
-    "Gavin": 1,
-    "Kent": 1,
-    "Neal": 2,
-    "Noah Goldblatt": 3,
-    "Oliver": 2,
-    "Owen": 1,
-    "Peter D": 1
-   }
-  },
-  {
-   "concept": "game-comp",
    "game": "scrimdarkside",
    "id": "gk-scrimdarkside",
    "ratio": false,
@@ -8699,86 +8537,6 @@
   },
   {
    "concept": "game-touch",
-   "game": "hucksgivingdavidson",
-   "id": "gt-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 5,
-    "Daniel": 3,
-    "Dylan Edwards": 3,
-    "Gavin": 3,
-    "Kent": 5,
-    "Matthew Bain": 1,
-    "Max": 1,
-    "Nate": 3,
-    "Neal": 5,
-    "Oliver": 8,
-    "Owen": 4,
-    "Parker": 2
-   }
-  },
-  {
-   "concept": "game-touch",
-   "game": "hucksgivingdavidsonalum",
-   "id": "gt-hucksgivingdavidsonalum",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Bryce": 5,
-    "Daniel": 1,
-    "Dylan Edwards": 2,
-    "Eli Card": 1,
-    "Gavin": 5,
-    "Kent": 5,
-    "Matthew Bain": 1,
-    "Nate": 1,
-    "Neal": 1,
-    "Noah Goldblatt": 1,
-    "Oliver": 1,
-    "Owen": 5,
-    "Parker": 4
-   }
-  },
-  {
-   "concept": "game-touch",
-   "game": "hucksgivingelon",
-   "id": "gt-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 4,
-    "Ben Horton": 3,
-    "Bryce": 3,
-    "Daniel": 1,
-    "Dylan Edwards": 3,
-    "Ethan Berson": 1,
-    "Gavin": 2,
-    "Kent": 2,
-    "King": 2,
-    "Matthew Bain": 1,
-    "Max": 2,
-    "Nate": 1,
-    "Neal": 4,
-    "Noah Goldblatt": 3,
-    "Oliver": 3,
-    "Owen": 3,
-    "Parker": 1,
-    "Peter D": 1
-   }
-  },
-  {
-   "concept": "game-touch",
    "game": "scrimdarkside",
    "id": "gt-scrimdarkside",
    "ratio": false,
@@ -8925,52 +8683,6 @@
     "Noah Goldblatt": 48,
     "Owen": 21,
     "Parker": 52
-   }
-  },
-  {
-   "concept": "game-touchN",
-   "game": "hucksgivingdavidson",
-   "id": "gt2-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "2+ touches in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc 2 or more times in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 5,
-    "Daniel": 3,
-    "Dylan Edwards": 3,
-    "Gavin": 3,
-    "Kent": 5,
-    "Nate": 3,
-    "Neal": 5,
-    "Oliver": 8,
-    "Owen": 4,
-    "Parker": 2
-   }
-  },
-  {
-   "concept": "game-touchN",
-   "game": "hucksgivingelon",
-   "id": "gt2-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "2+ touches in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc 2 or more times in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 4,
-    "Ben Horton": 3,
-    "Bryce": 3,
-    "Dylan Edwards": 3,
-    "Gavin": 2,
-    "Kent": 2,
-    "King": 2,
-    "Max": 2,
-    "Neal": 4,
-    "Noah Goldblatt": 3,
-    "Oliver": 3,
-    "Owen": 3
    }
   },
   {
@@ -9570,67 +9282,6 @@
   },
   {
    "concept": "game-dtouch",
-   "game": "hucksgivingdavidson",
-   "id": "gtd-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on D points in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on D points in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Daniel": 3,
-    "Matthew Bain": 1,
-    "Max": 1,
-    "Nate": 1,
-    "Neal": 5,
-    "Parker": 2
-   }
-  },
-  {
-   "concept": "game-dtouch",
-   "game": "hucksgivingdavidsonalum",
-   "id": "gtd-hucksgivingdavidsonalum",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on D points in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on D points in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Daniel": 1,
-    "Eli Card": 1,
-    "Gavin": 2,
-    "Matthew Bain": 1,
-    "Neal": 1,
-    "Noah Goldblatt": 1,
-    "Parker": 4
-   }
-  },
-  {
-   "concept": "game-dtouch",
-   "game": "hucksgivingelon",
-   "id": "gtd-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on D points in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on D points in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 4,
-    "Ben Horton": 3,
-    "Daniel": 1,
-    "Ethan Berson": 1,
-    "King": 2,
-    "Matthew Bain": 1,
-    "Max": 2,
-    "Neal": 4,
-    "Noah Goldblatt": 3,
-    "Parker": 1,
-    "Peter D": 1
-   }
-  },
-  {
-   "concept": "game-dtouch",
    "game": "scrimduke",
    "id": "gtd-scrimduke",
    "ratio": false,
@@ -9972,63 +9623,6 @@
   },
   {
    "concept": "game-otouch",
-   "game": "hucksgivingdavidson",
-   "id": "gto-hucksgivingdavidson",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on O points in the Davidson game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on O points in the Davidson game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 5,
-    "Dylan Edwards": 3,
-    "Gavin": 3,
-    "Kent": 5,
-    "Nate": 2,
-    "Oliver": 8,
-    "Owen": 4
-   }
-  },
-  {
-   "concept": "game-otouch",
-   "game": "hucksgivingdavidsonalum",
-   "id": "gto-hucksgivingdavidsonalum",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on O points in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on O points in the Davidson Alum game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 5,
-    "Dylan Edwards": 2,
-    "Gavin": 3,
-    "Kent": 5,
-    "Nate": 1,
-    "Oliver": 1,
-    "Owen": 5
-   }
-  },
-  {
-   "concept": "game-otouch",
-   "game": "hucksgivingelon",
-   "id": "gto-hucksgivingelon",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on O points in the Elon game at Hucksgiving (Nov 15)",
-   "text": "who touched the disc (a catch or a throw) on O points in the Elon game at Hucksgiving (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 3,
-    "Dylan Edwards": 3,
-    "Gavin": 2,
-    "Kent": 2,
-    "Nate": 1,
-    "Oliver": 3,
-    "Owen": 3
-   }
-  },
-  {
-   "concept": "game-otouch",
    "game": "scrimdarkside",
    "id": "gto-scrimdarkside",
    "ratio": false,
@@ -10155,19 +9749,19 @@
    "values": {
     "Aashay Rathi": 32,
     "Ben Horton": 15,
-    "Bryce": 116,
+    "Bryce": 113,
     "Carson Jewell": 66,
     "Centurion": 17,
     "Daniel": 19,
-    "Gavin": 130,
-    "Kent": 50,
+    "Gavin": 127,
+    "Kent": 45,
     "Max": 23,
     "Micah": 38,
-    "Nate": 212,
+    "Nate": 211,
     "Neal": 37,
     "Noah Goldblatt": 52,
-    "Oliver": 131,
-    "Owen": 111,
+    "Oliver": 127,
+    "Owen": 104,
     "Parker": 74
    }
   },
@@ -10182,22 +9776,21 @@
    "values": {
     "Aashay Rathi": 32,
     "Ben Horton": 15,
-    "Bryce": 116,
+    "Bryce": 113,
     "Carson Jewell": 66,
     "Centurion": 17,
     "Daniel": 19,
-    "Dylan Edwards": 7,
-    "Gavin": 130,
+    "Gavin": 127,
     "JT": 4,
-    "Kent": 50,
+    "Kent": 45,
     "Max": 23,
     "Micah": 38,
     "Michael Sun": 6,
-    "Nate": 212,
+    "Nate": 211,
     "Neal": 37,
     "Noah Goldblatt": 52,
-    "Oliver": 131,
-    "Owen": 111,
+    "Oliver": 127,
+    "Owen": 104,
     "Parker": 74
    }
   },
@@ -10212,19 +9805,19 @@
    "values": {
     "Aashay Rathi": 32,
     "Ben Horton": 15,
-    "Bryce": 116,
+    "Bryce": 113,
     "Carson Jewell": 66,
     "Centurion": 17,
     "Daniel": 19,
-    "Gavin": 130,
-    "Kent": 50,
+    "Gavin": 127,
+    "Kent": 45,
     "Max": 23,
     "Micah": 38,
-    "Nate": 212,
+    "Nate": 211,
     "Neal": 37,
     "Noah Goldblatt": 52,
-    "Oliver": 131,
-    "Owen": 111,
+    "Oliver": 127,
+    "Owen": 104,
     "Parker": 74
    }
   },
@@ -10313,18 +9906,17 @@
     "Aashay Rathi": 5,
     "Ben Horton": 3,
     "Carson Jewell": 3,
-    "Dylan Edwards": 1,
     "Ethan Berson": 2,
-    "Gavin": 10,
-    "Kent": 2,
+    "Gavin": 8,
+    "Kent": 1,
     "Max": 1,
     "Micah": 4,
     "Michael Sun": 2,
     "Nate": 19,
     "Neal": 1,
     "Noah Goldblatt": 1,
-    "Oliver": 18,
-    "Owen": 12,
+    "Oliver": 15,
+    "Owen": 11,
     "Parker": 5
    }
   },
@@ -10414,9 +10006,7 @@
    "text": "who caught a pass from Dylan Edwards on O points this season",
    "tour": "",
    "values": {
-    "Bryce": 1,
-    "Noah Goldblatt": 1,
-    "Owen": 1
+    "Noah Goldblatt": 1
    }
   },
   {
@@ -10460,11 +10050,11 @@
     "Daniel": 1,
     "Kent": 1,
     "Micah": 4,
-    "Nate": 41,
+    "Nate": 40,
     "Neal": 1,
     "Noah Goldblatt": 6,
     "Oliver": 16,
-    "Owen": 13,
+    "Owen": 12,
     "Parker": 7,
     "Riley": 1
    }
@@ -10493,13 +10083,12 @@
     "Aashay Rathi": 1,
     "Bryce": 7,
     "Carson Jewell": 3,
-    "Dylan Edwards": 1,
     "Gavin": 5,
     "Nate": 19,
     "Neal": 2,
     "Noah Goldblatt": 3,
     "Oliver": 8,
-    "Owen": 7,
+    "Owen": 4,
     "Parker": 3
    }
   },
@@ -10613,7 +10202,7 @@
     "Centurion": 8,
     "Daniel": 1,
     "Gavin": 39,
-    "Kent": 21,
+    "Kent": 20,
     "King": 1,
     "Max": 5,
     "Micah": 9,
@@ -10691,17 +10280,17 @@
    "values": {
     "Aashay Rathi": 4,
     "Ben Horton": 2,
-    "Bryce": 15,
+    "Bryce": 13,
     "Carson Jewell": 6,
-    "Gavin": 22,
-    "Kent": 12,
+    "Gavin": 21,
+    "Kent": 11,
     "Max": 4,
     "Micah": 5,
     "Michael Sun": 1,
     "Nate": 43,
     "Neal": 1,
     "Noah Goldblatt": 4,
-    "Owen": 18,
+    "Owen": 17,
     "Parker": 5
    }
   },
@@ -10718,16 +10307,15 @@
     "Andrew Carneiro": 1,
     "Bryce": 18,
     "Carson Jewell": 6,
-    "Dylan Edwards": 3,
+    "Dylan Edwards": 1,
     "Gavin": 9,
-    "Kent": 2,
     "Matthew Bain": 1,
     "Max": 1,
     "Micah": 6,
     "Nate": 14,
     "Neal": 1,
     "Noah Goldblatt": 1,
-    "Oliver": 8,
+    "Oliver": 7,
     "Parker": 11
    }
   },
@@ -10834,14 +10422,13 @@
     "Carson Jewell": 8,
     "Centurion": 1,
     "Daniel": 1,
-    "Dylan Edwards": 1,
     "Gavin": 11,
     "Kent": 7,
     "Micah": 1,
     "Nate": 33,
     "Neal": 2,
     "Noah Goldblatt": 2,
-    "Oliver": 15,
+    "Oliver": 13,
     "Owen": 18,
     "Parker": 6
    }
@@ -10930,11 +10517,9 @@
    "text": "who completed a pass to Dylan Edwards on O points this season",
    "tour": "",
    "values": {
-    "Bryce": 1,
     "Carson Jewell": 1,
-    "Kent": 1,
     "Neal": 1,
-    "Owen": 3
+    "Owen": 1
    }
   },
   {
@@ -10984,7 +10569,7 @@
    "values": {
     "Aashay Rathi": 4,
     "Ben Horton": 1,
-    "Bryce": 10,
+    "Bryce": 8,
     "Carson Jewell": 11,
     "Centurion": 4,
     "Daniel": 2,
@@ -10994,7 +10579,7 @@
     "Nate": 39,
     "Neal": 3,
     "Noah Goldblatt": 8,
-    "Oliver": 22,
+    "Oliver": 21,
     "Owen": 9,
     "Parker": 2,
     "Riley": 1
@@ -11024,15 +10609,14 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 3,
-    "Bryce": 2,
+    "Bryce": 1,
     "Carson Jewell": 2,
     "Gavin": 1,
     "Micah": 1,
-    "Nate": 21,
+    "Nate": 20,
     "Neal": 3,
     "Noah Goldblatt": 1,
-    "Oliver": 12,
-    "Owen": 2
+    "Oliver": 11
    }
   },
   {
@@ -11145,7 +10729,7 @@
     "Bryce": 19,
     "Carson Jewell": 22,
     "Centurion": 3,
-    "Gavin": 41,
+    "Gavin": 40,
     "Kent": 19,
     "Luke Sellers": 1,
     "Max": 4,
@@ -11219,7 +10803,7 @@
    "text": "who completed a pass to Oliver on O points this season",
    "tour": "",
    "values": {
-    "Bryce": 18,
+    "Bryce": 15,
     "Carson Jewell": 9,
     "Centurion": 1,
     "Daniel": 1,
@@ -11231,7 +10815,7 @@
     "Nate": 38,
     "Neal": 4,
     "Noah Goldblatt": 6,
-    "Owen": 8,
+    "Owen": 7,
     "Parker": 8
    }
   },
@@ -11245,16 +10829,15 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Bryce": 12,
+    "Bryce": 11,
     "Carson Jewell": 9,
-    "Dylan Edwards": 1,
-    "Gavin": 13,
-    "Kent": 7,
+    "Gavin": 12,
+    "Kent": 4,
     "Micah": 4,
     "Nate": 27,
     "Neal": 5,
     "Noah Goldblatt": 4,
-    "Oliver": 18,
+    "Oliver": 17,
     "Parker": 9
    }
   },
@@ -11320,19 +10903,19 @@
    "values": {
     "Aashay Rathi": 63,
     "Ben Horton": 27,
-    "Bryce": 229,
+    "Bryce": 216,
     "Carson Jewell": 170,
     "Centurion": 32,
     "Daniel": 46,
-    "Gavin": 266,
-    "Kent": 124,
+    "Gavin": 258,
+    "Kent": 112,
     "Max": 48,
     "Micah": 76,
-    "Nate": 489,
+    "Nate": 485,
     "Neal": 101,
     "Noah Goldblatt": 113,
-    "Oliver": 302,
-    "Owen": 206,
+    "Oliver": 290,
+    "Owen": 194,
     "Parker": 144
    }
   },
@@ -11346,25 +10929,25 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 55,
-    "Andrew Carneiro": 19,
-    "Ben Horton": 32,
-    "Bryce": 126,
+    "Andrew Carneiro": 16,
+    "Ben Horton": 30,
+    "Bryce": 123,
     "Carson Jewell": 74,
     "Centurion": 49,
     "Daniel": 65,
-    "Gavin": 165,
+    "Gavin": 162,
     "JT": 10,
-    "Kent": 59,
-    "King": 15,
-    "Matthew Bain": 16,
+    "Kent": 54,
+    "King": 14,
+    "Matthew Bain": 14,
     "Max": 57,
     "Micah": 41,
-    "Nate": 228,
+    "Nate": 226,
     "Neal": 106,
     "Noah Goldblatt": 108,
-    "Oliver": 140,
-    "Owen": 119,
-    "Parker": 126
+    "Oliver": 136,
+    "Owen": 112,
+    "Parker": 123
    }
   },
   {
@@ -11377,24 +10960,24 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 55,
-    "Andrew Carneiro": 19,
-    "Ben Horton": 32,
-    "Bryce": 126,
+    "Andrew Carneiro": 16,
+    "Ben Horton": 30,
+    "Bryce": 123,
     "Carson Jewell": 74,
     "Centurion": 49,
     "Daniel": 65,
-    "Gavin": 165,
-    "Kent": 59,
-    "King": 15,
-    "Matthew Bain": 16,
+    "Gavin": 162,
+    "Kent": 54,
+    "King": 14,
+    "Matthew Bain": 14,
     "Max": 57,
     "Micah": 41,
-    "Nate": 228,
+    "Nate": 226,
     "Neal": 106,
     "Noah Goldblatt": 108,
-    "Oliver": 140,
-    "Owen": 119,
-    "Parker": 126
+    "Oliver": 136,
+    "Owen": 112,
+    "Parker": 123
    }
   },
   {
@@ -11407,18 +10990,18 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 55,
-    "Bryce": 126,
+    "Bryce": 123,
     "Carson Jewell": 74,
     "Daniel": 65,
-    "Gavin": 165,
-    "Kent": 59,
+    "Gavin": 162,
+    "Kent": 54,
     "Max": 57,
-    "Nate": 228,
+    "Nate": 226,
     "Neal": 106,
     "Noah Goldblatt": 108,
-    "Oliver": 140,
-    "Owen": 119,
-    "Parker": 126
+    "Oliver": 136,
+    "Owen": 112,
+    "Parker": 123
    }
   },
   {
@@ -11431,19 +11014,19 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 14,
-    "Bryce": 18,
+    "Bryce": 17,
     "Carson Jewell": 17,
     "Centurion": 14,
-    "Daniel": 14,
+    "Daniel": 13,
     "Gavin": 18,
-    "Kent": 13,
+    "Kent": 12,
     "Max": 15,
     "Nate": 18,
     "Neal": 25,
-    "Noah Goldblatt": 23,
+    "Noah Goldblatt": 21,
     "Oliver": 15,
     "Owen": 16,
-    "Parker": 20
+    "Parker": 19
    }
   },
   {
@@ -11459,7 +11042,7 @@
     "Bryce": 19,
     "Carson Jewell": 22,
     "Daniel": 20,
-    "Gavin": 44,
+    "Gavin": 43,
     "Kent": 21,
     "Max": 12,
     "Nate": 42,
@@ -11467,7 +11050,7 @@
     "Noah Goldblatt": 25,
     "Oliver": 47,
     "Owen": 19,
-    "Parker": 19
+    "Parker": 18
    }
   },
   {
@@ -11600,12 +11183,12 @@
      53
     ],
     "Ben Horton": [
-     9,
-     26
+     8,
+     25
     ],
     "Bryce": [
-     24,
-     123
+     22,
+     113
     ],
     "Carson Jewell": [
      19,
@@ -11616,36 +11199,32 @@
      46
     ],
     "Daniel": [
-     20,
-     88
-    ],
-    "Dylan Edwards": [
-     2,
-     7
+     16,
+     83
     ],
     "Ethan Berson": [
      3,
      8
     ],
     "Gavin": [
-     23,
-     174
+     19,
+     167
     ],
     "JT": [
      2,
      8
     ],
     "Kent": [
-     12,
-     85
+     9,
+     78
     ],
     "King": [
-     3,
-     16
+     2,
+     15
     ],
     "Max": [
-     13,
-     66
+     10,
+     63
     ],
     "Micah": [
      5,
@@ -11656,24 +11235,24 @@
      6
     ],
     "Neal": [
-     60,
-     231
+     54,
+     221
     ],
     "Noah Goldblatt": [
-     21,
-     134
+     20,
+     130
     ],
     "Oliver": [
-     28,
-     180
+     25,
+     172
     ],
     "Owen": [
      15,
-     105
+     100
     ],
     "Parker": [
-     14,
-     120
+     12,
+     116
     ],
     "Riley": [
      1,
@@ -11686,25 +11265,24 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.189,
-    "Ben Horton": 0.346,
+    "Ben Horton": 0.32,
     "Bryce": 0.195,
     "Carson Jewell": 0.167,
     "Centurion": 0.109,
-    "Daniel": 0.227,
-    "Dylan Edwards": 0.286,
+    "Daniel": 0.193,
     "Ethan Berson": 0.375,
-    "Gavin": 0.132,
+    "Gavin": 0.114,
     "JT": 0.25,
-    "Kent": 0.141,
-    "King": 0.188,
-    "Max": 0.197,
+    "Kent": 0.115,
+    "King": 0.133,
+    "Max": 0.159,
     "Micah": 0.122,
     "Michael Sun": 0.167,
-    "Neal": 0.26,
-    "Noah Goldblatt": 0.157,
-    "Oliver": 0.156,
-    "Owen": 0.143,
-    "Parker": 0.117,
+    "Neal": 0.244,
+    "Noah Goldblatt": 0.154,
+    "Oliver": 0.145,
+    "Owen": 0.15,
+    "Parker": 0.103,
     "Riley": 0.167
    }
   },
@@ -11853,32 +11431,6 @@
     "Owen": 51,
     "Parker": 40,
     "Peter D": 1
-   }
-  },
-  {
-   "concept": "tour-catch",
-   "game": "",
-   "id": "tc-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "caught the disc at Hucksgiving",
-   "text": "who caught the disc at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 3,
-    "Ben Horton": 2,
-    "Bryce": 3,
-    "Dylan Edwards": 4,
-    "Eli Card": 1,
-    "Ethan Berson": 1,
-    "Gavin": 3,
-    "Kent": 5,
-    "King": 1,
-    "Matthew Bain": 2,
-    "Nate": 2,
-    "Oliver": 4,
-    "Owen": 7,
-    "Parker": 3
    }
   },
   {
@@ -12544,32 +12096,6 @@
     "Oliver": 3,
     "Parker": 40,
     "Peter D": 2
-   }
-  },
-  {
-   "concept": "tour-dtouch",
-   "game": "",
-   "id": "tdt-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on D points at Hucksgiving",
-   "text": "who touched the disc (a catch or a throw) on D points at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 5,
-    "Ben Horton": 3,
-    "Daniel": 5,
-    "Eli Card": 1,
-    "Ethan Berson": 1,
-    "Gavin": 2,
-    "King": 2,
-    "Matthew Bain": 3,
-    "Max": 3,
-    "Nate": 1,
-    "Neal": 10,
-    "Noah Goldblatt": 4,
-    "Parker": 7,
-    "Peter D": 1
    }
   },
   {
@@ -13583,207 +13109,6 @@
    }
   },
   {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-andrewcarneiro",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Andrew Carneiro at Hucksgiving",
-   "text": "who caught a pass from Andrew Carneiro at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Ethan Berson": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-bryce",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Bryce at Hucksgiving",
-   "text": "who caught a pass from Bryce at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Dylan Edwards": 1,
-    "Gavin": 2,
-    "Kent": 1,
-    "Oliver": 3,
-    "Owen": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-daniel",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Daniel at Hucksgiving",
-   "text": "who caught a pass from Daniel at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Ben Horton": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-dylanedwards",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Dylan Edwards at Hucksgiving",
-   "text": "who caught a pass from Dylan Edwards at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 1,
-    "Owen": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-gavin",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Gavin at Hucksgiving",
-   "text": "who caught a pass from Gavin at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Nate": 1,
-    "Owen": 1,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-kent",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Kent at Hucksgiving",
-   "text": "who caught a pass from Kent at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Dylan Edwards": 1,
-    "Owen": 3
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-matthewbain",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Matthew Bain at Hucksgiving",
-   "text": "who caught a pass from Matthew Bain at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-nate",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Nate at Hucksgiving",
-   "text": "who caught a pass from Nate at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Kent": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-neal",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Neal at Hucksgiving",
-   "text": "who caught a pass from Neal at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Ben Horton": 1,
-    "Matthew Bain": 1,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-noahgoldblatt",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Noah Goldblatt at Hucksgiving",
-   "text": "who caught a pass from Noah Goldblatt at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Matthew Bain": 1,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-oliver",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Oliver at Hucksgiving",
-   "text": "who caught a pass from Oliver at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 2,
-    "Gavin": 1,
-    "Kent": 1,
-    "Owen": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-owen",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Owen at Hucksgiving",
-   "text": "who caught a pass from Owen at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Dylan Edwards": 2,
-    "Kent": 2,
-    "Oliver": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-parker",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Parker at Hucksgiving",
-   "text": "who caught a pass from Parker at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Eli Card": 1,
-    "Nate": 1
-   }
-  },
-  {
-   "concept": "tour-from",
-   "game": "",
-   "id": "tfrom-Hucksgiving-peterd",
-   "ratio": false,
-   "recent": true,
-   "short": "caught a pass from Peter D at Hucksgiving",
-   "text": "who caught a pass from Peter D at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "King": 1
-   }
-  },
-  {
    "concept": "tour-goal",
    "game": "",
    "id": "tg-Bankrun",
@@ -13971,32 +13296,6 @@
     "Oliver": 49,
     "Owen": 40,
     "Parker": 35,
-    "Peter D": 1
-   }
-  },
-  {
-   "concept": "tour-comp",
-   "game": "",
-   "id": "tk-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a throw at Hucksgiving",
-   "text": "who completed a throw at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1,
-    "Bryce": 8,
-    "Daniel": 1,
-    "Dylan Edwards": 2,
-    "Gavin": 3,
-    "Kent": 4,
-    "Matthew Bain": 1,
-    "Nate": 1,
-    "Neal": 4,
-    "Noah Goldblatt": 3,
-    "Oliver": 5,
-    "Owen": 5,
-    "Parker": 2,
     "Peter D": 1
    }
   },
@@ -14270,9 +13569,7 @@
     "Aashay Rathi": 1,
     "Carson Jewell": 1,
     "Gavin": 1,
-    "Matthew Bain": 1,
-    "Neal": 13,
-    "Noah Goldblatt": 1,
+    "Neal": 12,
     "Owen": 1
    }
   },
@@ -14288,13 +13585,12 @@
     "Bryce": 4,
     "Carson Jewell": 1,
     "Centurion": 1,
-    "Daniel": 1,
     "Ethan Berson": 1,
     "King": 1,
     "Matthew Bain": 1,
     "Max": 1,
     "Nate": 5,
-    "Neal": 9,
+    "Neal": 8,
     "Noah Goldblatt": 1,
     "Oliver": 2,
     "Parker": 4
@@ -14314,7 +13610,6 @@
     "Carson Jewell": 8,
     "Centurion": 1,
     "Daniel": 1,
-    "Dylan Edwards": 1,
     "Gavin": 12,
     "JT": 1,
     "Kent": 8,
@@ -14324,7 +13619,7 @@
     "Nate": 33,
     "Neal": 3,
     "Noah Goldblatt": 3,
-    "Oliver": 15,
+    "Oliver": 13,
     "Owen": 19,
     "Parker": 6
    }
@@ -14430,11 +13725,9 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Bryce": 1,
     "Carson Jewell": 1,
-    "Kent": 1,
     "Neal": 2,
-    "Owen": 3
+    "Owen": 1
    }
   },
   {
@@ -14448,8 +13741,7 @@
    "values": {
     "Andrew Carneiro": 1,
     "Neal": 1,
-    "Noah Goldblatt": 1,
-    "Parker": 1
+    "Noah Goldblatt": 1
    }
   },
   {
@@ -14477,7 +13769,7 @@
    "text": "who completed a pass to Ethan Berson this season",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "Bryce": 2,
     "King": 1,
     "Noah Goldblatt": 2,
@@ -14496,7 +13788,7 @@
    "values": {
     "Aashay Rathi": 8,
     "Ben Horton": 1,
-    "Bryce": 11,
+    "Bryce": 9,
     "Carson Jewell": 11,
     "Centurion": 4,
     "Daniel": 10,
@@ -14508,7 +13800,7 @@
     "Nate": 41,
     "Neal": 12,
     "Noah Goldblatt": 10,
-    "Oliver": 23,
+    "Oliver": 22,
     "Owen": 10,
     "Parker": 4,
     "Riley": 1
@@ -14542,17 +13834,17 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 3,
-    "Bryce": 3,
+    "Bryce": 2,
     "Carson Jewell": 2,
     "Gavin": 3,
     "JT": 1,
     "Max": 2,
     "Micah": 1,
-    "Nate": 21,
+    "Nate": 20,
     "Neal": 4,
     "Noah Goldblatt": 1,
-    "Oliver": 12,
-    "Owen": 3,
+    "Oliver": 11,
+    "Owen": 1,
     "Parker": 1
    }
   },
@@ -14571,8 +13863,7 @@
     "Nate": 1,
     "Neal": 7,
     "Noah Goldblatt": 1,
-    "Parker": 2,
-    "Peter D": 1
+    "Parker": 2
    }
   },
   {
@@ -14599,8 +13890,7 @@
     "Carson Jewell": 1,
     "Centurion": 3,
     "Max": 2,
-    "Neal": 6,
-    "Noah Goldblatt": 1,
+    "Neal": 5,
     "Owen": 1,
     "Parker": 2
    }
@@ -14687,7 +13977,7 @@
     "Carson Jewell": 22,
     "Centurion": 3,
     "Daniel": 2,
-    "Gavin": 44,
+    "Gavin": 43,
     "Kent": 21,
     "Luke Sellers": 1,
     "Max": 4,
@@ -14697,7 +13987,7 @@
     "Noah Goldblatt": 4,
     "Oliver": 47,
     "Owen": 14,
-    "Parker": 19
+    "Parker": 18
    }
   },
   {
@@ -14770,7 +14060,7 @@
    "text": "who completed a pass to Oliver this season",
    "tour": "",
    "values": {
-    "Bryce": 18,
+    "Bryce": 15,
     "Carson Jewell": 9,
     "Centurion": 1,
     "Daniel": 2,
@@ -14783,7 +14073,7 @@
     "Nate": 42,
     "Neal": 5,
     "Noah Goldblatt": 7,
-    "Owen": 8,
+    "Owen": 7,
     "Parker": 8
    }
   },
@@ -14797,17 +14087,16 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Bryce": 13,
+    "Bryce": 12,
     "Carson Jewell": 9,
-    "Dylan Edwards": 1,
     "Eli Card": 1,
-    "Gavin": 13,
-    "Kent": 8,
+    "Gavin": 12,
+    "Kent": 5,
     "Micah": 4,
     "Nate": 28,
     "Neal": 6,
     "Noah Goldblatt": 6,
-    "Oliver": 19,
+    "Oliver": 18,
     "Parker": 9
    }
   },
@@ -14827,14 +14116,14 @@
     "Centurion": 7,
     "Daniel": 5,
     "Ethan Berson": 1,
-    "Gavin": 9,
+    "Gavin": 8,
     "Kent": 4,
     "Matthew Bain": 3,
     "Max": 4,
     "Micah": 1,
     "Nate": 18,
-    "Neal": 14,
-    "Noah Goldblatt": 16,
+    "Neal": 13,
+    "Noah Goldblatt": 15,
     "Oliver": 6,
     "Owen": 13,
     "Riley": 2
@@ -14964,25 +14253,6 @@
    }
   },
   {
-   "concept": "tour-otouch",
-   "game": "",
-   "id": "tot-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "touched it on O points at Hucksgiving",
-   "text": "who touched the disc (a catch or a throw) on O points at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 13,
-    "Dylan Edwards": 8,
-    "Gavin": 8,
-    "Kent": 12,
-    "Nate": 4,
-    "Oliver": 12,
-    "Owen": 12
-   }
-  },
-  {
    "concept": "touch-lost",
    "game": "",
    "id": "touch-lost15",
@@ -15020,20 +14290,18 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 71,
-    "Ben Horton": 20,
-    "Bryce": 119,
+    "Bryce": 106,
     "Carson Jewell": 69,
-    "Daniel": 70,
-    "Gavin": 141,
-    "Kent": 95,
-    "King": 20,
-    "Max": 52,
-    "Nate": 173,
-    "Neal": 138,
-    "Noah Goldblatt": 80,
-    "Oliver": 140,
-    "Owen": 89,
-    "Parker": 80
+    "Daniel": 65,
+    "Gavin": 131,
+    "Kent": 83,
+    "Max": 49,
+    "Nate": 168,
+    "Neal": 128,
+    "Noah Goldblatt": 76,
+    "Oliver": 128,
+    "Owen": 77,
+    "Parker": 73
    }
   },
   {
@@ -15047,8 +14315,8 @@
      82
     ],
     "Bryce": [
-     249,
-     184
+     236,
+     156
     ],
     "Carson Jewell": [
      188,
@@ -15059,40 +14327,40 @@
      58
     ],
     "Daniel": [
-     153,
-     129
+     148,
+     108
     ],
     "Gavin": [
-     339,
-     197
+     329,
+     168
     ],
     "Kent": [
-     144,
-     110
+     132,
+     80
     ],
     "Nate": [
-     523,
-     179
+     518,
+     147
     ],
     "Neal": [
-     337,
-     209
+     327,
+     177
     ],
     "Noah Goldblatt": [
-     242,
-     178
+     238,
+     155
     ],
     "Oliver": [
-     320,
-     151
+     308,
+     123
     ],
     "Owen": [
-     224,
-     175
+     212,
+     145
     ],
     "Parker": [
-     246,
-     147
+     239,
+     119
     ]
    },
    "ratio": true,
@@ -15101,18 +14369,18 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1.317,
-    "Bryce": 1.353,
+    "Bryce": 1.513,
     "Carson Jewell": 2.725,
     "Centurion": 1.638,
-    "Daniel": 1.186,
-    "Gavin": 1.721,
-    "Kent": 1.309,
-    "Nate": 2.922,
-    "Neal": 1.612,
-    "Noah Goldblatt": 1.36,
-    "Oliver": 2.119,
-    "Owen": 1.28,
-    "Parker": 1.673
+    "Daniel": 1.37,
+    "Gavin": 1.958,
+    "Kent": 1.65,
+    "Nate": 3.524,
+    "Neal": 1.847,
+    "Noah Goldblatt": 1.535,
+    "Oliver": 2.504,
+    "Owen": 1.462,
+    "Parker": 2.008
    }
   },
   {
@@ -15126,16 +14394,16 @@
      82
     ],
     "Andrew Carneiro": [
-     30,
-     59
+     25,
+     31
     ],
     "Ben Horton": [
-     58,
-     91
+     55,
+     69
     ],
     "Bryce": [
-     249,
-     184
+     236,
+     156
     ],
     "Carson Jewell": [
      188,
@@ -15146,52 +14414,52 @@
      58
     ],
     "Daniel": [
-     153,
-     129
+     148,
+     108
     ],
     "Gavin": [
-     339,
-     197
+     329,
+     168
     ],
     "Kent": [
-     144,
-     110
+     132,
+     80
     ],
     "Matthew Bain": [
-     30,
-     60
+     27,
+     41
     ],
     "Max": [
-     123,
-     145
+     120,
+     124
     ],
     "Micah": [
      82,
      86
     ],
     "Nate": [
-     523,
-     179
+     518,
+     147
     ],
     "Neal": [
-     337,
-     209
+     327,
+     177
     ],
     "Noah Goldblatt": [
-     242,
-     178
+     238,
+     155
     ],
     "Oliver": [
-     320,
-     151
+     308,
+     123
     ],
     "Owen": [
-     224,
-     175
+     212,
+     145
     ],
     "Parker": [
-     246,
-     147
+     239,
+     119
     ],
     "Riley": [
      11,
@@ -15204,23 +14472,23 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1.317,
-    "Andrew Carneiro": 0.508,
-    "Ben Horton": 0.637,
-    "Bryce": 1.353,
+    "Andrew Carneiro": 0.806,
+    "Ben Horton": 0.797,
+    "Bryce": 1.513,
     "Carson Jewell": 2.725,
     "Centurion": 1.638,
-    "Daniel": 1.186,
-    "Gavin": 1.721,
-    "Kent": 1.309,
-    "Matthew Bain": 0.5,
-    "Max": 0.848,
+    "Daniel": 1.37,
+    "Gavin": 1.958,
+    "Kent": 1.65,
+    "Matthew Bain": 0.659,
+    "Max": 0.968,
     "Micah": 0.953,
-    "Nate": 2.922,
-    "Neal": 1.612,
-    "Noah Goldblatt": 1.36,
-    "Oliver": 2.119,
-    "Owen": 1.28,
-    "Parker": 1.673,
+    "Nate": 3.524,
+    "Neal": 1.847,
+    "Noah Goldblatt": 1.535,
+    "Oliver": 2.504,
+    "Owen": 1.462,
+    "Parker": 2.008,
     "Riley": 0.55
    }
   },
@@ -15235,16 +14503,16 @@
      45
     ],
     "Andrew Carneiro": [
-     30,
+     25,
      7
     ],
     "Ben Horton": [
-     58,
+     55,
      27
     ],
     "Bryce": [
-     249,
-     158
+     236,
+     130
     ],
     "Carson Jewell": [
      188,
@@ -15255,39 +14523,43 @@
      17
     ],
     "Daniel": [
-     153,
+     148,
      24
     ],
     "Drake": [
      9,
      5
     ],
+    "Dylan Edwards": [
+     8,
+     8
+    ],
     "Ethan Berson": [
-     17,
+     16,
      14
     ],
     "Gavin": [
-     339,
-     135
+     329,
+     107
     ],
     "JT": [
      18,
      5
     ],
     "Kent": [
-     144,
-     92
+     132,
+     64
     ],
     "King": [
-     31,
+     29,
      10
     ],
     "Matthew Bain": [
-     30,
+     27,
      9
     ],
     "Max": [
-     123,
+     120,
      29
     ],
     "Micah": [
@@ -15299,27 +14571,27 @@
      11
     ],
     "Nate": [
-     523,
-     149
+     518,
+     121
     ],
     "Neal": [
-     337,
+     327,
      49
     ],
     "Noah Goldblatt": [
-     242,
+     238,
      52
     ],
     "Oliver": [
-     320,
-     137
+     308,
+     109
     ],
     "Owen": [
-     224,
-     146
+     212,
+     118
     ],
     "Parker": [
-     246,
+     239,
      63
     ],
     "Riley": [
@@ -15333,28 +14605,29 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2.4,
-    "Andrew Carneiro": 4.286,
-    "Ben Horton": 2.148,
-    "Bryce": 1.576,
+    "Andrew Carneiro": 3.571,
+    "Ben Horton": 2.037,
+    "Bryce": 1.815,
     "Carson Jewell": 3.133,
     "Centurion": 5.588,
-    "Daniel": 6.375,
+    "Daniel": 6.167,
     "Drake": 1.8,
-    "Ethan Berson": 1.214,
-    "Gavin": 2.511,
+    "Dylan Edwards": 1.0,
+    "Ethan Berson": 1.143,
+    "Gavin": 3.075,
     "JT": 3.6,
-    "Kent": 1.565,
-    "King": 3.1,
-    "Matthew Bain": 3.333,
-    "Max": 4.241,
+    "Kent": 2.062,
+    "King": 2.9,
+    "Matthew Bain": 3.0,
+    "Max": 4.138,
     "Micah": 1.64,
     "Michael Sun": 1.364,
-    "Nate": 3.51,
-    "Neal": 6.878,
-    "Noah Goldblatt": 4.654,
-    "Oliver": 2.336,
-    "Owen": 1.534,
-    "Parker": 3.905,
+    "Nate": 4.281,
+    "Neal": 6.673,
+    "Noah Goldblatt": 4.577,
+    "Oliver": 2.826,
+    "Owen": 1.797,
+    "Parker": 3.794,
     "Riley": 1.222
    }
   },
@@ -15518,37 +14791,6 @@
    }
   },
   {
-   "concept": "tour-touch",
-   "game": "",
-   "id": "tt-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "touched the disc at Hucksgiving",
-   "text": "who touched the disc (a catch or a throw) at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 5,
-    "Ben Horton": 3,
-    "Bryce": 13,
-    "Daniel": 5,
-    "Dylan Edwards": 8,
-    "Eli Card": 1,
-    "Ethan Berson": 1,
-    "Gavin": 10,
-    "Kent": 12,
-    "King": 2,
-    "Matthew Bain": 3,
-    "Max": 3,
-    "Nate": 5,
-    "Neal": 10,
-    "Noah Goldblatt": 4,
-    "Oliver": 12,
-    "Owen": 12,
-    "Parker": 7,
-    "Peter D": 1
-   }
-  },
-  {
    "concept": "tour-touchN",
    "game": "",
    "id": "tt3-Barebones",
@@ -15602,33 +14844,6 @@
     "Oliver": 100,
     "Owen": 98,
     "Parker": 80
-   }
-  },
-  {
-   "concept": "tour-touchN",
-   "game": "",
-   "id": "tt3-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "3+ touches at Hucksgiving",
-   "text": "who touched the disc 3 or more times at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 5,
-    "Ben Horton": 3,
-    "Bryce": 13,
-    "Daniel": 5,
-    "Dylan Edwards": 8,
-    "Gavin": 10,
-    "Kent": 12,
-    "Matthew Bain": 3,
-    "Max": 3,
-    "Nate": 5,
-    "Neal": 10,
-    "Noah Goldblatt": 4,
-    "Oliver": 12,
-    "Owen": 12,
-    "Parker": 7
    }
   },
   {
@@ -15713,29 +14928,6 @@
     "Oliver": 100,
     "Owen": 98,
     "Parker": 80
-   }
-  },
-  {
-   "concept": "tour-touchN",
-   "game": "",
-   "id": "tt5-Hucksgiving",
-   "ratio": false,
-   "recent": true,
-   "short": "5+ touches at Hucksgiving",
-   "text": "who touched the disc 5 or more times at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 5,
-    "Bryce": 13,
-    "Daniel": 5,
-    "Dylan Edwards": 8,
-    "Gavin": 10,
-    "Kent": 12,
-    "Nate": 5,
-    "Neal": 10,
-    "Oliver": 12,
-    "Owen": 12,
-    "Parker": 7
    }
   },
   {
@@ -16969,207 +16161,6 @@
    "tour": "Feasterns",
    "values": {
     "Neal": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-andrewcarneiro",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Andrew Carneiro at Hucksgiving",
-   "text": "who completed a pass to Andrew Carneiro at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Matthew Bain": 1,
-    "Neal": 1,
-    "Noah Goldblatt": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-benhorton",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Ben Horton at Hucksgiving",
-   "text": "who completed a pass to Ben Horton at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Daniel": 1,
-    "Neal": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-bryce",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Bryce at Hucksgiving",
-   "text": "who completed a pass to Bryce at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Dylan Edwards": 1,
-    "Oliver": 2
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-dylanedwards",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Dylan Edwards at Hucksgiving",
-   "text": "who completed a pass to Dylan Edwards at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 1,
-    "Kent": 1,
-    "Owen": 2
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-elicard",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Eli Card at Hucksgiving",
-   "text": "who completed a pass to Eli Card at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-ethanberson",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Ethan Berson at Hucksgiving",
-   "text": "who completed a pass to Ethan Berson at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Andrew Carneiro": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-gavin",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Gavin at Hucksgiving",
-   "text": "who completed a pass to Gavin at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 2,
-    "Oliver": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-kent",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Kent at Hucksgiving",
-   "text": "who completed a pass to Kent at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 1,
-    "Nate": 1,
-    "Oliver": 1,
-    "Owen": 2
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-king",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to King at Hucksgiving",
-   "text": "who completed a pass to King at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Peter D": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-matthewbain",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Matthew Bain at Hucksgiving",
-   "text": "who completed a pass to Matthew Bain at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Neal": 1,
-    "Noah Goldblatt": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-nate",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Nate at Hucksgiving",
-   "text": "who completed a pass to Nate at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Gavin": 1,
-    "Parker": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-oliver",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Oliver at Hucksgiving",
-   "text": "who completed a pass to Oliver at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 3,
-    "Owen": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-owen",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Owen at Hucksgiving",
-   "text": "who completed a pass to Owen at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Bryce": 1,
-    "Dylan Edwards": 1,
-    "Gavin": 1,
-    "Kent": 3,
-    "Oliver": 1
-   }
-  },
-  {
-   "concept": "tour-to",
-   "game": "",
-   "id": "tto-Hucksgiving-parker",
-   "ratio": false,
-   "recent": true,
-   "short": "completed a pass to Parker at Hucksgiving",
-   "text": "who completed a pass to Parker at the Davidson Hucksgiving tournament (Nov 15)",
-   "tour": "Hucksgiving",
-   "values": {
-    "Gavin": 1,
-    "Neal": 1,
-    "Noah Goldblatt": 1
    }
   },
   {
@@ -48364,8 +47355,8 @@
      119
     ],
     "Andrew Carneiro": [
-     4,
-     41
+     3,
+     40
     ],
     "Ani": [
      3,
@@ -48380,8 +47371,8 @@
      92
     ],
     "Bryce": [
-     40,
-     169
+     33,
+     161
     ],
     "Caleb Promislow": [
      69,
@@ -48396,8 +47387,8 @@
      89
     ],
     "Daniel": [
-     50,
-     369
+     49,
+     368
     ],
     "Dax": [
      17,
@@ -48408,16 +47399,16 @@
      6
     ],
     "Dylan Edwards": [
-     10,
-     111
+     8,
+     109
     ],
     "Elliot": [
      1,
      7
     ],
     "Gavin": [
-     35,
-     515
+     32,
+     512
     ],
     "Ish": [
      3,
@@ -48428,16 +47419,16 @@
      6
     ],
     "Kent": [
-     7,
-     73
+     4,
+     69
     ],
     "Landon": [
      3,
      11
     ],
     "Matthew Bain": [
-     11,
-     51
+     10,
+     50
     ],
     "Max": [
      6,
@@ -48453,31 +47444,31 @@
     ],
     "Nate": [
      52,
-     862
+     861
     ],
     "Neal": [
-     96,
-     545
+     92,
+     541
     ],
     "Neil Khot": [
      1,
      27
     ],
     "Noah Goldblatt": [
-     12,
-     113
+     9,
+     110
     ],
     "Oliver": [
-     66,
-     490
+     62,
+     485
     ],
     "Owen": [
-     21,
-     217
+     16,
+     212
     ],
     "Parker": [
-     47,
-     318
+     45,
+     316
     ],
     "Taran": [
      1,
@@ -48490,35 +47481,35 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.076,
-    "Andrew Carneiro": 0.098,
+    "Andrew Carneiro": 0.075,
     "Ani": 0.103,
     "Ben Horton": 0.118,
     "Brian Chen": 0.087,
-    "Bryce": 0.237,
+    "Bryce": 0.205,
     "Caleb Promislow": 0.204,
     "Carson Jewell": 0.032,
     "Centurion": 0.067,
-    "Daniel": 0.136,
+    "Daniel": 0.133,
     "Dax": 0.179,
     "Drake": 0.167,
-    "Dylan Edwards": 0.09,
+    "Dylan Edwards": 0.073,
     "Elliot": 0.143,
-    "Gavin": 0.068,
+    "Gavin": 0.062,
     "Ish": 0.273,
     "JT": 0.167,
-    "Kent": 0.096,
+    "Kent": 0.058,
     "Landon": 0.273,
-    "Matthew Bain": 0.216,
+    "Matthew Bain": 0.2,
     "Max": 0.113,
     "Micah": 0.09,
     "Michael Hopfinger": 0.087,
     "Nate": 0.06,
-    "Neal": 0.176,
+    "Neal": 0.17,
     "Neil Khot": 0.037,
-    "Noah Goldblatt": 0.106,
-    "Oliver": 0.135,
-    "Owen": 0.097,
-    "Parker": 0.148,
+    "Noah Goldblatt": 0.082,
+    "Oliver": 0.128,
+    "Owen": 0.075,
+    "Parker": 0.142,
     "Taran": 0.045
    }
   },
@@ -49401,8 +48392,8 @@
      5
     ],
     "Andrew Carneiro": [
-     71,
-     76
+     68,
+     73
     ],
     "Ani": [
      30,
@@ -49413,8 +48404,8 @@
      83
     ],
     "Bryce": [
-     215,
-     230
+     212,
+     225
     ],
     "Caleb Promislow": [
      305,
@@ -49434,35 +48425,35 @@
     ],
     "Daniel": [
      313,
-     320
+     319
     ],
     "Dax": [
      136,
      140
     ],
     "Dylan Edwards": [
-     135,
-     145
+     131,
+     141
     ],
     "Elliot": [
      6,
      6
     ],
     "Ethan Berson": [
-     13,
-     13
+     12,
+     12
     ],
     "Gavin": [
-     499,
-     511
+     496,
+     506
     ],
     "Isaac Ho": [
      30,
      31
     ],
     "Kent": [
-     59,
-     62
+     54,
+     56
     ],
     "Max": [
      57,
@@ -49477,28 +48468,28 @@
      140
     ],
     "Nate": [
-     723,
-     728
+     721,
+     725
     ],
     "Neal": [
      385,
-     397
+     395
     ],
     "Noah Goldblatt": [
      108,
      113
     ],
     "Oliver": [
-     442,
-     455
+     438,
+     451
     ],
     "Owen": [
-     295,
-     317
+     288,
+     309
     ],
     "Parker": [
-     408,
-     426
+     405,
+     423
     ],
     "Riley": [
      16,
@@ -49516,31 +48507,31 @@
    "values": {
     "Aashay Rathi": 0.965,
     "Aidan Menickelli": 1.0,
-    "Andrew Carneiro": 0.934,
+    "Andrew Carneiro": 0.932,
     "Ani": 1.0,
     "Brian Chen": 0.976,
-    "Bryce": 0.935,
+    "Bryce": 0.942,
     "Caleb Promislow": 0.968,
     "Carson Jewell": 0.974,
     "Centurion": 0.962,
     "Coleman": 0.944,
-    "Daniel": 0.978,
+    "Daniel": 0.981,
     "Dax": 0.971,
-    "Dylan Edwards": 0.931,
+    "Dylan Edwards": 0.929,
     "Elliot": 1.0,
     "Ethan Berson": 1.0,
-    "Gavin": 0.977,
+    "Gavin": 0.98,
     "Isaac Ho": 0.968,
-    "Kent": 0.952,
+    "Kent": 0.964,
     "Max": 1.0,
     "Micah": 0.978,
     "Michael Hopfinger": 0.943,
-    "Nate": 0.993,
-    "Neal": 0.97,
+    "Nate": 0.994,
+    "Neal": 0.975,
     "Noah Goldblatt": 0.956,
     "Oliver": 0.971,
-    "Owen": 0.931,
-    "Parker": 0.958,
+    "Owen": 0.932,
+    "Parker": 0.957,
     "Riley": 1.0,
     "Taran": 0.963
    }
@@ -49556,18 +48547,18 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 119,
-    "Bryce": 169,
+    "Bryce": 161,
     "Caleb Promislow": 339,
-    "Daniel": 369,
-    "Dylan Edwards": 111,
-    "Gavin": 515,
+    "Daniel": 368,
+    "Dylan Edwards": 109,
+    "Gavin": 512,
     "Michael Hopfinger": 104,
-    "Nate": 862,
-    "Neal": 545,
-    "Noah Goldblatt": 113,
-    "Oliver": 490,
-    "Owen": 217,
-    "Parker": 318
+    "Nate": 861,
+    "Neal": 541,
+    "Noah Goldblatt": 110,
+    "Oliver": 485,
+    "Owen": 212,
+    "Parker": 316
    }
   },
   {
@@ -49581,27 +48572,27 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 119,
-    "Andrew Carneiro": 41,
+    "Andrew Carneiro": 40,
     "Brian Chen": 92,
-    "Bryce": 169,
+    "Bryce": 161,
     "Caleb Promislow": 339,
     "Carson Jewell": 95,
     "Centurion": 89,
-    "Daniel": 369,
+    "Daniel": 368,
     "Dax": 95,
-    "Dylan Edwards": 111,
-    "Gavin": 515,
-    "Kent": 73,
-    "Matthew Bain": 51,
+    "Dylan Edwards": 109,
+    "Gavin": 512,
+    "Kent": 69,
+    "Matthew Bain": 50,
     "Max": 53,
     "Micah": 78,
     "Michael Hopfinger": 104,
-    "Nate": 862,
-    "Neal": 545,
-    "Noah Goldblatt": 113,
-    "Oliver": 490,
-    "Owen": 217,
-    "Parker": 318
+    "Nate": 861,
+    "Neal": 541,
+    "Noah Goldblatt": 110,
+    "Oliver": 485,
+    "Owen": 212,
+    "Parker": 316
    }
   },
   {
@@ -49616,16 +48607,16 @@
      139
     ],
     "Andrew Carneiro": [
-     41,
-     47
+     40,
+     45
     ],
     "Brian Chen": [
      92,
      116
     ],
     "Bryce": [
-     169,
-     210
+     161,
+     200
     ],
     "Caleb Promislow": [
      339,
@@ -49644,16 +48635,16 @@
      13
     ],
     "Daniel": [
-     369,
-     456
+     368,
+     451
     ],
     "Dax": [
      95,
      107
     ],
     "Dylan Edwards": [
-     111,
-     125
+     109,
+     121
     ],
     "Elliot": [
      7,
@@ -49664,8 +48655,8 @@
      12
     ],
     "Gavin": [
-     515,
-     573
+     512,
+     566
     ],
     "Isaac Ho": [
      25,
@@ -49680,24 +48671,24 @@
      8
     ],
     "Kent": [
-     73,
-     85
+     69,
+     78
     ],
     "King": [
      17,
-     21
+     20
     ],
     "Landon": [
      11,
      11
     ],
     "Matthew Bain": [
-     51,
-     58
+     50,
+     57
     ],
     "Max": [
      53,
-     66
+     63
     ],
     "Micah": [
      78,
@@ -49712,32 +48703,32 @@
      6
     ],
     "Nate": [
-     862,
-     918
+     861,
+     915
     ],
     "Neal": [
-     545,
-     701
+     541,
+     691
     ],
     "Neil Khot": [
      27,
      35
     ],
     "Noah Goldblatt": [
-     113,
-     134
+     110,
+     130
     ],
     "Oliver": [
-     490,
-     570
+     485,
+     562
     ],
     "Owen": [
-     217,
-     247
+     212,
+     242
     ],
     "Parker": [
-     318,
-     365
+     316,
+     361
     ],
     "Riley": [
      12,
@@ -49754,37 +48745,37 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.856,
-    "Andrew Carneiro": 0.872,
+    "Andrew Carneiro": 0.889,
     "Brian Chen": 0.793,
     "Bryce": 0.805,
     "Caleb Promislow": 0.899,
     "Carson Jewell": 0.833,
     "Centurion": 0.848,
     "Coleman": 0.846,
-    "Daniel": 0.809,
+    "Daniel": 0.816,
     "Dax": 0.888,
-    "Dylan Edwards": 0.888,
+    "Dylan Edwards": 0.901,
     "Elliot": 1.0,
     "Ethan Berson": 0.75,
-    "Gavin": 0.899,
+    "Gavin": 0.905,
     "Isaac Ho": 0.862,
     "JT": 0.75,
     "Josh Lo": 0.875,
-    "Kent": 0.859,
-    "King": 0.81,
+    "Kent": 0.885,
+    "King": 0.85,
     "Landon": 1.0,
-    "Matthew Bain": 0.879,
-    "Max": 0.803,
+    "Matthew Bain": 0.877,
+    "Max": 0.841,
     "Micah": 0.918,
     "Michael Hopfinger": 0.929,
     "Michael Sun": 0.833,
-    "Nate": 0.939,
-    "Neal": 0.777,
+    "Nate": 0.941,
+    "Neal": 0.783,
     "Neil Khot": 0.771,
-    "Noah Goldblatt": 0.843,
-    "Oliver": 0.86,
-    "Owen": 0.879,
-    "Parker": 0.871,
+    "Noah Goldblatt": 0.846,
+    "Oliver": 0.863,
+    "Owen": 0.876,
+    "Parker": 0.875,
     "Riley": 0.857,
     "Taran": 0.786
    }
@@ -49800,36 +48791,36 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 119,
-    "Andrew Carneiro": 41,
+    "Andrew Carneiro": 40,
     "Ani": 29,
     "Ben Horton": 17,
     "Brian Chen": 92,
-    "Bryce": 169,
+    "Bryce": 161,
     "Caleb Promislow": 339,
     "Carson Jewell": 95,
     "Centurion": 89,
     "Coleman": 11,
-    "Daniel": 369,
+    "Daniel": 368,
     "Dax": 95,
-    "Dylan Edwards": 111,
+    "Dylan Edwards": 109,
     "Ethan Berson": 9,
-    "Gavin": 515,
+    "Gavin": 512,
     "Isaac Ho": 25,
     "Ish": 11,
-    "Kent": 73,
+    "Kent": 69,
     "King": 17,
     "Landon": 11,
-    "Matthew Bain": 51,
+    "Matthew Bain": 50,
     "Max": 53,
     "Micah": 78,
     "Michael Hopfinger": 104,
-    "Nate": 862,
-    "Neal": 545,
+    "Nate": 861,
+    "Neal": 541,
     "Neil Khot": 27,
-    "Noah Goldblatt": 113,
-    "Oliver": 490,
-    "Owen": 217,
-    "Parker": 318,
+    "Noah Goldblatt": 110,
+    "Oliver": 485,
+    "Owen": 212,
+    "Parker": 316,
     "Riley": 12,
     "Taran": 22
    }
@@ -49846,8 +48837,8 @@
      139
     ],
     "Andrew Carneiro": [
-     41,
-     47
+     40,
+     45
     ],
     "Caleb Promislow": [
      339,
@@ -49858,28 +48849,32 @@
      107
     ],
     "Dylan Edwards": [
-     111,
-     125
+     109,
+     121
     ],
     "Gavin": [
-     515,
-     573
+     512,
+     566
     ],
     "Isaac Ho": [
      25,
      29
     ],
     "Kent": [
-     73,
-     85
+     69,
+     78
+    ],
+    "King": [
+     17,
+     20
     ],
     "Landon": [
      11,
      11
     ],
     "Matthew Bain": [
-     51,
-     58
+     50,
+     57
     ],
     "Micah": [
      78,
@@ -49890,20 +48885,20 @@
      112
     ],
     "Nate": [
-     862,
-     918
+     861,
+     915
     ],
     "Oliver": [
-     490,
-     570
+     485,
+     562
     ],
     "Owen": [
-     217,
-     247
+     212,
+     242
     ],
     "Parker": [
-     318,
-     365
+     316,
+     361
     ],
     "Riley": [
      12,
@@ -49916,21 +48911,22 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.856,
-    "Andrew Carneiro": 0.872,
+    "Andrew Carneiro": 0.889,
     "Caleb Promislow": 0.899,
     "Dax": 0.888,
-    "Dylan Edwards": 0.888,
-    "Gavin": 0.899,
+    "Dylan Edwards": 0.901,
+    "Gavin": 0.905,
     "Isaac Ho": 0.862,
-    "Kent": 0.859,
+    "Kent": 0.885,
+    "King": 0.85,
     "Landon": 1.0,
-    "Matthew Bain": 0.879,
+    "Matthew Bain": 0.877,
     "Micah": 0.918,
     "Michael Hopfinger": 0.929,
-    "Nate": 0.939,
-    "Oliver": 0.86,
-    "Owen": 0.879,
-    "Parker": 0.871,
+    "Nate": 0.941,
+    "Oliver": 0.863,
+    "Owen": 0.876,
+    "Parker": 0.875,
     "Riley": 0.857
    }
   },
@@ -50148,9 +49144,9 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 85,
-    "Andrew Carneiro": 38,
+    "Andrew Carneiro": 35,
     "Ani": 25,
-    "Ben Horton": 17,
+    "Ben Horton": 15,
     "Brian Chen": 56,
     "Bryce": 26,
     "Caleb Promislow": 169,
@@ -50162,18 +49158,18 @@
     "Gavin": 103,
     "Isaac Ho": 21,
     "Ish": 10,
-    "King": 18,
+    "King": 17,
     "Landon": 11,
-    "Matthew Bain": 72,
+    "Matthew Bain": 70,
     "Max": 34,
     "Micah": 44,
     "Michael Hopfinger": 15,
-    "Nate": 60,
+    "Nate": 59,
     "Neal": 180,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
-    "Parker": 74,
+    "Parker": 71,
     "Riley": 13,
     "Taran": 14
    }
@@ -50190,9 +49186,9 @@
    "values": {
     "Aashay Rathi": 85,
     "Aidan Menickelli": 4,
-    "Andrew Carneiro": 38,
+    "Andrew Carneiro": 35,
     "Ani": 25,
-    "Ben Horton": 17,
+    "Ben Horton": 15,
     "Brian Chen": 56,
     "Bryce": 26,
     "Caleb Promislow": 169,
@@ -50204,26 +49200,26 @@
     "Drake": 9,
     "Dylan Edwards": 109,
     "Elliot": 5,
-    "Ethan Berson": 9,
+    "Ethan Berson": 8,
     "Gavin": 103,
     "Isaac Ho": 21,
     "Ish": 10,
     "JT": 6,
     "Josh Lo": 8,
     "Kent": 9,
-    "King": 18,
+    "King": 17,
     "Landon": 11,
-    "Matthew Bain": 72,
+    "Matthew Bain": 70,
     "Max": 34,
     "Micah": 44,
     "Michael Hopfinger": 15,
-    "Nate": 60,
+    "Nate": 59,
     "Neal": 180,
     "Neil Khot": 6,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
-    "Parker": 74,
+    "Parker": 71,
     "Riley": 13,
     "Taran": 14
    }
@@ -50239,9 +49235,9 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 85,
-    "Andrew Carneiro": 38,
+    "Andrew Carneiro": 35,
     "Ani": 25,
-    "Ben Horton": 17,
+    "Ben Horton": 15,
     "Brian Chen": 56,
     "Bryce": 26,
     "Caleb Promislow": 169,
@@ -50252,24 +49248,24 @@
     "Dax": 10,
     "Drake": 9,
     "Dylan Edwards": 109,
-    "Ethan Berson": 9,
+    "Ethan Berson": 8,
     "Gavin": 103,
     "Isaac Ho": 21,
     "Ish": 10,
     "Josh Lo": 8,
     "Kent": 9,
-    "King": 18,
+    "King": 17,
     "Landon": 11,
-    "Matthew Bain": 72,
+    "Matthew Bain": 70,
     "Max": 34,
     "Micah": 44,
     "Michael Hopfinger": 15,
-    "Nate": 60,
+    "Nate": 59,
     "Neal": 180,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
-    "Parker": 74,
+    "Parker": 71,
     "Riley": 13,
     "Taran": 14
    }
@@ -50659,7 +49655,7 @@
     "Centurion": 3,
     "Dax": 1,
     "Eli Card": 1,
-    "Ethan Berson": 2,
+    "Ethan Berson": 1,
     "Neal": 2,
     "Noah Goldblatt": 1,
     "Owen": 2
@@ -50736,7 +49732,6 @@
     "Aashay Rathi": 6,
     "Aidan Menickelli": 2,
     "Ani": 10,
-    "Ben Horton": 1,
     "Brian Chen": 4,
     "Bryce": 6,
     "Caleb Promislow": 11,
@@ -50864,7 +49859,7 @@
     "Noah Goldblatt": 3,
     "Oliver": 2,
     "Owen": 2,
-    "Parker": 4,
+    "Parker": 3,
     "Taran": 3
    }
   },
@@ -50900,7 +49895,7 @@
    "values": {
     "Aashay Rathi": 3,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Bryce": 1,
     "Caleb Promislow": 5,
@@ -50986,9 +49981,9 @@
    "values": {
     "Aashay Rathi": 13,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 17,
+    "Andrew Carneiro": 16,
     "Ani": 3,
-    "Ben Horton": 7,
+    "Ben Horton": 6,
     "Brian Chen": 8,
     "Brody": 2,
     "Bryce": 1,
@@ -51009,7 +50004,7 @@
     "Josh Lo": 1,
     "Kent": 1,
     "King": 7,
-    "Matthew Bain": 18,
+    "Matthew Bain": 17,
     "Max": 12,
     "Micah": 13,
     "Michael Hopfinger": 4,
@@ -51018,7 +50013,7 @@
     "Noah Goldblatt": 16,
     "Oliver": 4,
     "Owen": 5,
-    "Parker": 17,
+    "Parker": 16,
     "Peter D": 1,
     "Riley": 2,
     "Ryan B": 2
@@ -51097,7 +50092,6 @@
     "Daniel": 7,
     "Dax": 1,
     "Dylan Edwards": 3,
-    "Eli Card": 1,
     "Gavin": 3,
     "JT": 1,
     "Kent": 1,
@@ -51106,7 +50100,7 @@
     "Matthew Bain": 2,
     "Max": 3,
     "Michael Hopfinger": 2,
-    "Nate": 2,
+    "Nate": 1,
     "Neal": 7,
     "Noah Goldblatt": 8,
     "Oliver": 1,
@@ -51188,15 +50182,15 @@
    "parts": {
     "Andrew Carneiro": [
      5,
-     76
+     73
     ],
     "Ben Horton": [
-     7,
-     39
+     5,
+     35
     ],
     "Bryce": [
-     15,
-     230
+     13,
+     225
     ],
     "Coleman": [
      1,
@@ -51208,7 +50202,7 @@
     ],
     "Dylan Edwards": [
      10,
-     145
+     141
     ],
     "Ish": [
      2,
@@ -51223,8 +50217,8 @@
      9
     ],
     "King": [
-     3,
-     24
+     2,
+     22
     ],
     "Landon": [
      1,
@@ -51232,7 +50226,7 @@
     ],
     "Matthew Bain": [
      15,
-     101
+     99
     ],
     "Michael Hopfinger": [
      8,
@@ -51247,8 +50241,8 @@
      23
     ],
     "Owen": [
-     22,
-     317
+     21,
+     309
     ],
     "Sylvan": [
      1,
@@ -51260,22 +50254,22 @@
    "text": "who dropped 5% or more of the passes thrown to them last season and this season combined (2025-26 + 2026-27, min 5 catches)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 0.066,
-    "Ben Horton": 0.179,
-    "Bryce": 0.065,
+    "Andrew Carneiro": 0.068,
+    "Ben Horton": 0.143,
+    "Bryce": 0.058,
     "Coleman": 0.056,
     "Drake": 0.133,
-    "Dylan Edwards": 0.069,
+    "Dylan Edwards": 0.071,
     "Ish": 0.105,
     "JT": 0.167,
     "Josh Lo": 0.111,
-    "King": 0.125,
+    "King": 0.091,
     "Landon": 0.083,
-    "Matthew Bain": 0.149,
+    "Matthew Bain": 0.152,
     "Michael Hopfinger": 0.057,
     "Michael Sun": 0.25,
     "Neil Khot": 0.087,
-    "Owen": 0.069,
+    "Owen": 0.068,
     "Sylvan": 0.167
    }
   },
@@ -51337,11 +50331,10 @@
     "Centurion": 2,
     "Dylan Edwards": 1,
     "Gavin": 1,
-    "Matthew Bain": 2,
+    "Matthew Bain": 1,
     "Micah": 2,
     "Michael Hopfinger": 1,
-    "Neal": 17,
-    "Noah Goldblatt": 1
+    "Neal": 16
    }
   },
   {
@@ -51509,7 +50502,7 @@
    "text": "who completed a pass to Ethan Berson on D points last season and this season combined (2025-26 + 2026-27)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "Daniel": 1,
     "Dylan Edwards": 1,
     "King": 1,
@@ -51570,8 +50563,7 @@
     "Neal": 7,
     "Noah Goldblatt": 1,
     "Owen": 1,
-    "Parker": 2,
-    "Peter D": 1
+    "Parker": 2
    }
   },
   {
@@ -51595,9 +50587,8 @@
     "Micah": 2,
     "Michael Hopfinger": 1,
     "Nate": 4,
-    "Neal": 18,
+    "Neal": 17,
     "Neil Khot": 1,
-    "Noah Goldblatt": 1,
     "Oliver": 2,
     "Parker": 2
    }
@@ -51651,7 +50642,7 @@
     "Neil Khot": 1,
     "Noah Goldblatt": 1,
     "Oliver": 5,
-    "Parker": 2
+    "Parker": 1
    }
   },
   {
@@ -51771,13 +50762,13 @@
     "Daniel": 5,
     "Dylan Edwards": 2,
     "Ethan Berson": 1,
-    "Gavin": 4,
+    "Gavin": 3,
     "Kent": 1,
     "Matthew Bain": 3,
     "Max": 4,
     "Nate": 3,
-    "Neal": 17,
-    "Noah Goldblatt": 10,
+    "Neal": 16,
+    "Noah Goldblatt": 9,
     "Oliver": 2,
     "Owen": 2,
     "Riley": 1,
@@ -51812,38 +50803,38 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 167,
-    "Andrew Carneiro": 62,
+    "Andrew Carneiro": 57,
     "Ani": 59,
-    "Ben Horton": 31,
+    "Ben Horton": 28,
     "Brian Chen": 141,
     "Bryce": 49,
     "Caleb Promislow": 391,
     "Carson Jewell": 18,
     "Centurion": 191,
     "Coleman": 25,
-    "Daniel": 344,
+    "Daniel": 339,
     "Dax": 18,
     "Drake": 15,
     "Dylan Edwards": 212,
-    "Ethan Berson": 17,
-    "Gavin": 223,
+    "Ethan Berson": 16,
+    "Gavin": 221,
     "Isaac Ho": 41,
     "Ish": 23,
     "Josh Lo": 16,
     "Kent": 20,
-    "King": 34,
+    "King": 32,
     "Landon": 22,
-    "Matthew Bain": 119,
-    "Max": 75,
+    "Matthew Bain": 116,
+    "Max": 72,
     "Micah": 86,
     "Michael Hopfinger": 29,
-    "Nate": 133,
-    "Neal": 564,
+    "Nate": 132,
+    "Neal": 554,
     "Neil Khot": 17,
-    "Noah Goldblatt": 129,
+    "Noah Goldblatt": 125,
     "Oliver": 67,
     "Owen": 48,
-    "Parker": 141,
+    "Parker": 134,
     "Riley": 23,
     "Taran": 30
    }
@@ -51860,40 +50851,40 @@
    "values": {
     "Aashay Rathi": 167,
     "Aidan Menickelli": 7,
-    "Andrew Carneiro": 62,
+    "Andrew Carneiro": 57,
     "Ani": 59,
-    "Ben Horton": 31,
+    "Ben Horton": 28,
     "Brian Chen": 141,
     "Bryce": 49,
     "Caleb Promislow": 391,
     "Carson Jewell": 18,
     "Centurion": 191,
     "Coleman": 25,
-    "Daniel": 344,
+    "Daniel": 339,
     "Dax": 18,
     "Drake": 15,
     "Dylan Edwards": 212,
     "Elliot": 11,
-    "Ethan Berson": 17,
-    "Gavin": 223,
+    "Ethan Berson": 16,
+    "Gavin": 221,
     "Isaac Ho": 41,
     "Ish": 23,
     "JT": 12,
     "Josh Lo": 16,
     "Kent": 20,
-    "King": 34,
+    "King": 32,
     "Landon": 22,
-    "Matthew Bain": 119,
-    "Max": 75,
+    "Matthew Bain": 116,
+    "Max": 72,
     "Micah": 86,
     "Michael Hopfinger": 29,
-    "Nate": 133,
-    "Neal": 564,
+    "Nate": 132,
+    "Neal": 554,
     "Neil Khot": 17,
-    "Noah Goldblatt": 129,
+    "Noah Goldblatt": 125,
     "Oliver": 67,
     "Owen": 48,
-    "Parker": 141,
+    "Parker": 134,
     "Riley": 23,
     "Taran": 30
    }
@@ -51914,20 +50905,20 @@
      5
     ],
     "Andrew Carneiro": [
-     26,
-     71
+     23,
+     68
     ],
     "Ben Horton": [
-     7,
-     32
+     5,
+     30
     ],
     "Brian Chen": [
      8,
      81
     ],
     "Bryce": [
-     32,
-     215
+     30,
+     212
     ],
     "Carson Jewell": [
      4,
@@ -51954,16 +50945,12 @@
      13
     ],
     "Dylan Edwards": [
-     23,
-     135
-    ],
-    "Ethan Berson": [
-     1,
-     13
+     19,
+     131
     ],
     "Gavin": [
-     46,
-     499
+     43,
+     496
     ],
     "Isaac Ho": [
      4,
@@ -51978,16 +50965,16 @@
      10
     ],
     "Kent": [
-     11,
-     59
+     7,
+     54
     ],
     "King": [
-     3,
-     21
+     2,
+     20
     ],
     "Matthew Bain": [
-     34,
-     86
+     32,
+     84
     ],
     "Max": [
      7,
@@ -52014,12 +51001,12 @@
      108
     ],
     "Owen": [
-     59,
-     295
+     53,
+     288
     ],
     "Parker": [
-     73,
-     408
+     70,
+     405
     ],
     "Riley": [
      1,
@@ -52041,33 +51028,32 @@
    "values": {
     "Aashay Rathi": 0.137,
     "Aidan Menickelli": 0.2,
-    "Andrew Carneiro": 0.366,
-    "Ben Horton": 0.219,
+    "Andrew Carneiro": 0.338,
+    "Ben Horton": 0.167,
     "Brian Chen": 0.099,
-    "Bryce": 0.149,
+    "Bryce": 0.142,
     "Carson Jewell": 0.054,
     "Centurion": 0.208,
     "Coleman": 0.235,
     "Daniel": 0.058,
     "Dax": 0.228,
     "Drake": 0.308,
-    "Dylan Edwards": 0.17,
-    "Ethan Berson": 0.077,
-    "Gavin": 0.092,
+    "Dylan Edwards": 0.145,
+    "Gavin": 0.087,
     "Isaac Ho": 0.133,
     "Ish": 0.059,
     "JT": 0.2,
-    "Kent": 0.186,
-    "King": 0.143,
-    "Matthew Bain": 0.395,
+    "Kent": 0.13,
+    "King": 0.1,
+    "Matthew Bain": 0.381,
     "Max": 0.123,
     "Micah": 0.159,
     "Michael Hopfinger": 0.227,
     "Michael Sun": 0.333,
     "Neal": 0.065,
     "Noah Goldblatt": 0.083,
-    "Owen": 0.2,
-    "Parker": 0.179,
+    "Owen": 0.184,
+    "Parker": 0.173,
     "Riley": 0.062,
     "Sylvan": 0.8,
     "Taran": 0.154
@@ -52195,7 +51181,7 @@
     "Centurion": 3,
     "Dax": 2,
     "Eli Card": 1,
-    "Ethan Berson": 2,
+    "Ethan Berson": 1,
     "Gavin": 1,
     "Matthew Bain": 1,
     "Michael Hopfinger": 4,
@@ -52226,11 +51212,10 @@
     "Centurion": 1,
     "Daniel": 5,
     "Dax": 8,
-    "Dylan Edwards": 1,
     "Ethan Berson": 2,
-    "Gavin": 14,
+    "Gavin": 12,
     "JT": 1,
-    "Kent": 3,
+    "Kent": 2,
     "Max": 2,
     "Micah": 4,
     "Michael Hopfinger": 6,
@@ -52239,8 +51224,8 @@
     "Neal": 12,
     "Neil Khot": 1,
     "Noah Goldblatt": 1,
-    "Oliver": 23,
-    "Owen": 19,
+    "Oliver": 20,
+    "Owen": 18,
     "Parker": 16
    }
   },
@@ -52293,7 +51278,6 @@
     "Aidan Menickelli": 3,
     "Andrew Carneiro": 1,
     "Ani": 12,
-    "Ben Horton": 1,
     "Brian Chen": 5,
     "Bryce": 17,
     "Caleb Promislow": 19,
@@ -52358,7 +51342,7 @@
     "Ani": 1,
     "Brian Chen": 4,
     "Brody": 1,
-    "Bryce": 2,
+    "Bryce": 1,
     "Caleb Promislow": 26,
     "Centurion": 2,
     "Coleman": 3,
@@ -52376,7 +51360,6 @@
     "Neil Khot": 2,
     "Noah Goldblatt": 1,
     "Oliver": 3,
-    "Owen": 1,
     "Parker": 3,
     "Taran": 1
    }
@@ -52432,13 +51415,13 @@
     "Max": 1,
     "Micah": 4,
     "Michael Hopfinger": 12,
-    "Nate": 145,
+    "Nate": 144,
     "Neal": 14,
     "Neil Khot": 6,
     "Noah Goldblatt": 9,
     "Oliver": 62,
-    "Owen": 47,
-    "Parker": 38,
+    "Owen": 46,
+    "Parker": 37,
     "Riley": 1,
     "Taran": 4
    }
@@ -52478,7 +51461,7 @@
    "values": {
     "Aashay Rathi": 3,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "Ben Horton": 1,
     "Bryce": 1,
     "Caleb Promislow": 6,
@@ -52559,7 +51542,7 @@
     "Gavin": 161,
     "Isaac Ho": 2,
     "Ish": 1,
-    "Kent": 21,
+    "Kent": 20,
     "King": 1,
     "Matthew Bain": 5,
     "Max": 5,
@@ -52588,9 +51571,9 @@
    "values": {
     "Aashay Rathi": 17,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 25,
+    "Andrew Carneiro": 24,
     "Ani": 3,
-    "Ben Horton": 9,
+    "Ben Horton": 8,
     "Brian Chen": 16,
     "Brody": 2,
     "Bryce": 13,
@@ -52611,7 +51594,7 @@
     "Josh Lo": 1,
     "Kent": 4,
     "King": 8,
-    "Matthew Bain": 18,
+    "Matthew Bain": 17,
     "Max": 16,
     "Micah": 17,
     "Michael Hopfinger": 17,
@@ -52620,7 +51603,7 @@
     "Noah Goldblatt": 21,
     "Oliver": 40,
     "Owen": 18,
-    "Parker": 42,
+    "Parker": 41,
     "Peter D": 1,
     "Riley": 2,
     "Ryan B": 2
@@ -52640,7 +51623,7 @@
     "Andrew Carneiro": 3,
     "Ben Horton": 2,
     "Brian Chen": 4,
-    "Bryce": 25,
+    "Bryce": 23,
     "Caleb Promislow": 11,
     "Carson Jewell": 6,
     "Centurion": 2,
@@ -52648,9 +51631,9 @@
     "Dax": 19,
     "Dylan Edwards": 2,
     "Ethan Berson": 1,
-    "Gavin": 71,
+    "Gavin": 70,
     "Ish": 1,
-    "Kent": 12,
+    "Kent": 11,
     "Matthew Bain": 2,
     "Max": 4,
     "Micah": 5,
@@ -52660,7 +51643,7 @@
     "Neal": 40,
     "Neil Khot": 1,
     "Noah Goldblatt": 5,
-    "Owen": 36,
+    "Owen": 35,
     "Parker": 50,
     "Taran": 1
    }
@@ -52684,13 +51667,13 @@
     "Centurion": 2,
     "Daniel": 12,
     "Dax": 6,
-    "Dylan Edwards": 3,
+    "Dylan Edwards": 1,
     "Ethan Berson": 1,
     "Gavin": 31,
     "Isaac Ho": 1,
     "Ish": 1,
     "Josh Lo": 1,
-    "Kent": 3,
+    "Kent": 1,
     "King": 1,
     "Matthew Bain": 1,
     "Max": 1,
@@ -52699,7 +51682,7 @@
     "Nate": 38,
     "Neal": 8,
     "Noah Goldblatt": 2,
-    "Oliver": 16,
+    "Oliver": 15,
     "Parker": 35,
     "Taran": 1
    }
@@ -52727,7 +51710,6 @@
     "Dax": 17,
     "Drake": 1,
     "Dylan Edwards": 5,
-    "Eli Card": 1,
     "Gavin": 23,
     "JT": 3,
     "Kent": 1,
@@ -52736,7 +51718,7 @@
     "Matthew Bain": 3,
     "Max": 3,
     "Michael Hopfinger": 21,
-    "Nate": 51,
+    "Nate": 50,
     "Neal": 12,
     "Noah Goldblatt": 10,
     "Noah Judd": 2,
@@ -52779,8 +51761,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 33,
-    "Andrew Carneiro": 19,
-    "Ben Horton": 13,
+    "Andrew Carneiro": 18,
+    "Ben Horton": 12,
     "Brian Chen": 17,
     "Bryce": 26,
     "Caleb Promislow": 26,
@@ -52789,12 +51771,12 @@
     "Coleman": 12,
     "Daniel": 32,
     "Dax": 17,
-    "Dylan Edwards": 25,
+    "Dylan Edwards": 23,
     "Gavin": 30,
     "Isaac Ho": 12,
     "Kent": 13,
-    "King": 13,
-    "Matthew Bain": 20,
+    "King": 12,
+    "Matthew Bain": 19,
     "Max": 18,
     "Micah": 14,
     "Michael Hopfinger": 13,
@@ -52802,7 +51784,7 @@
     "Neal": 36,
     "Noah Goldblatt": 19,
     "Oliver": 26,
-    "Owen": 21,
+    "Owen": 20,
     "Parker": 26,
     "Taran": 12
    }
@@ -53900,25 +52882,25 @@
     "Andrew Carneiro": 33,
     "Ben Horton": 15,
     "Brian Chen": 25,
-    "Bryce": 189,
+    "Bryce": 186,
     "Caleb Promislow": 136,
     "Carson Jewell": 66,
     "Centurion": 21,
     "Daniel": 184,
     "Dax": 126,
-    "Dylan Edwards": 26,
-    "Gavin": 396,
-    "Kent": 50,
+    "Dylan Edwards": 22,
+    "Gavin": 393,
+    "Kent": 45,
     "Matthew Bain": 14,
     "Max": 23,
     "Micah": 44,
     "Michael Hopfinger": 117,
-    "Nate": 663,
+    "Nate": 662,
     "Neal": 205,
     "Neil Khot": 15,
     "Noah Goldblatt": 52,
-    "Oliver": 413,
-    "Owen": 269,
+    "Oliver": 409,
+    "Owen": 262,
     "Parker": 334,
     "Taran": 12
    }
@@ -53938,32 +52920,32 @@
     "Ani": 5,
     "Ben Horton": 15,
     "Brian Chen": 25,
-    "Bryce": 189,
+    "Bryce": 186,
     "Caleb Promislow": 136,
     "Carson Jewell": 66,
     "Centurion": 21,
     "Daniel": 184,
     "Dax": 126,
     "Drake": 4,
-    "Dylan Edwards": 26,
+    "Dylan Edwards": 22,
     "Ethan Berson": 4,
-    "Gavin": 396,
+    "Gavin": 393,
     "Isaac Ho": 9,
     "Ish": 7,
     "JT": 4,
-    "Kent": 50,
+    "Kent": 45,
     "Matthew Bain": 14,
     "Max": 23,
     "Micah": 44,
     "Michael Hopfinger": 117,
     "Michael Sun": 6,
-    "Nate": 663,
+    "Nate": 662,
     "Neal": 205,
     "Neil Khot": 15,
     "Noah Goldblatt": 52,
     "Noah Judd": 4,
-    "Oliver": 413,
-    "Owen": 269,
+    "Oliver": 409,
+    "Owen": 262,
     "Parker": 334,
     "Taran": 12
    }
@@ -53982,26 +52964,26 @@
     "Andrew Carneiro": 33,
     "Ben Horton": 15,
     "Brian Chen": 25,
-    "Bryce": 189,
+    "Bryce": 186,
     "Caleb Promislow": 136,
     "Carson Jewell": 66,
     "Centurion": 21,
     "Daniel": 184,
     "Dax": 126,
-    "Dylan Edwards": 26,
-    "Gavin": 396,
+    "Dylan Edwards": 22,
+    "Gavin": 393,
     "Isaac Ho": 9,
-    "Kent": 50,
+    "Kent": 45,
     "Matthew Bain": 14,
     "Max": 23,
     "Micah": 44,
     "Michael Hopfinger": 117,
-    "Nate": 663,
+    "Nate": 662,
     "Neal": 205,
     "Neil Khot": 15,
     "Noah Goldblatt": 52,
-    "Oliver": 413,
-    "Owen": 269,
+    "Oliver": 409,
+    "Owen": 262,
     "Parker": 334,
     "Taran": 12
    }
@@ -54114,10 +53096,9 @@
     "Carson Jewell": 3,
     "Daniel": 4,
     "Dax": 8,
-    "Dylan Edwards": 1,
     "Ethan Berson": 2,
-    "Gavin": 13,
-    "Kent": 2,
+    "Gavin": 11,
+    "Kent": 1,
     "Max": 1,
     "Micah": 4,
     "Michael Hopfinger": 6,
@@ -54126,8 +53107,8 @@
     "Neal": 10,
     "Neil Khot": 1,
     "Noah Goldblatt": 1,
-    "Oliver": 23,
-    "Owen": 17,
+    "Oliver": 20,
+    "Owen": 16,
     "Parker": 15
    }
   },
@@ -54214,7 +53195,7 @@
    "tour": "",
    "values": {
     "Ani": 1,
-    "Bryce": 2,
+    "Bryce": 1,
     "Caleb Promislow": 3,
     "Daniel": 1,
     "Gavin": 1,
@@ -54224,7 +53205,6 @@
     "Neil Khot": 2,
     "Noah Goldblatt": 1,
     "Oliver": 1,
-    "Owen": 1,
     "Parker": 1
    }
   },
@@ -54269,12 +53249,12 @@
     "Kent": 1,
     "Micah": 4,
     "Michael Hopfinger": 12,
-    "Nate": 139,
+    "Nate": 138,
     "Neal": 6,
     "Neil Khot": 5,
     "Noah Goldblatt": 6,
     "Oliver": 60,
-    "Owen": 45,
+    "Owen": 44,
     "Parker": 34,
     "Riley": 1,
     "Taran": 1
@@ -54366,7 +53346,7 @@
     "Gavin": 155,
     "Isaac Ho": 1,
     "Ish": 1,
-    "Kent": 21,
+    "Kent": 20,
     "King": 1,
     "Matthew Bain": 1,
     "Max": 5,
@@ -54430,13 +53410,13 @@
     "Andrew Carneiro": 3,
     "Ben Horton": 2,
     "Brian Chen": 3,
-    "Bryce": 24,
+    "Bryce": 22,
     "Caleb Promislow": 9,
     "Carson Jewell": 6,
     "Daniel": 16,
     "Dax": 19,
-    "Gavin": 68,
-    "Kent": 12,
+    "Gavin": 67,
+    "Kent": 11,
     "Max": 4,
     "Micah": 5,
     "Michael Hopfinger": 11,
@@ -54445,7 +53425,7 @@
     "Neal": 36,
     "Neil Khot": 1,
     "Noah Goldblatt": 4,
-    "Owen": 35,
+    "Owen": 34,
     "Parker": 48
    }
   },
@@ -54467,9 +53447,8 @@
     "Carson Jewell": 6,
     "Daniel": 11,
     "Dax": 6,
-    "Dylan Edwards": 3,
+    "Dylan Edwards": 1,
     "Gavin": 29,
-    "Kent": 2,
     "Matthew Bain": 1,
     "Max": 1,
     "Micah": 6,
@@ -54477,7 +53456,7 @@
     "Nate": 38,
     "Neal": 5,
     "Noah Goldblatt": 1,
-    "Oliver": 16,
+    "Oliver": 15,
     "Parker": 33,
     "Taran": 1
    }
@@ -54605,7 +53584,7 @@
     "Coleman": 1,
     "Daniel": 11,
     "Dax": 5,
-    "Dylan Edwards": 2,
+    "Dylan Edwards": 1,
     "Gavin": 14,
     "Kent": 7,
     "Micah": 1,
@@ -54614,7 +53593,7 @@
     "Neal": 12,
     "Neil Khot": 1,
     "Noah Goldblatt": 2,
-    "Oliver": 24,
+    "Oliver": 22,
     "Owen": 22,
     "Parker": 12
    }
@@ -54703,17 +53682,15 @@
    "values": {
     "Ani": 1,
     "Brian Chen": 1,
-    "Bryce": 1,
     "Caleb Promislow": 5,
     "Carson Jewell": 1,
     "Daniel": 1,
     "Gavin": 2,
-    "Kent": 1,
     "Michael Hopfinger": 1,
     "Nate": 2,
     "Neal": 3,
     "Neil Khot": 2,
-    "Owen": 3,
+    "Owen": 1,
     "Parker": 2
    }
   },
@@ -54745,7 +53722,7 @@
     "Aashay Rathi": 4,
     "Andrew Carneiro": 1,
     "Ben Horton": 1,
-    "Bryce": 13,
+    "Bryce": 11,
     "Caleb Promislow": 20,
     "Carson Jewell": 11,
     "Centurion": 4,
@@ -54761,7 +53738,7 @@
     "Neal": 8,
     "Neil Khot": 5,
     "Noah Goldblatt": 8,
-    "Oliver": 68,
+    "Oliver": 67,
     "Owen": 29,
     "Parker": 20,
     "Riley": 1,
@@ -54850,7 +53827,7 @@
     "Daniel": 55,
     "Dax": 17,
     "Dylan Edwards": 1,
-    "Gavin": 139,
+    "Gavin": 138,
     "Isaac Ho": 1,
     "Kent": 19,
     "Luke Sellers": 1,
@@ -54916,7 +53893,7 @@
     "Aashay Rathi": 1,
     "Andrew Carneiro": 3,
     "Brian Chen": 2,
-    "Bryce": 23,
+    "Bryce": 20,
     "Caleb Promislow": 5,
     "Carson Jewell": 9,
     "Centurion": 1,
@@ -54934,7 +53911,7 @@
     "Neal": 36,
     "Noah Goldblatt": 6,
     "Noah Judd": 1,
-    "Owen": 16,
+    "Owen": 15,
     "Parker": 39
    }
   },
@@ -54950,21 +53927,20 @@
    "values": {
     "Aashay Rathi": 2,
     "Andrew Carneiro": 2,
-    "Bryce": 17,
+    "Bryce": 16,
     "Caleb Promislow": 9,
     "Carson Jewell": 9,
     "Daniel": 17,
     "Dax": 2,
-    "Dylan Edwards": 1,
-    "Gavin": 45,
-    "Kent": 7,
+    "Gavin": 44,
+    "Kent": 4,
     "Micah": 4,
     "Michael Hopfinger": 9,
     "Nate": 53,
     "Neal": 13,
     "Neil Khot": 1,
     "Noah Goldblatt": 4,
-    "Oliver": 35,
+    "Oliver": 34,
     "Parker": 36
    }
   },
@@ -55030,24 +54006,24 @@
     "Andrew Carneiro": 56,
     "Ben Horton": 27,
     "Brian Chen": 56,
-    "Bryce": 376,
+    "Bryce": 363,
     "Caleb Promislow": 291,
     "Carson Jewell": 170,
     "Centurion": 39,
     "Daniel": 425,
     "Dax": 225,
-    "Dylan Edwards": 48,
-    "Gavin": 849,
-    "Kent": 124,
+    "Dylan Edwards": 40,
+    "Gavin": 841,
+    "Kent": 112,
     "Max": 48,
     "Micah": 87,
     "Michael Hopfinger": 215,
-    "Nate": 1508,
+    "Nate": 1504,
     "Neal": 522,
     "Neil Khot": 39,
     "Noah Goldblatt": 113,
-    "Oliver": 945,
-    "Owen": 492,
+    "Oliver": 933,
+    "Owen": 480,
     "Parker": 632
    }
   },
@@ -55087,11 +54063,11 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 139,
-    "Andrew Carneiro": 71,
+    "Andrew Carneiro": 68,
     "Ani": 30,
-    "Ben Horton": 32,
+    "Ben Horton": 30,
     "Brian Chen": 81,
-    "Bryce": 215,
+    "Bryce": 212,
     "Caleb Promislow": 305,
     "Carson Jewell": 74,
     "Centurion": 125,
@@ -55099,26 +54075,26 @@
     "Daniel": 313,
     "Dax": 136,
     "Drake": 13,
-    "Dylan Edwards": 135,
-    "Ethan Berson": 13,
-    "Gavin": 499,
+    "Dylan Edwards": 131,
+    "Ethan Berson": 12,
+    "Gavin": 496,
     "Isaac Ho": 30,
     "Ish": 17,
     "JT": 10,
-    "Kent": 59,
-    "King": 21,
+    "Kent": 54,
+    "King": 20,
     "Landon": 11,
-    "Matthew Bain": 86,
+    "Matthew Bain": 84,
     "Max": 57,
     "Micah": 88,
     "Michael Hopfinger": 132,
-    "Nate": 723,
+    "Nate": 721,
     "Neal": 385,
     "Neil Khot": 21,
     "Noah Goldblatt": 108,
-    "Oliver": 442,
-    "Owen": 295,
-    "Parker": 408,
+    "Oliver": 438,
+    "Owen": 288,
+    "Parker": 405,
     "Riley": 16,
     "Taran": 26
    }
@@ -55134,19 +54110,19 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 139,
-    "Bryce": 215,
+    "Bryce": 212,
     "Caleb Promislow": 305,
     "Centurion": 125,
     "Daniel": 313,
     "Dax": 136,
-    "Dylan Edwards": 135,
-    "Gavin": 499,
+    "Dylan Edwards": 131,
+    "Gavin": 496,
     "Michael Hopfinger": 132,
-    "Nate": 723,
+    "Nate": 721,
     "Neal": 385,
-    "Oliver": 442,
-    "Owen": 295,
-    "Parker": 408
+    "Oliver": 438,
+    "Owen": 288,
+    "Parker": 405
    }
   },
   {
@@ -55160,34 +54136,34 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 139,
-    "Andrew Carneiro": 71,
+    "Andrew Carneiro": 68,
     "Ani": 30,
-    "Ben Horton": 32,
+    "Ben Horton": 30,
     "Brian Chen": 81,
-    "Bryce": 215,
+    "Bryce": 212,
     "Caleb Promislow": 305,
     "Carson Jewell": 74,
     "Centurion": 125,
     "Coleman": 17,
     "Daniel": 313,
     "Dax": 136,
-    "Dylan Edwards": 135,
-    "Gavin": 499,
+    "Dylan Edwards": 131,
+    "Gavin": 496,
     "Isaac Ho": 30,
     "Ish": 17,
-    "Kent": 59,
-    "King": 21,
-    "Matthew Bain": 86,
+    "Kent": 54,
+    "King": 20,
+    "Matthew Bain": 84,
     "Max": 57,
     "Micah": 88,
     "Michael Hopfinger": 132,
-    "Nate": 723,
+    "Nate": 721,
     "Neal": 385,
     "Neil Khot": 21,
     "Noah Goldblatt": 108,
-    "Oliver": 442,
-    "Owen": 295,
-    "Parker": 408,
+    "Oliver": 438,
+    "Owen": 288,
+    "Parker": 405,
     "Riley": 16,
     "Taran": 26
    }
@@ -55203,27 +54179,27 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 139,
-    "Andrew Carneiro": 71,
+    "Andrew Carneiro": 68,
     "Brian Chen": 81,
-    "Bryce": 215,
+    "Bryce": 212,
     "Caleb Promislow": 305,
     "Carson Jewell": 74,
     "Centurion": 125,
     "Daniel": 313,
     "Dax": 136,
-    "Dylan Edwards": 135,
-    "Gavin": 499,
-    "Kent": 59,
-    "Matthew Bain": 86,
+    "Dylan Edwards": 131,
+    "Gavin": 496,
+    "Kent": 54,
+    "Matthew Bain": 84,
     "Max": 57,
     "Micah": 88,
     "Michael Hopfinger": 132,
-    "Nate": 723,
+    "Nate": 721,
     "Neal": 385,
     "Noah Goldblatt": 108,
-    "Oliver": 442,
-    "Owen": 295,
-    "Parker": 408
+    "Oliver": 438,
+    "Owen": 288,
+    "Parker": 405
    }
   },
   {
@@ -55239,15 +54215,15 @@
     "Aashay Rathi": 30,
     "Andrew Carneiro": 18,
     "Brian Chen": 18,
-    "Bryce": 25,
+    "Bryce": 24,
     "Caleb Promislow": 28,
     "Carson Jewell": 17,
     "Centurion": 23,
-    "Daniel": 35,
+    "Daniel": 34,
     "Dax": 17,
-    "Dylan Edwards": 26,
+    "Dylan Edwards": 25,
     "Gavin": 31,
-    "Kent": 13,
+    "Kent": 12,
     "Matthew Bain": 21,
     "Max": 15,
     "Micah": 21,
@@ -55255,10 +54231,10 @@
     "Nate": 32,
     "Neal": 38,
     "Neil Khot": 14,
-    "Noah Goldblatt": 23,
+    "Noah Goldblatt": 21,
     "Oliver": 27,
     "Owen": 27,
-    "Parker": 31
+    "Parker": 30
    }
   },
   {
@@ -55280,7 +54256,7 @@
     "Daniel": 58,
     "Dax": 19,
     "Dylan Edwards": 26,
-    "Gavin": 145,
+    "Gavin": 144,
     "Kent": 21,
     "Michael Hopfinger": 27,
     "Nate": 161,
@@ -55288,7 +54264,7 @@
     "Noah Goldblatt": 25,
     "Oliver": 149,
     "Owen": 38,
-    "Parker": 51
+    "Parker": 50
    }
   },
   {
@@ -55328,24 +54304,24 @@
      139
     ],
     "Andrew Carneiro": [
-     6,
-     47
+     5,
+     45
     ],
     "Ani": [
      10,
      39
     ],
     "Ben Horton": [
-     9,
-     26
+     8,
+     25
     ],
     "Brian Chen": [
      24,
      116
     ],
     "Bryce": [
-     41,
-     210
+     39,
+     200
     ],
     "Caleb Promislow": [
      38,
@@ -55364,8 +54340,8 @@
      13
     ],
     "Daniel": [
-     87,
-     456
+     83,
+     451
     ],
     "Dax": [
      12,
@@ -55375,17 +54351,9 @@
      4,
      10
     ],
-    "Dylan Edwards": [
-     14,
-     125
-    ],
     "Ethan Berson": [
      3,
      12
-    ],
-    "Gavin": [
-     58,
-     573
     ],
     "Isaac Ho": [
      4,
@@ -55404,48 +54372,48 @@
      8
     ],
     "Kent": [
-     12,
-     85
+     9,
+     78
     ],
     "King": [
-     4,
-     21
+     3,
+     20
     ],
     "Matthew Bain": [
      7,
-     58
+     57
     ],
     "Max": [
-     13,
-     66
+     10,
+     63
     ],
     "Michael Sun": [
      1,
      6
     ],
     "Neal": [
-     156,
-     701
+     150,
+     691
     ],
     "Neil Khot": [
      8,
      35
     ],
     "Noah Goldblatt": [
-     21,
-     134
+     20,
+     130
     ],
     "Oliver": [
-     80,
-     570
+     77,
+     562
     ],
     "Owen": [
      30,
-     247
+     242
     ],
     "Parker": [
-     47,
-     365
+     45,
+     361
     ],
     "Riley": [
      2,
@@ -55462,36 +54430,34 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 0.144,
-    "Andrew Carneiro": 0.128,
+    "Andrew Carneiro": 0.111,
     "Ani": 0.256,
-    "Ben Horton": 0.346,
+    "Ben Horton": 0.32,
     "Brian Chen": 0.207,
     "Bryce": 0.195,
     "Caleb Promislow": 0.101,
     "Carson Jewell": 0.167,
     "Centurion": 0.152,
     "Coleman": 0.154,
-    "Daniel": 0.191,
+    "Daniel": 0.184,
     "Dax": 0.112,
     "Drake": 0.4,
-    "Dylan Edwards": 0.112,
     "Ethan Berson": 0.25,
-    "Gavin": 0.101,
     "Isaac Ho": 0.138,
     "Ish": 0.389,
     "JT": 0.25,
     "Josh Lo": 0.125,
-    "Kent": 0.141,
-    "King": 0.19,
-    "Matthew Bain": 0.121,
-    "Max": 0.197,
+    "Kent": 0.115,
+    "King": 0.15,
+    "Matthew Bain": 0.123,
+    "Max": 0.159,
     "Michael Sun": 0.167,
-    "Neal": 0.223,
+    "Neal": 0.217,
     "Neil Khot": 0.229,
-    "Noah Goldblatt": 0.157,
-    "Oliver": 0.14,
-    "Owen": 0.121,
-    "Parker": 0.129,
+    "Noah Goldblatt": 0.154,
+    "Oliver": 0.137,
+    "Owen": 0.124,
+    "Parker": 0.125,
     "Riley": 0.143,
     "Taran": 0.214
    }
@@ -55665,12 +54631,11 @@
     "Dax": 2,
     "Dylan Edwards": 1,
     "Gavin": 2,
-    "Matthew Bain": 2,
+    "Matthew Bain": 1,
     "Micah": 2,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 25,
-    "Noah Goldblatt": 1,
+    "Neal": 24,
     "Oliver": 3,
     "Owen": 4,
     "Parker": 3
@@ -55696,7 +54661,7 @@
     "Coleman": 1,
     "Daniel": 17,
     "Dax": 5,
-    "Dylan Edwards": 2,
+    "Dylan Edwards": 1,
     "Gavin": 17,
     "JT": 1,
     "Kent": 8,
@@ -55709,7 +54674,7 @@
     "Neal": 13,
     "Neil Khot": 1,
     "Noah Goldblatt": 3,
-    "Oliver": 25,
+    "Oliver": 23,
     "Owen": 23,
     "Parker": 13
    }
@@ -55830,7 +54795,6 @@
     "Ani": 4,
     "Brian Chen": 7,
     "Brody": 1,
-    "Bryce": 1,
     "Caleb Promislow": 32,
     "Carson Jewell": 1,
     "Centurion": 2,
@@ -55838,7 +54802,6 @@
     "Daniel": 14,
     "Gavin": 9,
     "Isaac Ho": 2,
-    "Kent": 1,
     "Matthew Bain": 1,
     "Micah": 6,
     "Michael Hopfinger": 4,
@@ -55846,7 +54809,7 @@
     "Neal": 16,
     "Neil Khot": 2,
     "Oliver": 2,
-    "Owen": 3,
+    "Owen": 1,
     "Parker": 5,
     "Riley": 1,
     "Taran": 3
@@ -55862,7 +54825,7 @@
    "text": "who completed a pass to Ethan Berson last season and this season combined (2025-26 + 2026-27)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 1,
     "Bryce": 2,
     "Daniel": 1,
     "Dax": 1,
@@ -55889,7 +54852,7 @@
     "Ani": 1,
     "Ben Horton": 1,
     "Brian Chen": 5,
-    "Bryce": 14,
+    "Bryce": 12,
     "Caleb Promislow": 42,
     "Carson Jewell": 11,
     "Centurion": 6,
@@ -55909,7 +54872,7 @@
     "Neal": 23,
     "Neil Khot": 6,
     "Noah Goldblatt": 10,
-    "Oliver": 71,
+    "Oliver": 70,
     "Owen": 31,
     "Parker": 23,
     "Riley": 1,
@@ -55937,8 +54900,7 @@
     "Neal": 8,
     "Noah Goldblatt": 1,
     "Owen": 1,
-    "Parker": 2,
-    "Peter D": 1
+    "Parker": 2
    }
   },
   {
@@ -55965,9 +54927,8 @@
     "Micah": 2,
     "Michael Hopfinger": 1,
     "Nate": 5,
-    "Neal": 18,
+    "Neal": 17,
     "Neil Khot": 2,
-    "Noah Goldblatt": 1,
     "Oliver": 2,
     "Owen": 1,
     "Parker": 3
@@ -56020,7 +54981,7 @@
     "Daniel": 58,
     "Dax": 19,
     "Dylan Edwards": 9,
-    "Gavin": 145,
+    "Gavin": 144,
     "Isaac Ho": 2,
     "Kent": 21,
     "Landon": 1,
@@ -56035,7 +54996,7 @@
     "Noah Goldblatt": 4,
     "Oliver": 149,
     "Owen": 38,
-    "Parker": 51
+    "Parker": 50
    }
   },
   {
@@ -56099,7 +55060,7 @@
     "Aashay Rathi": 1,
     "Andrew Carneiro": 3,
     "Brian Chen": 2,
-    "Bryce": 23,
+    "Bryce": 20,
     "Caleb Promislow": 12,
     "Carson Jewell": 9,
     "Centurion": 1,
@@ -56119,7 +55080,7 @@
     "Neal": 40,
     "Noah Goldblatt": 7,
     "Noah Judd": 1,
-    "Owen": 16,
+    "Owen": 15,
     "Parker": 40,
     "Taran": 1
    }
@@ -56137,23 +55098,22 @@
     "Aashay Rathi": 3,
     "Andrew Carneiro": 4,
     "Brian Chen": 2,
-    "Bryce": 19,
+    "Bryce": 18,
     "Caleb Promislow": 11,
     "Carson Jewell": 9,
     "Centurion": 1,
     "Daniel": 19,
     "Dax": 3,
-    "Dylan Edwards": 1,
     "Eli Card": 1,
-    "Gavin": 47,
-    "Kent": 8,
+    "Gavin": 46,
+    "Kent": 5,
     "Micah": 4,
     "Michael Hopfinger": 9,
     "Nate": 54,
     "Neal": 18,
     "Neil Khot": 1,
     "Noah Goldblatt": 6,
-    "Oliver": 36,
+    "Oliver": 35,
     "Parker": 36
    }
   },
@@ -56178,7 +55138,7 @@
     "Dax": 14,
     "Dylan Edwards": 3,
     "Ethan Berson": 1,
-    "Gavin": 38,
+    "Gavin": 37,
     "Isaac Ho": 1,
     "Kent": 4,
     "Matthew Bain": 3,
@@ -56186,9 +55146,9 @@
     "Micah": 1,
     "Michael Hopfinger": 10,
     "Nate": 90,
-    "Neal": 42,
+    "Neal": 41,
     "Neil Khot": 1,
-    "Noah Goldblatt": 16,
+    "Noah Goldblatt": 15,
     "Oliver": 50,
     "Owen": 35,
     "Riley": 2,
@@ -56262,33 +55222,32 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 203,
-    "Andrew Carneiro": 57,
+    "Andrew Carneiro": 52,
     "Ani": 57,
-    "Ben Horton": 20,
     "Brian Chen": 116,
-    "Bryce": 220,
+    "Bryce": 207,
     "Caleb Promislow": 399,
     "Carson Jewell": 69,
     "Centurion": 78,
-    "Daniel": 412,
+    "Daniel": 407,
     "Dax": 121,
-    "Dylan Edwards": 164,
-    "Gavin": 582,
+    "Dylan Edwards": 156,
+    "Gavin": 572,
     "Isaac Ho": 36,
     "Ish": 25,
-    "Kent": 95,
-    "King": 31,
-    "Matthew Bain": 77,
-    "Max": 52,
+    "Kent": 83,
+    "King": 29,
+    "Matthew Bain": 74,
+    "Max": 49,
     "Micah": 78,
     "Michael Hopfinger": 134,
-    "Nate": 794,
-    "Neal": 568,
+    "Nate": 789,
+    "Neal": 558,
     "Neil Khot": 38,
-    "Noah Goldblatt": 80,
-    "Oliver": 528,
-    "Owen": 250,
-    "Parker": 371,
+    "Noah Goldblatt": 76,
+    "Oliver": 516,
+    "Owen": 238,
+    "Parker": 364,
     "Riley": 23,
     "Taran": 33
    }
@@ -56309,8 +55268,8 @@
      39
     ],
     "Bryce": [
-     425,
-     349
+     412,
+     321
     ],
     "Caleb Promislow": [
      682,
@@ -56321,48 +55280,48 @@
      69
     ],
     "Daniel": [
-     769,
-     454
+     764,
+     433
     ],
     "Dax": [
      243,
      189
     ],
     "Gavin": [
-     1072,
-     555
+     1062,
+     526
     ],
     "Kent": [
-     144,
-     110
+     132,
+     80
     ],
     "Nate": [
-     1641,
-     553
+     1636,
+     521
     ],
     "Neal": [
-     1086,
-     590
+     1076,
+     558
     ],
     "Neil Khot": [
      56,
      50
     ],
     "Noah Goldblatt": [
-     242,
-     178
+     238,
+     155
     ],
     "Oliver": [
-     1012,
-     460
+     1000,
+     432
     ],
     "Owen": [
-     542,
-     407
+     530,
+     377
     ],
     "Parker": [
-     773,
-     479
+     766,
+     451
     ]
    },
    "ratio": true,
@@ -56372,20 +55331,20 @@
    "values": {
     "Aashay Rathi": 1.214,
     "Ani": 1.769,
-    "Bryce": 1.218,
+    "Bryce": 1.283,
     "Caleb Promislow": 1.616,
     "Carson Jewell": 2.725,
-    "Daniel": 1.694,
+    "Daniel": 1.764,
     "Dax": 1.286,
-    "Gavin": 1.932,
-    "Kent": 1.309,
-    "Nate": 2.967,
-    "Neal": 1.841,
+    "Gavin": 2.019,
+    "Kent": 1.65,
+    "Nate": 3.14,
+    "Neal": 1.928,
     "Neil Khot": 1.12,
-    "Noah Goldblatt": 1.36,
-    "Oliver": 2.2,
-    "Owen": 1.332,
-    "Parker": 1.614
+    "Noah Goldblatt": 1.535,
+    "Oliver": 2.315,
+    "Owen": 1.406,
+    "Parker": 1.698
    }
   },
   {
@@ -56400,24 +55359,24 @@
      229
     ],
     "Andrew Carneiro": [
-     118,
-     171
+     113,
+     143
     ],
     "Ani": [
      69,
      39
     ],
     "Ben Horton": [
-     58,
-     91
+     55,
+     69
     ],
     "Brian Chen": [
      197,
      236
     ],
     "Bryce": [
-     425,
-     349
+     412,
+     321
     ],
     "Caleb Promislow": [
      682,
@@ -56432,36 +55391,36 @@
      259
     ],
     "Daniel": [
-     769,
-     454
+     764,
+     433
     ],
     "Dax": [
      243,
      189
     ],
     "Dylan Edwards": [
-     260,
-     359
+     252,
+     329
     ],
     "Gavin": [
-     1072,
-     555
+     1062,
+     526
     ],
     "Isaac Ho": [
      59,
      62
     ],
     "Kent": [
-     144,
-     110
+     132,
+     80
     ],
     "Landon": [
      22,
      24
     ],
     "Max": [
-     123,
-     145
+     120,
+     124
     ],
     "Micah": [
      173,
@@ -56472,32 +55431,32 @@
      320
     ],
     "Nate": [
-     1641,
-     553
+     1636,
+     521
     ],
     "Neal": [
-     1086,
-     590
+     1076,
+     558
     ],
     "Neil Khot": [
      56,
      50
     ],
     "Noah Goldblatt": [
-     242,
-     178
+     238,
+     155
     ],
     "Oliver": [
-     1012,
-     460
+     1000,
+     432
     ],
     "Owen": [
-     542,
-     407
+     530,
+     377
     ],
     "Parker": [
-     773,
-     479
+     766,
+     451
     ],
     "Riley": [
      30,
@@ -56514,31 +55473,31 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1.214,
-    "Andrew Carneiro": 0.69,
+    "Andrew Carneiro": 0.79,
     "Ani": 1.769,
-    "Ben Horton": 0.637,
+    "Ben Horton": 0.797,
     "Brian Chen": 0.835,
-    "Bryce": 1.218,
+    "Bryce": 1.283,
     "Caleb Promislow": 1.616,
     "Carson Jewell": 2.725,
     "Centurion": 0.888,
-    "Daniel": 1.694,
+    "Daniel": 1.764,
     "Dax": 1.286,
-    "Dylan Edwards": 0.724,
-    "Gavin": 1.932,
+    "Dylan Edwards": 0.766,
+    "Gavin": 2.019,
     "Isaac Ho": 0.952,
-    "Kent": 1.309,
+    "Kent": 1.65,
     "Landon": 0.917,
-    "Max": 0.848,
+    "Max": 0.968,
     "Micah": 0.861,
     "Michael Hopfinger": 0.762,
-    "Nate": 2.967,
-    "Neal": 1.841,
+    "Nate": 3.14,
+    "Neal": 1.928,
     "Neil Khot": 1.12,
-    "Noah Goldblatt": 1.36,
-    "Oliver": 2.2,
-    "Owen": 1.332,
-    "Parker": 1.614,
+    "Noah Goldblatt": 1.535,
+    "Oliver": 2.315,
+    "Owen": 1.406,
+    "Parker": 1.698,
     "Riley": 0.857,
     "Taran": 0.964
    }
@@ -56555,11 +55514,11 @@
      85
     ],
     "Andrew Carneiro": [
-     118,
+     113,
      58
     ],
     "Ben Horton": [
-     58,
+     55,
      27
     ],
     "Brian Chen": [
@@ -56567,8 +55526,8 @@
      35
     ],
     "Bryce": [
-     425,
-     283
+     412,
+     255
     ],
     "Caleb Promislow": [
      682,
@@ -56587,7 +55546,7 @@
      20
     ],
     "Daniel": [
-     769,
+     764,
      171
     ],
     "Dax": [
@@ -56599,16 +55558,12 @@
      17
     ],
     "Dylan Edwards": [
-     260,
-     72
-    ],
-    "Ethan Berson": [
-     25,
-     25
+     252,
+     44
     ],
     "Gavin": [
-     1072,
-     362
+     1062,
+     334
     ],
     "Isaac Ho": [
      59,
@@ -56627,19 +55582,19 @@
      6
     ],
     "Kent": [
-     144,
-     92
+     132,
+     64
     ],
     "King": [
-     42,
+     40,
      28
     ],
     "Matthew Bain": [
-     144,
+     141,
      41
     ],
     "Max": [
-     123,
+     120,
      29
     ],
     "Micah": [
@@ -56651,11 +55606,11 @@
      11
     ],
     "Nate": [
-     1641,
-     464
+     1636,
+     436
     ],
     "Neal": [
-     1086,
+     1076,
      193
     ],
     "Neil Khot": [
@@ -56663,19 +55618,19 @@
      19
     ],
     "Noah Goldblatt": [
-     242,
+     238,
      52
     ],
     "Oliver": [
-     1012,
-     391
+     1000,
+     363
     ],
     "Owen": [
-     542,
-     327
+     530,
+     299
     ],
     "Parker": [
-     773,
+     766,
      340
     ],
     "Riley": [
@@ -56693,37 +55648,36 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 3.271,
-    "Andrew Carneiro": 2.034,
-    "Ben Horton": 2.148,
+    "Andrew Carneiro": 1.948,
+    "Ben Horton": 2.037,
     "Brian Chen": 5.629,
-    "Bryce": 1.502,
+    "Bryce": 1.616,
     "Caleb Promislow": 5.545,
     "Carson Jewell": 3.133,
     "Centurion": 8.214,
     "Coleman": 1.5,
-    "Daniel": 4.497,
+    "Daniel": 4.468,
     "Dax": 1.358,
     "Drake": 1.353,
-    "Dylan Edwards": 3.611,
-    "Ethan Berson": 1.0,
-    "Gavin": 2.961,
+    "Dylan Edwards": 5.727,
+    "Gavin": 3.18,
     "Isaac Ho": 2.565,
     "Ish": 2.5,
     "JT": 3.6,
     "Josh Lo": 2.667,
-    "Kent": 1.565,
-    "King": 1.5,
-    "Matthew Bain": 3.512,
-    "Max": 4.241,
+    "Kent": 2.062,
+    "King": 1.429,
+    "Matthew Bain": 3.439,
+    "Max": 4.138,
     "Micah": 3.145,
     "Michael Sun": 1.364,
-    "Nate": 3.537,
-    "Neal": 5.627,
+    "Nate": 3.752,
+    "Neal": 5.575,
     "Neil Khot": 2.947,
-    "Noah Goldblatt": 4.654,
-    "Oliver": 2.588,
-    "Owen": 1.657,
-    "Parker": 2.274,
+    "Noah Goldblatt": 4.577,
+    "Oliver": 2.755,
+    "Owen": 1.773,
+    "Parker": 2.253,
     "Riley": 3.333,
     "Taran": 5.4
    }
