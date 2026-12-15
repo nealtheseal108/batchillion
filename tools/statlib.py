@@ -24,12 +24,12 @@ MAP = {'Aashay': 'Aashay Rathi', 'Andrew C': 'Andrew Carneiro', 'Ben H': 'Ben Ho
 # (~/Downloads/north-carolina-b-usau-rosters.json): Brian Chen, Michael Hopfinger, Matthew Bain, Isaac Ho, Joshua Lo,
 # Jeremy Ferraro, Ethan Berson, Caleb Promislow, Adam Eligator and Andrew Carneiro are on it (its "Andrew Hanson" has no
 # roster.js entry and looks like Parker Hanson, who is in the stats as "Parker"). Inferred, not on that roster: "Noah"
-# (Barebones Oct 2025 only) = Noah Judd, the one Noah who had started university by then; "Neal K"/"Neil k" = Neil K
+# (Barebones Oct 2025 only) = Noah Judd, the one Noah who had started university by then; "Neil K"/"Neil k" = Neil K; "Neal K" = Neal Parekh (Neal, 12/14)
 # (Neil Khot: "Neal K" and "Neil K" are never on the field together, and Neal Parekh is "Neal"). "Kyle" and "Landon"
 # (Bankrun Sept 2025 only) are not in roster.js; they stay as first names, which the game accepts as stats-only names.
 MAP_2526 = {'Aashay': 'Aashay Rathi', 'Adam': 'Adam Eligator', 'Aidan': 'Aidan Menickelli', 'Andrew': 'Andrew Carneiro', 'Brian': 'Brian Chen',
             'Caleb': 'Caleb Promislow', 'Centurio': 'Centurion', 'Dylan E': 'Dylan Edwards', 'Ethan': 'Ethan Berson', 'Isaac': 'Isaac Ho',
-            'Jeremy': 'Jeremy F', 'Josh': 'Josh Lo', 'Matthew': 'Matthew Bain', 'Michael': 'Michael Hopfinger', 'Neal K': 'Neil Khot',
+            'Jeremy': 'Jeremy F', 'Josh': 'Josh Lo', 'Matthew': 'Matthew Bain', 'Michael': 'Michael Hopfinger', 'Neal K': 'Neal',
             'Neil K': 'Neil Khot', 'Neil k': 'Neil Khot', 'Noah': 'Noah Judd'}
 full = lambda n: n   # names are mapped when the CSV is read (read())
 on = lambda o: 'App State' if o in ('App st', 'App St', 'App') else o

@@ -40,8 +40,8 @@
     "Michael Hopfinger": 320,
     "Michael Sun": 31,
     "Nate": 553,
-    "Neal": 577,
-    "Neil Khot": 63,
+    "Neal": 590,
+    "Neil Khot": 50,
     "Noah Biggers": 1,
     "Noah Goldblatt": 178,
     "Noah Judd": 30,
@@ -58,34 +58,34 @@
    },
    "pt_fame": {
     "Aashay Rathi": 0.786,
-    "Adam Eligator": 0.334,
+    "Adam Eligator": 0.346,
     "Aidan Menickelli": 0.627,
-    "Andrew Carneiro": 0.796,
+    "Andrew Carneiro": 0.798,
     "Ani": 0.742,
     "Ben Horton": 1.069,
-    "Brian Chen": 1.035,
+    "Brian Chen": 1.037,
     "Brody": 0.816,
     "Bryce": 1.221,
-    "Caleb Promislow": 1.408,
+    "Caleb Promislow": 1.41,
     "Carson Jewell": 1.077,
-    "Centurion": 1.018,
-    "Coleman": 0.599,
-    "Daniel": 1.14,
-    "Dax": 1.029,
+    "Centurion": 1.019,
+    "Coleman": 0.6,
+    "Daniel": 1.141,
+    "Dax": 1.031,
     "Drake": 0.698,
-    "Dylan Edwards": 1.232,
+    "Dylan Edwards": 1.233,
     "Eli Card": 0.644,
     "Elliot": 0.567,
-    "Ethan Berson": 0.475,
+    "Ethan Berson": 0.477,
     "Gavin": 1.249,
-    "Isaac Ho": 0.723,
-    "Ish": 0.734,
+    "Isaac Ho": 0.728,
+    "Ish": 0.737,
     "JT": 0.533,
     "Jack Herring": 0.3,
-    "Jeremy F": 0.535,
-    "Josh Lo": 0.643,
+    "Jeremy F": 0.552,
+    "Josh Lo": 0.646,
     "Kent": 1.224,
-    "King": 0.482,
+    "King": 0.483,
     "Kyle": 0.663,
     "Landon": 0.697,
     "Luke Sellers": 0.766,
@@ -95,14 +95,14 @@
     "Michael Hopfinger": 1.109,
     "Michael Sun": 0.527,
     "Nate": 1.288,
-    "Neal": 1.342,
-    "Neil Khot": 0.738,
+    "Neal": 1.347,
+    "Neil Khot": 0.597,
     "Noah Biggers": 0.172,
     "Noah Goldblatt": 1.243,
     "Noah Judd": 1.034,
-    "Oliver": 1.156,
-    "Owen": 1.073,
-    "Parker": 1.221,
+    "Oliver": 1.157,
+    "Owen": 1.074,
+    "Parker": 1.222,
     "Patrick": 0.3,
     "Peter D": 0.385,
     "Riley": 0.64,
@@ -143,8 +143,8 @@
     "Micah": 115,
     "Michael Hopfinger": 320,
     "Nate": 374,
-    "Neal": 368,
-    "Neil Khot": 63,
+    "Neal": 381,
+    "Neil Khot": 50,
     "Noah Judd": 30,
     "Oliver": 309,
     "Owen": 232,
@@ -155,39 +155,39 @@
    },
    "pt_fame": {
     "Aashay Rathi": 0.712,
-    "Adam Eligator": 0.334,
+    "Adam Eligator": 0.346,
     "Aidan Menickelli": 0.627,
-    "Andrew Carneiro": 0.658,
+    "Andrew Carneiro": 0.661,
     "Ani": 0.742,
-    "Brian Chen": 1.035,
+    "Brian Chen": 1.037,
     "Brody": 0.816,
     "Bryce": 1.182,
-    "Caleb Promislow": 1.408,
-    "Centurion": 0.969,
-    "Coleman": 0.599,
-    "Daniel": 1.214,
-    "Dax": 1.029,
+    "Caleb Promislow": 1.41,
+    "Centurion": 0.971,
+    "Coleman": 0.6,
+    "Daniel": 1.216,
+    "Dax": 1.031,
     "Drake": 0.768,
-    "Dylan Edwards": 1.227,
-    "Ethan Berson": 0.379,
-    "Gavin": 1.189,
-    "Isaac Ho": 0.723,
-    "Ish": 0.734,
-    "Jeremy F": 0.535,
-    "Josh Lo": 0.643,
-    "King": 0.452,
+    "Dylan Edwards": 1.228,
+    "Ethan Berson": 0.382,
+    "Gavin": 1.19,
+    "Isaac Ho": 0.728,
+    "Ish": 0.737,
+    "Jeremy F": 0.552,
+    "Josh Lo": 0.646,
+    "King": 0.454,
     "Kyle": 0.663,
     "Landon": 0.697,
-    "Matthew Bain": 0.924,
+    "Matthew Bain": 0.925,
     "Micah": 0.757,
     "Michael Hopfinger": 1.109,
     "Nate": 1.298,
-    "Neal": 1.281,
-    "Neil Khot": 0.738,
+    "Neal": 1.29,
+    "Neil Khot": 0.597,
     "Noah Judd": 1.034,
-    "Oliver": 1.145,
-    "Owen": 0.987,
-    "Parker": 1.219,
+    "Oliver": 1.147,
+    "Owen": 0.989,
+    "Parker": 1.221,
     "Riley": 0.568,
     "Sylvan": 0.788,
     "Taran": 0.863
@@ -18191,8 +18191,7 @@
     "Micah": 4,
     "Michael Hopfinger": 6,
     "Nate": 29,
-    "Neal": 34,
-    "Neil Khot": 3,
+    "Neal": 37,
     "Noah Judd": 1,
     "Oliver": 29,
     "Owen": 4,
@@ -18226,8 +18225,7 @@
     "Micah": 5,
     "Michael Hopfinger": 9,
     "Nate": 39,
-    "Neal": 53,
-    "Neil Khot": 4,
+    "Neal": 56,
     "Oliver": 45,
     "Owen": 6,
     "Parker": 37
@@ -18253,7 +18251,7 @@
     "Matthew Bain": 9,
     "Michael Hopfinger": 9,
     "Nate": 39,
-    "Neal": 53,
+    "Neal": 56,
     "Oliver": 45,
     "Parker": 37
    }
@@ -18334,12 +18332,12 @@
      590
     ],
     "Neal": [
-     53,
-     351
+     56,
+     374
     ],
     "Neil Khot": [
-     4,
-     50
+     1,
+     27
     ],
     "Oliver": [
      45,
@@ -18380,8 +18378,8 @@
     "Micah": 0.119,
     "Michael Hopfinger": 0.087,
     "Nate": 0.066,
-    "Neal": 0.151,
-    "Neil Khot": 0.08,
+    "Neal": 0.15,
+    "Neil Khot": 0.037,
     "Oliver": 0.133,
     "Owen": 0.047,
     "Parker": 0.175,
@@ -18677,8 +18675,8 @@
     "Micah": 41,
     "Michael Hopfinger": 11,
     "Nate": 10,
-    "Neal": 72,
-    "Neil Khot": 5,
+    "Neal": 73,
+    "Neil Khot": 4,
     "Oliver": 13,
     "Owen": 11,
     "Parker": 8,
@@ -18718,8 +18716,8 @@
     "Micah": 27,
     "Michael Hopfinger": 4,
     "Nate": 4,
-    "Neal": 55,
-    "Neil Khot": 8,
+    "Neal": 57,
+    "Neil Khot": 6,
     "Oliver": 9,
     "Owen": 13,
     "Parker": 3,
@@ -18804,8 +18802,8 @@
     "Micah": 18,
     "Michael Hopfinger": 2,
     "Nate": 4,
-    "Neal": 24,
-    "Neil Khot": 8,
+    "Neal": 26,
+    "Neil Khot": 6,
     "Oliver": 4,
     "Owen": 12,
     "Parker": 6,
@@ -18903,8 +18901,8 @@
     "Micah": 44,
     "Michael Hopfinger": 11,
     "Nate": 17,
-    "Neal": 77,
-    "Neil Khot": 4,
+    "Neal": 78,
+    "Neil Khot": 3,
     "Oliver": 15,
     "Owen": 10,
     "Parker": 11,
@@ -18980,8 +18978,8 @@
     "Micah": 6,
     "Michael Hopfinger": 5,
     "Nate": 9,
-    "Neal": 11,
-    "Neil Khot": 6,
+    "Neal": 13,
+    "Neil Khot": 4,
     "Oliver": 6,
     "Owen": 9,
     "Parker": 11,
@@ -19016,8 +19014,8 @@
     "Micah": 3,
     "Michael Hopfinger": 2,
     "Nate": 2,
-    "Neal": 7,
-    "Neil Khot": 5,
+    "Neal": 8,
+    "Neil Khot": 4,
     "Owen": 3,
     "Riley": 3
    }
@@ -19055,8 +19053,8 @@
     "Micah": 2,
     "Michael Hopfinger": 2,
     "Nate": 7,
-    "Neal": 4,
-    "Neil Khot": 4,
+    "Neal": 5,
+    "Neil Khot": 3,
     "Oliver": 3,
     "Owen": 7,
     "Parker": 4,
@@ -19111,8 +19109,8 @@
     "King": 1,
     "Matthew Bain": 3,
     "Micah": 1,
-    "Neal": 4,
-    "Neil Khot": 4,
+    "Neal": 5,
+    "Neil Khot": 3,
     "Owen": 6,
     "Riley": 3
    }
@@ -19378,18 +19376,18 @@
     "Ani": 2,
     "Brian Chen": 43,
     "Bryce": 3,
-    "Caleb Promislow": 72,
-    "Centurion": 55,
+    "Caleb Promislow": 73,
+    "Centurion": 57,
     "Coleman": 12,
-    "Daniel": 24,
+    "Daniel": 26,
     "Dax": 1,
     "Drake": 5,
-    "Dylan Edwards": 77,
+    "Dylan Edwards": 78,
     "Ethan Berson": 4,
-    "Gavin": 11,
-    "Isaac Ho": 7,
-    "Ish": 4,
-    "Josh Lo": 4,
+    "Gavin": 13,
+    "Isaac Ho": 8,
+    "Ish": 5,
+    "Josh Lo": 5,
     "King": 8,
     "Kyle": 1,
     "Landon": 2,
@@ -19400,7 +19398,7 @@
     "Neil Khot": 4,
     "Noah Judd": 6,
     "Oliver": 17,
-    "Owen": 9,
+    "Owen": 10,
     "Parker": 18,
     "Riley": 5,
     "Taran": 2
@@ -19418,23 +19416,23 @@
    "values": {
     "Andrew Carneiro": 1,
     "Brian Chen": 3,
-    "Caleb Promislow": 5,
-    "Centurion": 8,
+    "Caleb Promislow": 4,
+    "Centurion": 6,
     "Coleman": 1,
-    "Daniel": 8,
-    "Dylan Edwards": 4,
+    "Daniel": 6,
+    "Dylan Edwards": 3,
     "Ethan Berson": 1,
-    "Gavin": 6,
-    "Isaac Ho": 5,
-    "Ish": 4,
+    "Gavin": 4,
+    "Isaac Ho": 4,
+    "Ish": 3,
     "Jeremy F": 1,
-    "Josh Lo": 4,
+    "Josh Lo": 3,
     "King": 2,
     "Matthew Bain": 3,
     "Micah": 2,
     "Neal": 4,
     "Oliver": 1,
-    "Owen": 3
+    "Owen": 2
    }
   },
   {
@@ -19525,8 +19523,8 @@
     "Micah": 2,
     "Michael Hopfinger": 1,
     "Nate": 2,
-    "Neal": 9,
-    "Neil Khot": 3,
+    "Neal": 10,
+    "Neil Khot": 2,
     "Oliver": 1,
     "Parker": 2,
     "Riley": 1,
@@ -19718,12 +19716,8 @@
      497
     ],
     "Neal": [
-     265,
-     271
-    ],
-    "Neil Khot": [
-     35,
-     37
+     279,
+     285
     ],
     "Oliver": [
      302,
@@ -19766,8 +19760,7 @@
     "Micah": 0.979,
     "Michael Hopfinger": 0.943,
     "Nate": 0.996,
-    "Neal": 0.978,
-    "Neil Khot": 0.946,
+    "Neal": 0.979,
     "Oliver": 0.968,
     "Owen": 0.957,
     "Parker": 0.962,
@@ -19797,8 +19790,7 @@
     "Micah": 42,
     "Michael Hopfinger": 104,
     "Nate": 590,
-    "Neal": 351,
-    "Neil Khot": 50,
+    "Neal": 374,
     "Oliver": 338,
     "Owen": 127,
     "Parker": 212
@@ -19823,7 +19815,7 @@
     "Gavin": 364,
     "Michael Hopfinger": 104,
     "Nate": 590,
-    "Neal": 351,
+    "Neal": 374,
     "Oliver": 338,
     "Owen": 127,
     "Parker": 212
@@ -19858,8 +19850,8 @@
     "Micah": 42,
     "Michael Hopfinger": 104,
     "Nate": 590,
-    "Neal": 351,
-    "Neil Khot": 50,
+    "Neal": 374,
+    "Neil Khot": 27,
     "Oliver": 338,
     "Owen": 127,
     "Parker": 212,
@@ -20016,8 +20008,8 @@
     "Micah": 12,
     "Michael Hopfinger": 11,
     "Nate": 10,
-    "Neal": 18,
-    "Neil Khot": 2,
+    "Neal": 19,
+    "Neil Khot": 1,
     "Oliver": 2,
     "Owen": 6,
     "Parker": 15,
@@ -20046,7 +20038,7 @@
     "Micah": 14,
     "Michael Hopfinger": 19,
     "Nate": 18,
-    "Neal": 24,
+    "Neal": 25,
     "Owen": 12,
     "Parker": 27
    }
@@ -20080,8 +20072,8 @@
     "Micah": 14,
     "Michael Hopfinger": 19,
     "Nate": 18,
-    "Neal": 24,
-    "Neil Khot": 3,
+    "Neal": 25,
+    "Neil Khot": 2,
     "Noah Judd": 2,
     "Oliver": 3,
     "Owen": 12,
@@ -20115,7 +20107,7 @@
     "Micah": 14,
     "Michael Hopfinger": 19,
     "Nate": 18,
-    "Neal": 24,
+    "Neal": 25,
     "Owen": 12,
     "Parker": 27,
     "Taran": 5
@@ -20150,7 +20142,7 @@
     "Micah": 41,
     "Michael Hopfinger": 15,
     "Nate": 44,
-    "Neal": 110,
+    "Neal": 111,
     "Oliver": 20,
     "Owen": 18,
     "Parker": 22,
@@ -20191,8 +20183,8 @@
     "Micah": 41,
     "Michael Hopfinger": 15,
     "Nate": 44,
-    "Neal": 110,
-    "Neil Khot": 7,
+    "Neal": 111,
+    "Neil Khot": 6,
     "Oliver": 20,
     "Owen": 18,
     "Parker": 22,
@@ -20230,7 +20222,7 @@
     "Micah": 41,
     "Michael Hopfinger": 15,
     "Nate": 44,
-    "Neal": 110,
+    "Neal": 111,
     "Oliver": 20,
     "Owen": 18,
     "Parker": 22,
@@ -20298,12 +20290,8 @@
      59
     ],
     "Neal": [
-     24,
-     232
-    ],
-    "Neil Khot": [
-     3,
-     36
+     25,
+     237
     ],
     "Owen": [
      12,
@@ -20344,8 +20332,7 @@
     "Micah": 0.127,
     "Michael Hopfinger": 0.268,
     "Nate": 0.305,
-    "Neal": 0.103,
-    "Neil Khot": 0.083,
+    "Neal": 0.105,
     "Owen": 0.235,
     "Parker": 0.491,
     "Riley": 0.133,
@@ -20429,12 +20416,12 @@
      59
     ],
     "Neal": [
-     24,
-     232
+     25,
+     237
     ],
     "Neil Khot": [
-     3,
-     36
+     2,
+     31
     ],
     "Oliver": [
      3,
@@ -20483,8 +20470,8 @@
     "Micah": 0.127,
     "Michael Hopfinger": 0.268,
     "Nate": 0.305,
-    "Neal": 0.103,
-    "Neil Khot": 0.083,
+    "Neal": 0.105,
+    "Neil Khot": 0.065,
     "Oliver": 0.055,
     "Owen": 0.235,
     "Parker": 0.491,
@@ -21137,7 +21124,7 @@
     "Michael Hopfinger": 4,
     "Nate": 8,
     "Oliver": 3,
-    "Owen": 2,
+    "Owen": 4,
     "Parker": 6,
     "Riley": 2
    }
@@ -21158,7 +21145,6 @@
     "Ish": 1,
     "Matthew Bain": 1,
     "Nate": 1,
-    "Owen": 2,
     "Taran": 1
    }
   },
@@ -21206,8 +21192,7 @@
     "Josh Lo": 1,
     "King": 1,
     "Micah": 2,
-    "Neal": 2,
-    "Neil Khot": 1
+    "Neal": 3
    }
   },
   {
@@ -21364,7 +21349,7 @@
     ],
     "Neil Khot": [
      2,
-     37
+     23
     ],
     "Sylvan": [
      1,
@@ -21387,7 +21372,7 @@
     "Landon": 0.083,
     "Matthew Bain": 0.167,
     "Michael Hopfinger": 0.057,
-    "Neil Khot": 0.054,
+    "Neil Khot": 0.087,
     "Sylvan": 0.167
    }
   },
@@ -22014,7 +21999,7 @@
     "Michael Hopfinger": 2,
     "Nate": 9,
     "Oliver": 4,
-    "Owen": 2,
+    "Owen": 3,
     "Parker": 1,
     "Riley": 3,
     "Taran": 1
@@ -22033,8 +22018,7 @@
     "Centurion": 1,
     "Daniel": 3,
     "Gavin": 1,
-    "King": 1,
-    "Owen": 1
+    "King": 1
    }
   },
   {
@@ -22078,8 +22062,7 @@
     "Daniel": 2,
     "Dax": 1,
     "Gavin": 2,
-    "Neal": 2,
-    "Neil Khot": 2
+    "Neal": 4
    }
   },
   {
@@ -22186,8 +22169,8 @@
     "Micah": 80,
     "Michael Hopfinger": 29,
     "Nate": 99,
-    "Neal": 324,
-    "Neil Khot": 21,
+    "Neal": 328,
+    "Neil Khot": 17,
     "Oliver": 49,
     "Owen": 32,
     "Parker": 39,
@@ -22228,8 +22211,8 @@
     "Micah": 80,
     "Michael Hopfinger": 29,
     "Nate": 99,
-    "Neal": 324,
-    "Neil Khot": 21,
+    "Neal": 328,
+    "Neil Khot": 17,
     "Oliver": 49,
     "Owen": 32,
     "Parker": 39,
@@ -22317,12 +22300,8 @@
      132
     ],
     "Neal": [
-     18,
-     265
-    ],
-    "Neil Khot": [
-     2,
-     35
+     19,
+     279
     ],
     "Owen": [
      37,
@@ -22369,7 +22348,6 @@
     "Micah": 0.17,
     "Michael Hopfinger": 0.227,
     "Neal": 0.068,
-    "Neil Khot": 0.057,
     "Owen": 0.21,
     "Parker": 0.206,
     "Riley": 0.091,
@@ -22514,8 +22492,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 2,
-    "Neil Khot": 1,
+    "Neal": 3,
     "Oliver": 3,
     "Owen": 4
    }
@@ -22563,8 +22540,7 @@
     "Matthew Bain": 3,
     "Micah": 10,
     "Nate": 3,
-    "Neal": 11,
-    "Neil Khot": 5,
+    "Neal": 16,
     "Oliver": 2,
     "Owen": 2,
     "Parker": 4,
@@ -22763,8 +22739,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 8,
     "Nate": 19,
-    "Neal": 4,
-    "Neil Khot": 2,
+    "Neal": 6,
     "Oliver": 9,
     "Owen": 3,
     "Parker": 14
@@ -23106,16 +23081,16 @@
    "values": {
     "Aashay Rathi": 8,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 11,
+    "Andrew Carneiro": 12,
     "Ani": 3,
-    "Brian Chen": 11,
+    "Brian Chen": 16,
     "Brody": 2,
     "Bryce": 10,
     "Caleb Promislow": 52,
     "Centurion": 12,
     "Coleman": 1,
     "Daniel": 16,
-    "Dax": 13,
+    "Dax": 17,
     "Drake": 1,
     "Dylan Edwards": 14,
     "Gavin": 11,
@@ -23127,9 +23102,9 @@
     "Micah": 14,
     "Michael Hopfinger": 17,
     "Nate": 60,
-    "Oliver": 30,
-    "Owen": 7,
-    "Parker": 25,
+    "Oliver": 35,
+    "Owen": 12,
+    "Parker": 28,
     "Riley": 2
    }
   },
@@ -23144,21 +23119,18 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Andrew Carneiro": 1,
-    "Brian Chen": 5,
     "Bryce": 1,
     "Caleb Promislow": 4,
     "Centurion": 2,
-    "Dax": 5,
+    "Dax": 1,
     "Drake": 1,
     "Dylan Edwards": 2,
     "Gavin": 6,
     "Ish": 1,
     "Matthew Bain": 2,
     "Nate": 2,
-    "Oliver": 5,
-    "Owen": 6,
-    "Parker": 4,
+    "Owen": 1,
+    "Parker": 1,
     "Taran": 2
    }
   },
@@ -23200,8 +23172,8 @@
     "Matthew Bain": 2,
     "Michael Hopfinger": 11,
     "Nate": 102,
-    "Neal": 38,
-    "Neil Khot": 2,
+    "Neal": 39,
+    "Neil Khot": 1,
     "Owen": 17,
     "Parker": 44,
     "Taran": 1
@@ -23232,8 +23204,7 @@
     "Micah": 2,
     "Michael Hopfinger": 6,
     "Nate": 24,
-    "Neal": 3,
-    "Neil Khot": 4,
+    "Neal": 7,
     "Oliver": 8,
     "Parker": 22,
     "Taran": 1
@@ -23263,8 +23234,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 21,
     "Nate": 32,
-    "Neal": 4,
-    "Neil Khot": 1,
+    "Neal": 5,
     "Noah Judd": 2,
     "Oliver": 32,
     "Owen": 27,
@@ -23300,8 +23270,8 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 28,
-    "Andrew Carneiro": 18,
-    "Brian Chen": 18,
+    "Andrew Carneiro": 17,
+    "Brian Chen": 17,
     "Bryce": 17,
     "Caleb Promislow": 26,
     "Centurion": 17,
@@ -23315,8 +23285,7 @@
     "Michael Hopfinger": 13,
     "Nate": 20,
     "Neal": 29,
-    "Neil Khot": 16,
-    "Oliver": 20,
+    "Oliver": 19,
     "Owen": 15,
     "Parker": 16,
     "Taran": 12
@@ -24125,33 +24094,6 @@
   {
    "basis": "last",
    "concept": "game-pts",
-   "game": "ls-scrimduke",
-   "id": "ls-g7-scrimduke",
-   "ratio": false,
-   "short": "7+ points in the Duke scrim last season (Nov 2025)",
-   "text": "who played 7 or more points in the Duke scrim last season (Nov 2025)",
-   "tour": "ls-Scrim",
-   "values": {
-    "Andrew Carneiro": 11,
-    "Brian Chen": 8,
-    "Caleb Promislow": 10,
-    "Centurion": 9,
-    "Daniel": 10,
-    "Dax": 9,
-    "Ethan Berson": 7,
-    "Gavin": 7,
-    "Isaac Ho": 9,
-    "Ish": 7,
-    "King": 7,
-    "Neil Khot": 18,
-    "Oliver": 10,
-    "Owen": 10,
-    "Parker": 10
-   }
-  },
-  {
-   "basis": "last",
-   "concept": "game-pts",
    "game": "ls-bankrunvty",
    "id": "ls-g8-bankrunvty",
    "ratio": false,
@@ -24191,7 +24133,7 @@
     "Gavin": 9,
     "Michael Hopfinger": 9,
     "Nate": 9,
-    "Neal": 9,
+    "Neal": 11,
     "Noah Judd": 9,
     "Oliver": 10,
     "Parker": 9
@@ -24220,6 +24162,29 @@
     "Neal": 15,
     "Oliver": 9,
     "Owen": 8
+   }
+  },
+  {
+   "basis": "last",
+   "concept": "game-pts",
+   "game": "ls-scrimduke",
+   "id": "ls-g8-scrimduke",
+   "ratio": false,
+   "short": "8+ points in the Duke scrim last season (Nov 2025)",
+   "text": "who played 8 or more points in the Duke scrim last season (Nov 2025)",
+   "tour": "ls-Scrim",
+   "values": {
+    "Andrew Carneiro": 11,
+    "Brian Chen": 8,
+    "Caleb Promislow": 10,
+    "Centurion": 9,
+    "Daniel": 10,
+    "Dax": 9,
+    "Isaac Ho": 9,
+    "Neal": 11,
+    "Oliver": 10,
+    "Owen": 10,
+    "Parker": 10
    }
   },
   {
@@ -24909,7 +24874,7 @@
     "Daniel": 2,
     "Dax": 2,
     "Gavin": 1,
-    "Neil Khot": 3,
+    "Neal": 3,
     "Oliver": 3,
     "Parker": 1
    }
@@ -25877,7 +25842,8 @@
     "Ish": 2,
     "King": 1,
     "Matthew Bain": 2,
-    "Neil Khot": 19,
+    "Neal": 14,
+    "Neil Khot": 5,
     "Oliver": 8,
     "Owen": 10,
     "Parker": 8
@@ -26398,32 +26364,6 @@
   {
    "basis": "last",
    "concept": "game-catchN",
-   "game": "ls-scrimduke",
-   "id": "ls-gc2-scrimduke",
-   "ratio": false,
-   "short": "2+ catches in the Duke scrim last season (Nov 2025)",
-   "text": "who caught the disc 2 or more times in the Duke scrim last season (Nov 2025)",
-   "tour": "ls-Scrim",
-   "values": {
-    "Andrew Carneiro": 4,
-    "Brian Chen": 8,
-    "Caleb Promislow": 3,
-    "Centurion": 5,
-    "Daniel": 4,
-    "Dax": 10,
-    "Dylan Edwards": 2,
-    "Gavin": 6,
-    "Ish": 2,
-    "Matthew Bain": 2,
-    "Neil Khot": 19,
-    "Oliver": 8,
-    "Owen": 10,
-    "Parker": 8
-   }
-  },
-  {
-   "basis": "last",
-   "concept": "game-catchN",
    "game": "ls-scrimsixpack",
    "id": "ls-gc2-scrimsixpack",
    "ratio": false,
@@ -26730,6 +26670,30 @@
     "Oliver": 5,
     "Owen": 13,
     "Parker": 10
+   }
+  },
+  {
+   "basis": "last",
+   "concept": "game-catchN",
+   "game": "ls-scrimduke",
+   "id": "ls-gc3-scrimduke",
+   "ratio": false,
+   "short": "3+ catches in the Duke scrim last season (Nov 2025)",
+   "text": "who caught the disc 3 or more times in the Duke scrim last season (Nov 2025)",
+   "tour": "ls-Scrim",
+   "values": {
+    "Andrew Carneiro": 4,
+    "Brian Chen": 8,
+    "Caleb Promislow": 3,
+    "Centurion": 5,
+    "Daniel": 4,
+    "Dax": 10,
+    "Gavin": 6,
+    "Neal": 14,
+    "Neil Khot": 5,
+    "Oliver": 8,
+    "Owen": 10,
+    "Parker": 8
    }
   },
   {
@@ -27351,7 +27315,7 @@
     "Coleman": 1,
     "Daniel": 1,
     "Matthew Bain": 2,
-    "Neil Khot": 1,
+    "Neal": 1,
     "Owen": 1,
     "Parker": 1
    }
@@ -27606,7 +27570,7 @@
     "Gavin": 2,
     "Isaac Ho": 1,
     "Michael Hopfinger": 4,
-    "Neil Khot": 1,
+    "Neal": 1,
     "Oliver": 1,
     "Owen": 2,
     "Parker": 4
@@ -27807,7 +27771,7 @@
     "Caleb Promislow": 3,
     "Centurion": 4,
     "Daniel": 2,
-    "Dax": 4,
+    "Dax": 6,
     "Gavin": 2,
     "Matthew Bain": 5,
     "Micah": 1,
@@ -27815,7 +27779,7 @@
     "Nate": 8,
     "Oliver": 4,
     "Owen": 1,
-    "Parker": 8
+    "Parker": 9
    }
   },
   {
@@ -27828,9 +27792,7 @@
    "text": "who caught a goal from Neil Khot last season (2025-26)",
    "tour": "",
    "values": {
-    "Dax": 2,
-    "Matthew Bain": 1,
-    "Parker": 1
+    "Matthew Bain": 1
    }
   },
   {
@@ -28562,7 +28524,7 @@
     "Gavin": 3,
     "Ish": 1,
     "Matthew Bain": 1,
-    "Neil Khot": 1,
+    "Neal": 1,
     "Parker": 3
    }
   },
@@ -29504,7 +29466,8 @@
     "Ish": 1,
     "King": 1,
     "Matthew Bain": 1,
-    "Neil Khot": 27,
+    "Neal": 23,
+    "Neil Khot": 4,
     "Oliver": 13,
     "Owen": 7,
     "Parker": 4
@@ -30119,7 +30082,8 @@
     "Dax": 4,
     "Gavin": 3,
     "Isaac Ho": 2,
-    "Neil Khot": 27,
+    "Neal": 23,
+    "Neil Khot": 4,
     "Oliver": 13,
     "Owen": 7,
     "Parker": 4
@@ -30411,8 +30375,8 @@
     "Micah": 7,
     "Michael Hopfinger": 31,
     "Nate": 44,
-    "Neal": 26,
-    "Neil Khot": 4,
+    "Neal": 28,
+    "Neil Khot": 2,
     "Noah Judd": 4,
     "Oliver": 39,
     "Owen": 32,
@@ -30515,8 +30479,7 @@
     "Micah": 1,
     "Michael Hopfinger": 6,
     "Nate": 4,
-    "Neal": 3,
-    "Neil Khot": 1,
+    "Neal": 4,
     "Oliver": 2,
     "Owen": 8,
     "Parker": 10
@@ -30552,8 +30515,8 @@
     "Micah": 6,
     "Michael Hopfinger": 22,
     "Nate": 14,
-    "Neal": 14,
-    "Neil Khot": 2,
+    "Neal": 15,
+    "Neil Khot": 1,
     "Noah Judd": 2,
     "Oliver": 7,
     "Owen": 19,
@@ -30582,7 +30545,7 @@
     "Matthew Bain": 31,
     "Michael Hopfinger": 30,
     "Nate": 23,
-    "Neal": 18,
+    "Neal": 19,
     "Owen": 37,
     "Parker": 58
    }
@@ -30613,8 +30576,7 @@
     "Micah": 8,
     "Michael Hopfinger": 30,
     "Nate": 23,
-    "Neal": 18,
-    "Neil Khot": 2,
+    "Neal": 19,
     "Noah Judd": 2,
     "Oliver": 10,
     "Owen": 37,
@@ -30695,12 +30657,8 @@
      374
     ],
     "Neal": [
-     18,
-     368
-    ],
-    "Neil Khot": [
-     2,
-     63
+     19,
+     381
     ],
     "Noah Judd": [
      2,
@@ -30752,8 +30710,7 @@
     "Micah": 0.07,
     "Michael Hopfinger": 0.094,
     "Nate": 0.061,
-    "Neal": 0.049,
-    "Neil Khot": 0.032,
+    "Neal": 0.05,
     "Noah Judd": 0.067,
     "Oliver": 0.032,
     "Owen": 0.159,
@@ -30787,7 +30744,7 @@
     "Micah": 8,
     "Michael Hopfinger": 30,
     "Nate": 23,
-    "Neal": 18,
+    "Neal": 19,
     "Oliver": 10,
     "Owen": 37,
     "Parker": 58
@@ -31711,7 +31668,8 @@
     "Ish": 3,
     "King": 2,
     "Matthew Bain": 3,
-    "Neil Khot": 51,
+    "Neal": 41,
+    "Neil Khot": 10,
     "Oliver": 22,
     "Owen": 19,
     "Parker": 12
@@ -32229,33 +32187,6 @@
   {
    "basis": "last",
    "concept": "game-touchN",
-   "game": "ls-scrimduke",
-   "id": "ls-gt3-scrimduke",
-   "ratio": false,
-   "short": "3+ touches in the Duke scrim last season (Nov 2025)",
-   "text": "who touched the disc 3 or more times in the Duke scrim last season (Nov 2025)",
-   "tour": "ls-Scrim",
-   "values": {
-    "Andrew Carneiro": 7,
-    "Brian Chen": 17,
-    "Caleb Promislow": 9,
-    "Centurion": 10,
-    "Daniel": 14,
-    "Dax": 15,
-    "Dylan Edwards": 3,
-    "Gavin": 9,
-    "Isaac Ho": 3,
-    "Ish": 3,
-    "Matthew Bain": 3,
-    "Neil Khot": 51,
-    "Oliver": 22,
-    "Owen": 19,
-    "Parker": 12
-   }
-  },
-  {
-   "basis": "last",
-   "concept": "game-touchN",
    "game": "ls-scrimsixpack",
    "id": "ls-gt3-scrimsixpack",
    "ratio": false,
@@ -32453,6 +32384,30 @@
     "Neal": 13,
     "Oliver": 20,
     "Owen": 10,
+    "Parker": 12
+   }
+  },
+  {
+   "basis": "last",
+   "concept": "game-touchN",
+   "game": "ls-scrimduke",
+   "id": "ls-gt4-scrimduke",
+   "ratio": false,
+   "short": "4+ touches in the Duke scrim last season (Nov 2025)",
+   "text": "who touched the disc 4 or more times in the Duke scrim last season (Nov 2025)",
+   "tour": "ls-Scrim",
+   "values": {
+    "Andrew Carneiro": 7,
+    "Brian Chen": 17,
+    "Caleb Promislow": 9,
+    "Centurion": 10,
+    "Daniel": 14,
+    "Dax": 15,
+    "Gavin": 9,
+    "Neal": 41,
+    "Neil Khot": 10,
+    "Oliver": 22,
+    "Owen": 19,
     "Parker": 12
    }
   },
@@ -33432,7 +33387,8 @@
     "Ish": 3,
     "King": 2,
     "Matthew Bain": 3,
-    "Neil Khot": 12,
+    "Neal": 4,
+    "Neil Khot": 8,
     "Owen": 3
    }
   },
@@ -34260,7 +34216,8 @@
     "Brian Chen": 17,
     "Dax": 15,
     "Isaac Ho": 1,
-    "Neil Khot": 39,
+    "Neal": 37,
+    "Neil Khot": 2,
     "Oliver": 22,
     "Owen": 16,
     "Parker": 12
@@ -34393,8 +34350,8 @@
     "Dylan Edwards": 3,
     "Gavin": 34,
     "Matthew Bain": 1,
-    "Neal": 59,
-    "Neil Khot": 6,
+    "Neal": 62,
+    "Neil Khot": 3,
     "Oliver": 1,
     "Owen": 1
    }
@@ -34428,8 +34385,8 @@
     "Micah": 17,
     "Michael Hopfinger": 44,
     "Nate": 57,
-    "Neal": 59,
-    "Neil Khot": 10,
+    "Neal": 60,
+    "Neil Khot": 9,
     "Oliver": 40,
     "Owen": 31,
     "Parker": 54,
@@ -34458,8 +34415,8 @@
     "Matthew Bain": 11,
     "Michael Hopfinger": 117,
     "Nate": 451,
-    "Neal": 155,
-    "Neil Khot": 28,
+    "Neal": 168,
+    "Neil Khot": 15,
     "Oliver": 282,
     "Owen": 158,
     "Parker": 260,
@@ -34493,8 +34450,8 @@
     "Micah": 6,
     "Michael Hopfinger": 117,
     "Nate": 451,
-    "Neal": 155,
-    "Neil Khot": 28,
+    "Neal": 168,
+    "Neil Khot": 15,
     "Noah Judd": 4,
     "Oliver": 282,
     "Owen": 158,
@@ -34525,8 +34482,8 @@
     "Matthew Bain": 11,
     "Michael Hopfinger": 117,
     "Nate": 451,
-    "Neal": 155,
-    "Neil Khot": 28,
+    "Neal": 168,
+    "Neil Khot": 15,
     "Oliver": 282,
     "Owen": 158,
     "Parker": 260,
@@ -34559,7 +34516,7 @@
     "Matthew Bain": 8,
     "Michael Hopfinger": 18,
     "Nate": 26,
-    "Neal": 24,
+    "Neal": 25,
     "Neil Khot": 7,
     "Oliver": 14,
     "Owen": 10,
@@ -34609,8 +34566,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 2,
-    "Neil Khot": 1,
+    "Neal": 3,
     "Oliver": 3,
     "Owen": 2
    }
@@ -34646,8 +34602,7 @@
     "Dax": 1,
     "Dylan Edwards": 1,
     "Micah": 2,
-    "Neal": 6,
-    "Neil Khot": 5,
+    "Neal": 11,
     "Oliver": 2,
     "Parker": 2
    }
@@ -34803,8 +34758,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 7,
     "Nate": 17,
-    "Neal": 4,
-    "Neil Khot": 2,
+    "Neal": 6,
     "Oliver": 8,
     "Owen": 2,
     "Parker": 14
@@ -35040,21 +34994,21 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Andrew Carneiro": 6,
-    "Brian Chen": 3,
+    "Andrew Carneiro": 7,
+    "Brian Chen": 8,
     "Bryce": 10,
     "Caleb Promislow": 20,
     "Daniel": 14,
-    "Dax": 10,
+    "Dax": 14,
     "Dylan Edwards": 2,
     "Gavin": 5,
     "Isaac Ho": 3,
     "Micah": 2,
     "Michael Hopfinger": 13,
     "Nate": 52,
-    "Oliver": 27,
-    "Owen": 5,
-    "Parker": 19
+    "Oliver": 32,
+    "Owen": 8,
+    "Parker": 22
    }
   },
   {
@@ -35068,18 +35022,15 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Andrew Carneiro": 1,
-    "Brian Chen": 5,
     "Bryce": 1,
     "Caleb Promislow": 4,
-    "Dax": 5,
+    "Dax": 1,
     "Dylan Edwards": 2,
     "Gavin": 5,
     "Matthew Bain": 1,
     "Nate": 1,
-    "Oliver": 5,
-    "Owen": 4,
-    "Parker": 4,
+    "Owen": 1,
+    "Parker": 1,
     "Taran": 1
    }
   },
@@ -35117,8 +35068,8 @@
     "Gavin": 46,
     "Michael Hopfinger": 11,
     "Nate": 101,
-    "Neal": 34,
-    "Neil Khot": 2,
+    "Neal": 35,
+    "Neil Khot": 1,
     "Owen": 17,
     "Parker": 43
    }
@@ -35142,8 +35093,7 @@
     "Gavin": 20,
     "Michael Hopfinger": 6,
     "Nate": 24,
-    "Neal": 1,
-    "Neil Khot": 3,
+    "Neal": 4,
     "Oliver": 8,
     "Parker": 22,
     "Taran": 1
@@ -35172,8 +35122,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 19,
     "Nate": 32,
-    "Neal": 3,
-    "Neil Khot": 1,
+    "Neal": 4,
     "Noah Judd": 2,
     "Oliver": 31,
     "Owen": 27,
@@ -35267,8 +35216,7 @@
     "Gavin": 1,
     "Michael Hopfinger": 3,
     "Nate": 1,
-    "Neal": 6,
-    "Neil Khot": 1,
+    "Neal": 7,
     "Oliver": 3,
     "Owen": 3,
     "Parker": 3
@@ -35303,8 +35251,7 @@
     "Caleb Promislow": 9,
     "Daniel": 1,
     "Nate": 1,
-    "Neal": 3,
-    "Neil Khot": 5,
+    "Neal": 8,
     "Oliver": 3,
     "Owen": 1,
     "Parker": 1
@@ -35460,8 +35407,8 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 8,
     "Nate": 29,
-    "Neal": 10,
-    "Neil Khot": 5,
+    "Neal": 14,
+    "Neil Khot": 1,
     "Oliver": 19,
     "Owen": 6,
     "Parker": 16
@@ -35693,13 +35640,13 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 1,
-    "Andrew Carneiro": 2,
-    "Brian Chen": 6,
+    "Andrew Carneiro": 3,
+    "Brian Chen": 11,
     "Bryce": 9,
     "Caleb Promislow": 14,
     "Coleman": 1,
     "Daniel": 20,
-    "Dax": 4,
+    "Dax": 6,
     "Dylan Edwards": 2,
     "Gavin": 5,
     "Isaac Ho": 3,
@@ -35707,9 +35654,9 @@
     "Micah": 1,
     "Michael Hopfinger": 11,
     "Nate": 35,
-    "Oliver": 34,
-    "Owen": 1,
-    "Parker": 3
+    "Oliver": 35,
+    "Owen": 4,
+    "Parker": 4
    }
   },
   {
@@ -35723,17 +35670,12 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2,
-    "Andrew Carneiro": 1,
-    "Brian Chen": 5,
     "Bryce": 1,
-    "Dax": 2,
     "Dylan Edwards": 2,
     "Gavin": 5,
     "Matthew Bain": 1,
     "Nate": 2,
-    "Oliver": 2,
-    "Owen": 3,
-    "Parker": 1,
+    "Oliver": 1,
     "Taran": 1
    }
   },
@@ -35775,8 +35717,7 @@
     "Micah": 1,
     "Michael Hopfinger": 10,
     "Nate": 115,
-    "Neal": 27,
-    "Neil Khot": 5,
+    "Neal": 32,
     "Noah Judd": 1,
     "Owen": 8,
     "Parker": 31
@@ -35801,8 +35742,8 @@
     "Gavin": 32,
     "Michael Hopfinger": 9,
     "Nate": 26,
-    "Neal": 5,
-    "Neil Khot": 4,
+    "Neal": 8,
+    "Neil Khot": 1,
     "Oliver": 17,
     "Parker": 27
    }
@@ -35828,8 +35769,8 @@
     "Isaac Ho": 1,
     "Michael Hopfinger": 10,
     "Nate": 71,
-    "Neal": 19,
-    "Neil Khot": 4,
+    "Neal": 22,
+    "Neil Khot": 1,
     "Oliver": 43,
     "Owen": 22
    }
@@ -35889,8 +35830,8 @@
     "Gavin": 583,
     "Michael Hopfinger": 215,
     "Nate": 1019,
-    "Neal": 384,
-    "Neil Khot": 76,
+    "Neal": 421,
+    "Neil Khot": 39,
     "Oliver": 643,
     "Owen": 286,
     "Parker": 488
@@ -35914,8 +35855,8 @@
     "Dylan Edwards": 12,
     "Gavin": 63,
     "Matthew Bain": 2,
-    "Neal": 116,
-    "Neil Khot": 11,
+    "Neal": 119,
+    "Neil Khot": 8,
     "Oliver": 2
    }
   },
@@ -35948,8 +35889,8 @@
     "Micah": 47,
     "Michael Hopfinger": 132,
     "Nate": 495,
-    "Neal": 265,
-    "Neil Khot": 35,
+    "Neal": 279,
+    "Neil Khot": 21,
     "Oliver": 302,
     "Owen": 176,
     "Parker": 282,
@@ -35985,8 +35926,8 @@
     "Micah": 47,
     "Michael Hopfinger": 132,
     "Nate": 495,
-    "Neal": 265,
-    "Neil Khot": 35,
+    "Neal": 279,
+    "Neil Khot": 21,
     "Oliver": 302,
     "Owen": 176,
     "Parker": 282,
@@ -36016,7 +35957,7 @@
     "Matthew Bain": 70,
     "Michael Hopfinger": 132,
     "Nate": 495,
-    "Neal": 265,
+    "Neal": 279,
     "Oliver": 302,
     "Owen": 176,
     "Parker": 282
@@ -36043,7 +35984,7 @@
     "Gavin": 334,
     "Michael Hopfinger": 132,
     "Nate": 495,
-    "Neal": 265,
+    "Neal": 279,
     "Oliver": 302,
     "Owen": 176,
     "Parker": 282
@@ -36060,13 +36001,13 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 25,
-    "Andrew Carneiro": 14,
-    "Brian Chen": 19,
+    "Andrew Carneiro": 13,
+    "Brian Chen": 18,
     "Bryce": 13,
     "Caleb Promislow": 28,
     "Centurion": 15,
     "Daniel": 30,
-    "Dax": 18,
+    "Dax": 17,
     "Dylan Edwards": 23,
     "Gavin": 23,
     "Matthew Bain": 16,
@@ -36074,10 +36015,10 @@
     "Michael Hopfinger": 17,
     "Nate": 24,
     "Neal": 27,
-    "Neil Khot": 17,
+    "Neil Khot": 14,
     "Oliver": 19,
-    "Owen": 20,
-    "Parker": 21
+    "Owen": 19,
+    "Parker": 20
    }
   },
   {
@@ -36091,7 +36032,7 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 15,
-    "Brian Chen": 15,
+    "Brian Chen": 16,
     "Caleb Promislow": 42,
     "Centurion": 20,
     "Daniel": 56,
@@ -36110,16 +36051,18 @@
    "basis": "last",
    "concept": "streak",
    "game": "",
-   "id": "ls-streak6",
+   "id": "ls-streak5",
    "ratio": false,
-   "short": "played 6+ points in a row last season",
-   "text": "who played 6 or more points in a row in one game last season (2025-26)",
+   "short": "played 5+ points in a row last season",
+   "text": "who played 5 or more points in a row in one game last season (2025-26)",
    "tour": "",
    "values": {
     "Aashay Rathi": 7,
+    "Ani": 5,
     "Caleb Promislow": 10,
     "Daniel": 6,
     "Dax": 6,
+    "Drake": 5,
     "Dylan Edwards": 7,
     "Gavin": 8,
     "Michael Hopfinger": 7,
@@ -36399,12 +36342,12 @@
      44
     ],
     "Neal": [
-     92,
-     443
+     96,
+     470
     ],
     "Neil Khot": [
-     12,
-     62
+     8,
+     35
     ],
     "Oliver": [
      52,
@@ -36449,8 +36392,8 @@
     "Josh Lo": 0.125,
     "King": 0.2,
     "Matthew Bain": 0.159,
-    "Neal": 0.208,
-    "Neil Khot": 0.194,
+    "Neal": 0.204,
+    "Neil Khot": 0.229,
     "Oliver": 0.133,
     "Owen": 0.106,
     "Parker": 0.135,
@@ -36479,8 +36422,7 @@
     "Dylan Edwards": 12,
     "Gavin": 35,
     "Nate": 33,
-    "Neal": 92,
-    "Neil Khot": 12,
+    "Neal": 96,
     "Oliver": 52,
     "Owen": 15,
     "Parker": 33
@@ -36504,8 +36446,7 @@
     "Dylan Edwards": 12,
     "Gavin": 35,
     "Nate": 33,
-    "Neal": 92,
-    "Neil Khot": 12,
+    "Neal": 96,
     "Oliver": 52,
     "Owen": 15,
     "Parker": 33
@@ -36540,8 +36481,8 @@
     "Micah": 2,
     "Michael Hopfinger": 8,
     "Nate": 33,
-    "Neal": 92,
-    "Neil Khot": 12,
+    "Neal": 96,
+    "Neil Khot": 8,
     "Noah Judd": 2,
     "Oliver": 52,
     "Owen": 15,
@@ -41928,8 +41869,7 @@
     "Micah": 2,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 11,
-    "Neil Khot": 1,
+    "Neal": 12,
     "Oliver": 3,
     "Owen": 3,
     "Parker": 3
@@ -41977,8 +41917,7 @@
     "Josh Lo": 1,
     "Micah": 3,
     "Nate": 4,
-    "Neal": 11,
-    "Neil Khot": 5,
+    "Neal": 16,
     "Oliver": 4,
     "Owen": 1,
     "Parker": 1,
@@ -42179,8 +42118,8 @@
     "Micah": 2,
     "Michael Hopfinger": 8,
     "Nate": 29,
-    "Neal": 13,
-    "Neil Khot": 5,
+    "Neal": 17,
+    "Neil Khot": 1,
     "Oliver": 19,
     "Owen": 6,
     "Parker": 17
@@ -42519,16 +42458,16 @@
    "values": {
     "Aashay Rathi": 5,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 2,
+    "Andrew Carneiro": 3,
     "Ani": 2,
-    "Brian Chen": 11,
+    "Brian Chen": 16,
     "Brody": 1,
     "Bryce": 9,
     "Caleb Promislow": 34,
     "Centurion": 5,
     "Coleman": 3,
     "Daniel": 26,
-    "Dax": 4,
+    "Dax": 6,
     "Drake": 1,
     "Dylan Edwards": 13,
     "Ethan Berson": 1,
@@ -42541,9 +42480,9 @@
     "Micah": 6,
     "Michael Hopfinger": 13,
     "Nate": 44,
-    "Oliver": 38,
-    "Owen": 3,
-    "Parker": 4,
+    "Oliver": 39,
+    "Owen": 7,
+    "Parker": 5,
     "Riley": 3,
     "Taran": 1
    }
@@ -42559,20 +42498,15 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2,
-    "Andrew Carneiro": 1,
-    "Brian Chen": 5,
     "Bryce": 1,
     "Centurion": 1,
     "Daniel": 3,
-    "Dax": 2,
     "Dylan Edwards": 2,
     "Gavin": 6,
     "King": 1,
     "Matthew Bain": 1,
     "Nate": 2,
-    "Oliver": 2,
-    "Owen": 4,
-    "Parker": 1,
+    "Oliver": 1,
     "Taran": 1
    }
   },
@@ -42615,8 +42549,7 @@
     "Micah": 2,
     "Michael Hopfinger": 10,
     "Nate": 116,
-    "Neal": 30,
-    "Neil Khot": 5,
+    "Neal": 35,
     "Noah Judd": 1,
     "Owen": 8,
     "Parker": 32,
@@ -42644,8 +42577,8 @@
     "Gavin": 34,
     "Michael Hopfinger": 9,
     "Nate": 26,
-    "Neal": 7,
-    "Neil Khot": 6,
+    "Neal": 12,
+    "Neil Khot": 1,
     "Oliver": 17,
     "Parker": 27
    }
@@ -42671,8 +42604,8 @@
     "Isaac Ho": 1,
     "Michael Hopfinger": 10,
     "Nate": 72,
-    "Neal": 25,
-    "Neil Khot": 4,
+    "Neal": 28,
+    "Neil Khot": 1,
     "Oliver": 44,
     "Owen": 22,
     "Taran": 1
@@ -43007,8 +42940,8 @@
     "Micah": 66,
     "Michael Hopfinger": 134,
     "Nate": 621,
-    "Neal": 389,
-    "Neil Khot": 79,
+    "Neal": 430,
+    "Neil Khot": 38,
     "Oliver": 388,
     "Owen": 161,
     "Parker": 291,
@@ -43055,12 +42988,12 @@
      374
     ],
     "Neal": [
-     708,
-     368
+     749,
+     381
     ],
     "Neil Khot": [
-     97,
-     63
+     56,
+     50
     ],
     "Oliver": [
      692,
@@ -43092,8 +43025,8 @@
     "Dax": 1.286,
     "Gavin": 2.047,
     "Nate": 2.989,
-    "Neal": 1.924,
-    "Neil Khot": 1.54,
+    "Neal": 1.966,
+    "Neil Khot": 1.12,
     "Oliver": 2.239,
     "Owen": 1.371,
     "Parker": 1.587,
@@ -43172,12 +43105,12 @@
      374
     ],
     "Neal": [
-     708,
-     368
+     749,
+     381
     ],
     "Neil Khot": [
-     97,
-     63
+     56,
+     50
     ],
     "Oliver": [
      692,
@@ -43221,8 +43154,8 @@
     "Micah": 0.791,
     "Michael Hopfinger": 0.762,
     "Nate": 2.989,
-    "Neal": 1.924,
-    "Neil Khot": 1.54,
+    "Neal": 1.966,
+    "Neil Khot": 1.12,
     "Oliver": 2.239,
     "Owen": 1.371,
     "Parker": 1.587,
@@ -43310,12 +43243,12 @@
      315
     ],
     "Neal": [
-     708,
-     136
+     749,
+     144
     ],
     "Neil Khot": [
-     97,
-     27
+     56,
+     19
     ],
     "Oliver": [
      692,
@@ -43357,8 +43290,8 @@
     "Matthew Bain": 3.562,
     "Micah": 18.2,
     "Nate": 3.549,
-    "Neal": 5.206,
-    "Neil Khot": 3.593,
+    "Neal": 5.201,
+    "Neil Khot": 2.947,
     "Oliver": 2.724,
     "Owen": 1.757,
     "Parker": 1.903,
@@ -47294,8 +47227,8 @@
     "Micah": 5,
     "Michael Hopfinger": 49,
     "Nate": 55,
-    "Neal": 28,
-    "Neil Khot": 2,
+    "Neal": 29,
+    "Neil Khot": 1,
     "Noah Judd": 8,
     "Oliver": 45,
     "Owen": 26,
@@ -47322,7 +47255,7 @@
     "Isaac Ho": 12,
     "Michael Hopfinger": 123,
     "Nate": 169,
-    "Neal": 43,
+    "Neal": 50,
     "Oliver": 142,
     "Owen": 118,
     "Parker": 151
@@ -47369,7 +47302,7 @@
     "Brian Chen": 12,
     "Caleb Promislow": 13,
     "Daniel": 10,
-    "Neal": 13,
+    "Neal": 15,
     "Oliver": 10
    }
   },
@@ -47395,8 +47328,8 @@
     "Ish": 12,
     "Matthew Bain": 44,
     "Micah": 12,
-    "Neal": 26,
-    "Neil Khot": 14,
+    "Neal": 28,
+    "Neil Khot": 12,
     "Sylvan": 20
    }
   },
@@ -47435,21 +47368,17 @@
    "text": "who played 10 or more points on the same line as Neil Khot last season (2025-26)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 11,
-    "Brian Chen": 14,
     "Bryce": 10,
-    "Caleb Promislow": 28,
-    "Centurion": 26,
-    "Daniel": 30,
-    "Dylan Edwards": 21,
-    "Gavin": 35,
-    "Ish": 31,
-    "Josh Lo": 17,
-    "King": 14,
-    "Matthew Bain": 17,
-    "Oliver": 12,
-    "Owen": 25,
-    "Parker": 12,
+    "Caleb Promislow": 27,
+    "Centurion": 22,
+    "Daniel": 26,
+    "Dylan Edwards": 19,
+    "Gavin": 32,
+    "Ish": 28,
+    "Josh Lo": 15,
+    "King": 12,
+    "Matthew Bain": 16,
+    "Owen": 14,
     "Taran": 10
    }
   },
@@ -47496,7 +47425,7 @@
     "Matthew Bain": 19,
     "Michael Hopfinger": 20,
     "Nate": 19,
-    "Neal": 36,
+    "Neal": 37,
     "Oliver": 20,
     "Owen": 16,
     "Parker": 17
@@ -47521,7 +47450,8 @@
     "Gavin": 50,
     "Josh Lo": 22,
     "Matthew Bain": 19,
-    "Neil Khot": 31,
+    "Neal": 15,
+    "Neil Khot": 28,
     "Owen": 26,
     "Taran": 27
    }
@@ -47621,7 +47551,7 @@
     "Matthew Bain": 25,
     "Michael Hopfinger": 46,
     "Nate": 48,
-    "Neal": 72,
+    "Neal": 80,
     "Noah Judd": 27,
     "Oliver": 55,
     "Parker": 37
@@ -47647,8 +47577,7 @@
     "Josh Lo": 26,
     "Matthew Bain": 126,
     "Micah": 57,
-    "Neal": 131,
-    "Neil Khot": 26,
+    "Neal": 135,
     "Owen": 34
    }
   },
@@ -47674,8 +47603,7 @@
     "Ish": 26,
     "Michael Hopfinger": 110,
     "Nate": 170,
-    "Neal": 51,
-    "Neil Khot": 25,
+    "Neal": 62,
     "Oliver": 136,
     "Parker": 153
    }
@@ -47701,7 +47629,7 @@
     "Matthew Bain": 160,
     "Micah": 75,
     "Michael Hopfinger": 44,
-    "Neal": 138,
+    "Neal": 146,
     "Parker": 30
    }
   },
@@ -47725,7 +47653,7 @@
     "King": 44,
     "Micah": 77,
     "Michael Hopfinger": 51,
-    "Neal": 176,
+    "Neal": 177,
     "Oliver": 37
    }
   },
@@ -47774,7 +47702,7 @@
     "Matthew Bain": 37,
     "Michael Hopfinger": 194,
     "Nate": 259,
-    "Neal": 112,
+    "Neal": 120,
     "Noah Judd": 30,
     "Owen": 136,
     "Parker": 240
@@ -47800,7 +47728,7 @@
     "Gavin": 202,
     "Michael Hopfinger": 221,
     "Nate": 293,
-    "Neal": 123,
+    "Neal": 132,
     "Noah Judd": 30,
     "Oliver": 240,
     "Owen": 153
@@ -47828,7 +47756,7 @@
     "Micah": 97,
     "Michael Hopfinger": 61,
     "Nate": 48,
-    "Neal": 210,
+    "Neal": 212,
     "Oliver": 41
    }
   },
@@ -47941,8 +47869,7 @@
     "Daniel": 7,
     "Ish": 6,
     "King": 5,
-    "Matthew Bain": 6,
-    "Neil Khot": 5
+    "Matthew Bain": 6
    }
   },
   {
@@ -47965,8 +47892,8 @@
     "Gavin": 25,
     "Isaac Ho": 11,
     "Ish": 22,
-    "Neal": 8,
-    "Neil Khot": 17,
+    "Neal": 10,
+    "Neil Khot": 15,
     "Owen": 20,
     "Riley": 6
    }
@@ -48094,7 +48021,7 @@
     "Micah": 93,
     "Michael Hopfinger": 124,
     "Nate": 119,
-    "Neal": 246,
+    "Neal": 247,
     "Oliver": 103,
     "Owen": 61,
     "Parker": 97
@@ -48121,7 +48048,7 @@
     "Matthew Bain": 104,
     "Michael Hopfinger": 77,
     "Nate": 137,
-    "Neal": 108,
+    "Neal": 112,
     "Oliver": 69,
     "Owen": 130,
     "Parker": 116
@@ -48149,7 +48076,7 @@
     "Matthew Bain": 68,
     "Michael Hopfinger": 154,
     "Nate": 216,
-    "Neal": 51,
+    "Neal": 54,
     "Oliver": 174,
     "Owen": 166,
     "Parker": 202
@@ -48165,21 +48092,22 @@
    "text": "who played 50 or more points on the same line as Neal last season (2025-26)",
    "tour": "",
    "values": {
-    "Andrew Carneiro": 72,
-    "Brian Chen": 138,
+    "Andrew Carneiro": 80,
+    "Brian Chen": 146,
     "Bryce": 70,
-    "Caleb Promislow": 246,
-    "Centurion": 131,
-    "Daniel": 108,
-    "Dylan Edwards": 210,
-    "Gavin": 51,
-    "Matthew Bain": 176,
+    "Caleb Promislow": 247,
+    "Centurion": 135,
+    "Daniel": 112,
+    "Dax": 50,
+    "Dylan Edwards": 212,
+    "Gavin": 54,
+    "Matthew Bain": 177,
     "Micah": 81,
     "Michael Hopfinger": 168,
     "Nate": 163,
-    "Oliver": 112,
-    "Owen": 51,
-    "Parker": 123
+    "Oliver": 120,
+    "Owen": 62,
+    "Parker": 132
    }
   },
   {
@@ -48352,8 +48280,7 @@
     "Micah": 5,
     "Michael Hopfinger": 6,
     "Nate": 33,
-    "Neal": 60,
-    "Neil Khot": 3,
+    "Neal": 63,
     "Noah Goldblatt": 6,
     "Noah Judd": 1,
     "Oliver": 42,
@@ -48381,7 +48308,7 @@
     "Gavin": 35,
     "Matthew Bain": 11,
     "Nate": 52,
-    "Neal": 93,
+    "Neal": 96,
     "Noah Goldblatt": 12,
     "Oliver": 66,
     "Owen": 21,
@@ -48418,8 +48345,7 @@
     "Micah": 7,
     "Michael Hopfinger": 9,
     "Nate": 52,
-    "Neal": 93,
-    "Neil Khot": 4,
+    "Neal": 96,
     "Noah Goldblatt": 12,
     "Oliver": 66,
     "Owen": 21,
@@ -48530,12 +48456,12 @@
      862
     ],
     "Neal": [
-     93,
-     522
+     96,
+     545
     ],
     "Neil Khot": [
-     4,
-     50
+     1,
+     27
     ],
     "Noah Goldblatt": [
      12,
@@ -48587,8 +48513,8 @@
     "Micah": 0.09,
     "Michael Hopfinger": 0.087,
     "Nate": 0.06,
-    "Neal": 0.178,
-    "Neil Khot": 0.08,
+    "Neal": 0.176,
+    "Neil Khot": 0.037,
     "Noah Goldblatt": 0.106,
     "Oliver": 0.135,
     "Owen": 0.097,
@@ -48780,8 +48706,8 @@
     "Michael Hopfinger": 4,
     "Michael Sun": 3,
     "Nate": 5,
-    "Neal": 65,
-    "Neil Khot": 8,
+    "Neal": 67,
+    "Neil Khot": 6,
     "Noah Goldblatt": 11,
     "Oliver": 9,
     "Owen": 14,
@@ -48833,8 +48759,8 @@
     "Michael Hopfinger": 2,
     "Michael Sun": 3,
     "Nate": 11,
-    "Neal": 52,
-    "Neil Khot": 8,
+    "Neal": 54,
+    "Neil Khot": 6,
     "Noah Goldblatt": 24,
     "Oliver": 5,
     "Owen": 14,
@@ -48923,8 +48849,8 @@
     "Micah": 44,
     "Michael Hopfinger": 11,
     "Nate": 19,
-    "Neal": 81,
-    "Neil Khot": 4,
+    "Neal": 82,
+    "Neil Khot": 3,
     "Noah Biggers": 1,
     "Noah Goldblatt": 3,
     "Oliver": 16,
@@ -49019,8 +48945,8 @@
     "Michael Hopfinger": 5,
     "Michael Sun": 1,
     "Nate": 14,
-    "Neal": 33,
-    "Neil Khot": 6,
+    "Neal": 35,
+    "Neil Khot": 4,
     "Noah Goldblatt": 16,
     "Oliver": 7,
     "Owen": 11,
@@ -49240,21 +49166,21 @@
     "Ben Horton": 15,
     "Brian Chen": 43,
     "Bryce": 10,
-    "Caleb Promislow": 72,
-    "Centurion": 65,
+    "Caleb Promislow": 73,
+    "Centurion": 67,
     "Coleman": 12,
-    "Daniel": 52,
+    "Daniel": 54,
     "Dax": 1,
     "Drake": 14,
-    "Dylan Edwards": 81,
+    "Dylan Edwards": 82,
     "Eli Card": 11,
     "Elliot": 7,
     "Ethan Berson": 13,
-    "Gavin": 33,
-    "Isaac Ho": 7,
-    "Ish": 4,
+    "Gavin": 35,
+    "Isaac Ho": 8,
+    "Ish": 5,
     "JT": 9,
-    "Josh Lo": 4,
+    "Josh Lo": 5,
     "Kent": 6,
     "King": 33,
     "Kyle": 1,
@@ -49270,7 +49196,7 @@
     "Noah Goldblatt": 43,
     "Noah Judd": 6,
     "Oliver": 21,
-    "Owen": 16,
+    "Owen": 17,
     "Parker": 45,
     "Patrick": 2,
     "Peter D": 5,
@@ -49361,8 +49287,8 @@
     "Micah": 2,
     "Michael Hopfinger": 1,
     "Nate": 7,
-    "Neal": 16,
-    "Neil Khot": 3,
+    "Neal": 17,
+    "Neil Khot": 2,
     "Noah Goldblatt": 7,
     "Oliver": 4,
     "Parker": 7,
@@ -49555,12 +49481,8 @@
      728
     ],
     "Neal": [
-     371,
-     383
-    ],
-    "Neil Khot": [
-     35,
-     37
+     385,
+     397
     ],
     "Noah Goldblatt": [
      108,
@@ -49614,8 +49536,7 @@
     "Micah": 0.978,
     "Michael Hopfinger": 0.943,
     "Nate": 0.993,
-    "Neal": 0.969,
-    "Neil Khot": 0.946,
+    "Neal": 0.97,
     "Noah Goldblatt": 0.956,
     "Oliver": 0.971,
     "Owen": 0.931,
@@ -49642,7 +49563,7 @@
     "Gavin": 515,
     "Michael Hopfinger": 104,
     "Nate": 862,
-    "Neal": 522,
+    "Neal": 545,
     "Noah Goldblatt": 113,
     "Oliver": 490,
     "Owen": 217,
@@ -49676,8 +49597,7 @@
     "Micah": 78,
     "Michael Hopfinger": 104,
     "Nate": 862,
-    "Neal": 522,
-    "Neil Khot": 50,
+    "Neal": 545,
     "Noah Goldblatt": 113,
     "Oliver": 490,
     "Owen": 217,
@@ -49796,12 +49716,12 @@
      918
     ],
     "Neal": [
-     522,
-     674
+     545,
+     701
     ],
     "Neil Khot": [
-     50,
-     62
+     27,
+     35
     ],
     "Noah Goldblatt": [
      113,
@@ -49859,8 +49779,8 @@
     "Michael Hopfinger": 0.929,
     "Michael Sun": 0.833,
     "Nate": 0.939,
-    "Neal": 0.774,
-    "Neil Khot": 0.806,
+    "Neal": 0.777,
+    "Neil Khot": 0.771,
     "Noah Goldblatt": 0.843,
     "Oliver": 0.86,
     "Owen": 0.879,
@@ -49904,8 +49824,8 @@
     "Micah": 78,
     "Michael Hopfinger": 104,
     "Nate": 862,
-    "Neal": 522,
-    "Neil Khot": 50,
+    "Neal": 545,
+    "Neil Khot": 27,
     "Noah Goldblatt": 113,
     "Oliver": 490,
     "Owen": 217,
@@ -50095,8 +50015,8 @@
     "Michael Hopfinger": 11,
     "Michael Sun": 1,
     "Nate": 14,
-    "Neal": 25,
-    "Neil Khot": 2,
+    "Neal": 26,
+    "Neil Khot": 1,
     "Noah Biggers": 1,
     "Noah Goldblatt": 8,
     "Oliver": 4,
@@ -50127,7 +50047,7 @@
     "Micah": 26,
     "Michael Hopfinger": 19,
     "Nate": 24,
-    "Neal": 36,
+    "Neal": 37,
     "Owen": 21,
     "Parker": 45
    }
@@ -50166,8 +50086,8 @@
     "Micah": 26,
     "Michael Hopfinger": 19,
     "Nate": 24,
-    "Neal": 36,
-    "Neil Khot": 3,
+    "Neal": 37,
+    "Neil Khot": 2,
     "Noah Goldblatt": 12,
     "Noah Judd": 2,
     "Oliver": 7,
@@ -50209,7 +50129,7 @@
     "Micah": 26,
     "Michael Hopfinger": 19,
     "Nate": 24,
-    "Neal": 36,
+    "Neal": 37,
     "Noah Goldblatt": 12,
     "Oliver": 7,
     "Owen": 21,
@@ -50249,7 +50169,7 @@
     "Micah": 44,
     "Michael Hopfinger": 15,
     "Nate": 60,
-    "Neal": 179,
+    "Neal": 180,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
@@ -50298,8 +50218,8 @@
     "Micah": 44,
     "Michael Hopfinger": 15,
     "Nate": 60,
-    "Neal": 179,
-    "Neil Khot": 7,
+    "Neal": 180,
+    "Neil Khot": 6,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
@@ -50345,7 +50265,7 @@
     "Micah": 44,
     "Michael Hopfinger": 15,
     "Nate": 60,
-    "Neal": 179,
+    "Neal": 180,
     "Noah Goldblatt": 56,
     "Oliver": 29,
     "Owen": 26,
@@ -50422,12 +50342,8 @@
      89
     ],
     "Neal": [
-     36,
-     392
-    ],
-    "Neil Khot": [
-     3,
-     36
+     37,
+     397
     ],
     "Noah Goldblatt": [
      12,
@@ -50474,8 +50390,7 @@
     "Micah": 0.178,
     "Michael Hopfinger": 0.268,
     "Nate": 0.27,
-    "Neal": 0.092,
-    "Neil Khot": 0.083,
+    "Neal": 0.093,
     "Noah Goldblatt": 0.095,
     "Oliver": 0.101,
     "Owen": 0.263,
@@ -50584,12 +50499,12 @@
      89
     ],
     "Neal": [
-     36,
-     392
+     37,
+     397
     ],
     "Neil Khot": [
-     3,
-     36
+     2,
+     31
     ],
     "Noah Goldblatt": [
      12,
@@ -50648,8 +50563,8 @@
     "Michael Hopfinger": 0.268,
     "Michael Sun": 0.05,
     "Nate": 0.27,
-    "Neal": 0.092,
-    "Neil Khot": 0.083,
+    "Neal": 0.093,
+    "Neil Khot": 0.065,
     "Noah Goldblatt": 0.095,
     "Oliver": 0.101,
     "Owen": 0.263,
@@ -51102,7 +51017,7 @@
     "Nate": 9,
     "Noah Goldblatt": 16,
     "Oliver": 4,
-    "Owen": 3,
+    "Owen": 5,
     "Parker": 17,
     "Peter D": 1,
     "Riley": 2,
@@ -51159,8 +51074,7 @@
     "Kent": 1,
     "King": 1,
     "Micah": 2,
-    "Neal": 2,
-    "Neil Khot": 1,
+    "Neal": 3,
     "Noah Goldblatt": 1,
     "Parker": 2
    }
@@ -51330,7 +51244,7 @@
     ],
     "Neil Khot": [
      2,
-     37
+     23
     ],
     "Owen": [
      22,
@@ -51360,7 +51274,7 @@
     "Matthew Bain": 0.149,
     "Michael Hopfinger": 0.057,
     "Michael Sun": 0.25,
-    "Neil Khot": 0.054,
+    "Neil Khot": 0.087,
     "Owen": 0.069,
     "Sylvan": 0.167
    }
@@ -51779,7 +51693,7 @@
     "Nate": 10,
     "Noah Goldblatt": 16,
     "Oliver": 4,
-    "Owen": 2,
+    "Owen": 3,
     "Parker": 7,
     "Riley": 3,
     "Taran": 1
@@ -51832,8 +51746,7 @@
     "Gavin": 2,
     "Kent": 1,
     "Nate": 1,
-    "Neal": 3,
-    "Neil Khot": 2,
+    "Neal": 5,
     "Noah Goldblatt": 2,
     "Oliver": 1
    }
@@ -51925,8 +51838,8 @@
     "Micah": 86,
     "Michael Hopfinger": 29,
     "Nate": 133,
-    "Neal": 560,
-    "Neil Khot": 21,
+    "Neal": 564,
+    "Neil Khot": 17,
     "Noah Goldblatt": 129,
     "Oliver": 67,
     "Owen": 48,
@@ -51975,8 +51888,8 @@
     "Micah": 86,
     "Michael Hopfinger": 29,
     "Nate": 133,
-    "Neal": 560,
-    "Neil Khot": 21,
+    "Neal": 564,
+    "Neil Khot": 17,
     "Noah Goldblatt": 129,
     "Oliver": 67,
     "Owen": 48,
@@ -52093,12 +52006,8 @@
      9
     ],
     "Neal": [
-     24,
-     371
-    ],
-    "Neil Khot": [
-     2,
-     35
+     25,
+     385
     ],
     "Noah Goldblatt": [
      9,
@@ -52156,7 +52065,6 @@
     "Michael Hopfinger": 0.227,
     "Michael Sun": 0.333,
     "Neal": 0.065,
-    "Neil Khot": 0.057,
     "Noah Goldblatt": 0.083,
     "Owen": 0.2,
     "Parker": 0.179,
@@ -52292,8 +52200,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 5,
-    "Neil Khot": 1,
+    "Neal": 6,
     "Noah Goldblatt": 1,
     "Oliver": 3,
     "Owen": 4,
@@ -52681,10 +52588,10 @@
    "values": {
     "Aashay Rathi": 17,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 24,
+    "Andrew Carneiro": 25,
     "Ani": 3,
     "Ben Horton": 9,
-    "Brian Chen": 11,
+    "Brian Chen": 16,
     "Brody": 2,
     "Bryce": 13,
     "Caleb Promislow": 52,
@@ -52692,7 +52599,7 @@
     "Centurion": 23,
     "Coleman": 1,
     "Daniel": 30,
-    "Dax": 13,
+    "Dax": 17,
     "Drake": 1,
     "Dylan Edwards": 16,
     "Eli Card": 1,
@@ -52711,9 +52618,9 @@
     "Michael Sun": 1,
     "Nate": 67,
     "Noah Goldblatt": 21,
-    "Oliver": 35,
-    "Owen": 13,
-    "Parker": 39,
+    "Oliver": 40,
+    "Owen": 18,
+    "Parker": 42,
     "Peter D": 1,
     "Riley": 2,
     "Ryan B": 2
@@ -52750,8 +52657,8 @@
     "Michael Hopfinger": 11,
     "Michael Sun": 1,
     "Nate": 149,
-    "Neal": 39,
-    "Neil Khot": 2,
+    "Neal": 40,
+    "Neil Khot": 1,
     "Noah Goldblatt": 5,
     "Owen": 36,
     "Parker": 50,
@@ -52790,8 +52697,7 @@
     "Micah": 8,
     "Michael Hopfinger": 6,
     "Nate": 38,
-    "Neal": 4,
-    "Neil Khot": 4,
+    "Neal": 8,
     "Noah Goldblatt": 2,
     "Oliver": 16,
     "Parker": 35,
@@ -52831,8 +52737,7 @@
     "Max": 3,
     "Michael Hopfinger": 21,
     "Nate": 51,
-    "Neal": 11,
-    "Neil Khot": 1,
+    "Neal": 12,
     "Noah Goldblatt": 10,
     "Noah Judd": 2,
     "Oliver": 40,
@@ -52874,9 +52779,9 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 33,
-    "Andrew Carneiro": 20,
+    "Andrew Carneiro": 19,
     "Ben Horton": 13,
-    "Brian Chen": 18,
+    "Brian Chen": 17,
     "Bryce": 26,
     "Caleb Promislow": 26,
     "Carson Jewell": 15,
@@ -52895,9 +52800,8 @@
     "Michael Hopfinger": 13,
     "Nate": 27,
     "Neal": 36,
-    "Neil Khot": 16,
     "Noah Goldblatt": 19,
-    "Oliver": 27,
+    "Oliver": 26,
     "Owen": 21,
     "Parker": 26,
     "Taran": 12
@@ -53165,7 +53069,7 @@
     "Caleb Promislow": 3,
     "Centurion": 6,
     "Daniel": 5,
-    "Dax": 4,
+    "Dax": 6,
     "Dylan Edwards": 1,
     "Eli Card": 1,
     "Gavin": 7,
@@ -53179,7 +53083,7 @@
     "Noah Goldblatt": 1,
     "Oliver": 5,
     "Owen": 3,
-    "Parker": 11,
+    "Parker": 12,
     "Ryan B": 2
    }
   },
@@ -53303,8 +53207,8 @@
     "Michael Hopfinger": 31,
     "Michael Sun": 3,
     "Nate": 71,
-    "Neal": 41,
-    "Neil Khot": 4,
+    "Neal": 43,
+    "Neil Khot": 2,
     "Noah Goldblatt": 16,
     "Noah Judd": 4,
     "Oliver": 60,
@@ -53428,8 +53332,7 @@
     "Micah": 4,
     "Michael Hopfinger": 6,
     "Nate": 6,
-    "Neal": 3,
-    "Neil Khot": 1,
+    "Neal": 4,
     "Noah Goldblatt": 2,
     "Oliver": 5,
     "Owen": 14,
@@ -53475,8 +53378,8 @@
     "Michael Hopfinger": 22,
     "Michael Sun": 3,
     "Nate": 18,
-    "Neal": 18,
-    "Neil Khot": 2,
+    "Neal": 19,
+    "Neil Khot": 1,
     "Noah Goldblatt": 8,
     "Noah Judd": 2,
     "Oliver": 15,
@@ -53633,8 +53536,7 @@
     "Michael Hopfinger": 30,
     "Michael Sun": 3,
     "Nate": 31,
-    "Neal": 24,
-    "Neil Khot": 2,
+    "Neal": 25,
     "Noah Goldblatt": 9,
     "Noah Judd": 2,
     "Oliver": 21,
@@ -53664,7 +53566,7 @@
     "Matthew Bain": 34,
     "Michael Hopfinger": 30,
     "Nate": 31,
-    "Neal": 24,
+    "Neal": 25,
     "Oliver": 21,
     "Owen": 59,
     "Parker": 73
@@ -53774,12 +53676,8 @@
      553
     ],
     "Neal": [
-     24,
-     577
-    ],
-    "Neil Khot": [
-     2,
-     63
+     25,
+     590
     ],
     "Noah Goldblatt": [
      9,
@@ -53848,7 +53746,6 @@
     "Michael Sun": 0.097,
     "Nate": 0.056,
     "Neal": 0.042,
-    "Neil Khot": 0.032,
     "Noah Goldblatt": 0.051,
     "Noah Judd": 0.067,
     "Oliver": 0.046,
@@ -53887,7 +53784,7 @@
     "Micah": 14,
     "Michael Hopfinger": 30,
     "Nate": 31,
-    "Neal": 24,
+    "Neal": 25,
     "Noah Goldblatt": 9,
     "Oliver": 21,
     "Owen": 59,
@@ -53938,8 +53835,8 @@
     "King": 1,
     "Matthew Bain": 2,
     "Max": 23,
-    "Neal": 76,
-    "Neil Khot": 6,
+    "Neal": 79,
+    "Neil Khot": 3,
     "Noah Goldblatt": 6,
     "Oliver": 1,
     "Owen": 1
@@ -53980,8 +53877,8 @@
     "Micah": 30,
     "Michael Hopfinger": 44,
     "Nate": 84,
-    "Neal": 92,
-    "Neil Khot": 10,
+    "Neal": 93,
+    "Neil Khot": 9,
     "Noah Goldblatt": 21,
     "Oliver": 63,
     "Owen": 61,
@@ -54017,8 +53914,8 @@
     "Micah": 44,
     "Michael Hopfinger": 117,
     "Nate": 663,
-    "Neal": 192,
-    "Neil Khot": 28,
+    "Neal": 205,
+    "Neil Khot": 15,
     "Noah Goldblatt": 52,
     "Oliver": 413,
     "Owen": 269,
@@ -54061,8 +53958,8 @@
     "Michael Hopfinger": 117,
     "Michael Sun": 6,
     "Nate": 663,
-    "Neal": 192,
-    "Neil Khot": 28,
+    "Neal": 205,
+    "Neil Khot": 15,
     "Noah Goldblatt": 52,
     "Noah Judd": 4,
     "Oliver": 413,
@@ -54100,8 +53997,8 @@
     "Micah": 44,
     "Michael Hopfinger": 117,
     "Nate": 663,
-    "Neal": 192,
-    "Neil Khot": 28,
+    "Neal": 205,
+    "Neil Khot": 15,
     "Noah Goldblatt": 52,
     "Oliver": 413,
     "Owen": 269,
@@ -54141,7 +54038,7 @@
     "Micah": 9,
     "Michael Hopfinger": 18,
     "Nate": 40,
-    "Neal": 40,
+    "Neal": 41,
     "Neil Khot": 7,
     "Noah Goldblatt": 16,
     "Oliver": 23,
@@ -54194,8 +54091,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 3,
-    "Neil Khot": 1,
+    "Neal": 4,
     "Oliver": 3,
     "Owen": 2,
     "Ryan B": 1
@@ -54497,14 +54393,14 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 4,
-    "Andrew Carneiro": 7,
+    "Andrew Carneiro": 8,
     "Ben Horton": 2,
-    "Brian Chen": 3,
+    "Brian Chen": 8,
     "Bryce": 12,
     "Caleb Promislow": 20,
     "Centurion": 1,
     "Daniel": 18,
-    "Dax": 10,
+    "Dax": 14,
     "Dylan Edwards": 3,
     "Gavin": 8,
     "Isaac Ho": 3,
@@ -54515,9 +54411,9 @@
     "Michael Hopfinger": 13,
     "Nate": 58,
     "Noah Goldblatt": 5,
-    "Oliver": 31,
-    "Owen": 10,
-    "Parker": 22
+    "Oliver": 36,
+    "Owen": 13,
+    "Parker": 25
    }
   },
   {
@@ -54546,8 +54442,8 @@
     "Michael Hopfinger": 11,
     "Michael Sun": 1,
     "Nate": 144,
-    "Neal": 35,
-    "Neil Khot": 2,
+    "Neal": 36,
+    "Neil Khot": 1,
     "Noah Goldblatt": 4,
     "Owen": 35,
     "Parker": 48
@@ -54579,8 +54475,7 @@
     "Micah": 6,
     "Michael Hopfinger": 6,
     "Nate": 38,
-    "Neal": 2,
-    "Neil Khot": 3,
+    "Neal": 5,
     "Noah Goldblatt": 1,
     "Oliver": 16,
     "Parker": 33,
@@ -54614,8 +54509,7 @@
     "Matthew Bain": 1,
     "Michael Hopfinger": 19,
     "Nate": 49,
-    "Neal": 4,
-    "Neil Khot": 1,
+    "Neal": 5,
     "Noah Goldblatt": 2,
     "Noah Judd": 2,
     "Oliver": 39,
@@ -54686,8 +54580,7 @@
     "Gavin": 1,
     "Michael Hopfinger": 3,
     "Nate": 1,
-    "Neal": 7,
-    "Neil Khot": 1,
+    "Neal": 8,
     "Oliver": 3,
     "Owen": 4,
     "Parker": 3
@@ -54985,15 +54878,15 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 2,
-    "Andrew Carneiro": 3,
-    "Brian Chen": 6,
+    "Andrew Carneiro": 4,
+    "Brian Chen": 11,
     "Bryce": 10,
     "Caleb Promislow": 14,
     "Carson Jewell": 1,
     "Centurion": 1,
     "Coleman": 1,
     "Daniel": 24,
-    "Dax": 4,
+    "Dax": 6,
     "Dylan Edwards": 2,
     "Gavin": 6,
     "Isaac Ho": 3,
@@ -55005,9 +54898,9 @@
     "Michael Hopfinger": 11,
     "Nate": 40,
     "Noah Goldblatt": 9,
-    "Oliver": 35,
-    "Owen": 2,
-    "Parker": 4
+    "Oliver": 36,
+    "Owen": 5,
+    "Parker": 5
    }
   },
   {
@@ -55038,8 +54931,7 @@
     "Michael Hopfinger": 10,
     "Michael Sun": 2,
     "Nate": 153,
-    "Neal": 31,
-    "Neil Khot": 5,
+    "Neal": 36,
     "Noah Goldblatt": 6,
     "Noah Judd": 1,
     "Owen": 16,
@@ -55069,8 +54961,8 @@
     "Micah": 4,
     "Michael Hopfinger": 9,
     "Nate": 53,
-    "Neal": 10,
-    "Neil Khot": 4,
+    "Neal": 13,
+    "Neil Khot": 1,
     "Noah Goldblatt": 4,
     "Oliver": 35,
     "Parker": 36
@@ -55101,8 +54993,8 @@
     "Micah": 1,
     "Michael Hopfinger": 10,
     "Nate": 87,
-    "Neal": 22,
-    "Neil Khot": 4,
+    "Neal": 25,
+    "Neil Khot": 1,
     "Noah Goldblatt": 6,
     "Oliver": 48,
     "Owen": 33,
@@ -55151,8 +55043,8 @@
     "Micah": 87,
     "Michael Hopfinger": 215,
     "Nate": 1508,
-    "Neal": 485,
-    "Neil Khot": 76,
+    "Neal": 522,
+    "Neil Khot": 39,
     "Noah Goldblatt": 113,
     "Oliver": 945,
     "Owen": 492,
@@ -55179,8 +55071,8 @@
     "Gavin": 77,
     "Matthew Bain": 3,
     "Max": 45,
-    "Neal": 157,
-    "Neil Khot": 11,
+    "Neal": 160,
+    "Neil Khot": 8,
     "Noah Goldblatt": 15
    }
   },
@@ -55221,8 +55113,8 @@
     "Micah": 88,
     "Michael Hopfinger": 132,
     "Nate": 723,
-    "Neal": 371,
-    "Neil Khot": 35,
+    "Neal": 385,
+    "Neil Khot": 21,
     "Noah Goldblatt": 108,
     "Oliver": 442,
     "Owen": 295,
@@ -55251,7 +55143,7 @@
     "Gavin": 499,
     "Michael Hopfinger": 132,
     "Nate": 723,
-    "Neal": 371,
+    "Neal": 385,
     "Oliver": 442,
     "Owen": 295,
     "Parker": 408
@@ -55290,8 +55182,8 @@
     "Micah": 88,
     "Michael Hopfinger": 132,
     "Nate": 723,
-    "Neal": 371,
-    "Neil Khot": 35,
+    "Neal": 385,
+    "Neil Khot": 21,
     "Noah Goldblatt": 108,
     "Oliver": 442,
     "Owen": 295,
@@ -55327,7 +55219,7 @@
     "Micah": 88,
     "Michael Hopfinger": 132,
     "Nate": 723,
-    "Neal": 371,
+    "Neal": 385,
     "Noah Goldblatt": 108,
     "Oliver": 442,
     "Owen": 295,
@@ -55345,14 +55237,14 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 30,
-    "Andrew Carneiro": 19,
-    "Brian Chen": 19,
+    "Andrew Carneiro": 18,
+    "Brian Chen": 18,
     "Bryce": 25,
     "Caleb Promislow": 28,
     "Carson Jewell": 17,
     "Centurion": 23,
     "Daniel": 35,
-    "Dax": 18,
+    "Dax": 17,
     "Dylan Edwards": 26,
     "Gavin": 31,
     "Kent": 13,
@@ -55362,11 +55254,11 @@
     "Michael Hopfinger": 17,
     "Nate": 32,
     "Neal": 38,
-    "Neil Khot": 17,
+    "Neil Khot": 14,
     "Noah Goldblatt": 23,
     "Oliver": 27,
-    "Owen": 28,
-    "Parker": 32
+    "Owen": 27,
+    "Parker": 31
    }
   },
   {
@@ -55380,7 +55272,7 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 17,
-    "Brian Chen": 15,
+    "Brian Chen": 16,
     "Bryce": 26,
     "Caleb Promislow": 42,
     "Carson Jewell": 22,
@@ -55532,12 +55424,12 @@
      6
     ],
     "Neal": [
-     152,
-     674
+     156,
+     701
     ],
     "Neil Khot": [
-     12,
-     62
+     8,
+     35
     ],
     "Noah Goldblatt": [
      21,
@@ -55594,8 +55486,8 @@
     "Matthew Bain": 0.121,
     "Max": 0.197,
     "Michael Sun": 0.167,
-    "Neal": 0.226,
-    "Neil Khot": 0.194,
+    "Neal": 0.223,
+    "Neil Khot": 0.229,
     "Noah Goldblatt": 0.157,
     "Oliver": 0.14,
     "Owen": 0.121,
@@ -55628,8 +55520,7 @@
     "Kent": 12,
     "Max": 13,
     "Nate": 56,
-    "Neal": 152,
-    "Neil Khot": 12,
+    "Neal": 156,
     "Noah Goldblatt": 21,
     "Oliver": 80,
     "Owen": 30,
@@ -55655,7 +55546,7 @@
     "Daniel": 87,
     "Gavin": 58,
     "Nate": 56,
-    "Neal": 152,
+    "Neal": 156,
     "Noah Goldblatt": 21,
     "Oliver": 80,
     "Owen": 30,
@@ -55698,8 +55589,8 @@
     "Micah": 7,
     "Michael Hopfinger": 8,
     "Nate": 56,
-    "Neal": 152,
-    "Neil Khot": 12,
+    "Neal": 156,
+    "Neil Khot": 8,
     "Noah Goldblatt": 21,
     "Noah Judd": 2,
     "Oliver": 80,
@@ -55778,8 +55669,7 @@
     "Micah": 2,
     "Michael Hopfinger": 4,
     "Nate": 1,
-    "Neal": 24,
-    "Neil Khot": 1,
+    "Neal": 25,
     "Noah Goldblatt": 1,
     "Oliver": 3,
     "Owen": 4,
@@ -56160,10 +56050,10 @@
    "values": {
     "Aashay Rathi": 7,
     "Aidan Menickelli": 1,
-    "Andrew Carneiro": 5,
+    "Andrew Carneiro": 6,
     "Ani": 2,
     "Ben Horton": 2,
-    "Brian Chen": 11,
+    "Brian Chen": 16,
     "Brody": 1,
     "Bryce": 12,
     "Caleb Promislow": 34,
@@ -56171,7 +56061,7 @@
     "Centurion": 12,
     "Coleman": 3,
     "Daniel": 46,
-    "Dax": 4,
+    "Dax": 6,
     "Drake": 1,
     "Dylan Edwards": 13,
     "Elliot": 2,
@@ -56189,9 +56079,9 @@
     "Michael Hopfinger": 13,
     "Nate": 50,
     "Noah Goldblatt": 25,
-    "Oliver": 39,
-    "Owen": 4,
-    "Parker": 11,
+    "Oliver": 40,
+    "Owen": 8,
+    "Parker": 12,
     "Riley": 3,
     "Taran": 1
    }
@@ -56226,8 +56116,7 @@
     "Michael Hopfinger": 10,
     "Michael Sun": 2,
     "Nate": 158,
-    "Neal": 35,
-    "Neil Khot": 5,
+    "Neal": 40,
     "Noah Goldblatt": 7,
     "Noah Judd": 1,
     "Owen": 16,
@@ -56261,8 +56150,8 @@
     "Micah": 4,
     "Michael Hopfinger": 9,
     "Nate": 54,
-    "Neal": 13,
-    "Neil Khot": 6,
+    "Neal": 18,
+    "Neil Khot": 1,
     "Noah Goldblatt": 6,
     "Oliver": 36,
     "Parker": 36
@@ -56297,8 +56186,8 @@
     "Micah": 1,
     "Michael Hopfinger": 10,
     "Nate": 90,
-    "Neal": 39,
-    "Neil Khot": 4,
+    "Neal": 42,
+    "Neil Khot": 1,
     "Noah Goldblatt": 16,
     "Oliver": 50,
     "Owen": 35,
@@ -56394,8 +56283,8 @@
     "Micah": 78,
     "Michael Hopfinger": 134,
     "Nate": 794,
-    "Neal": 527,
-    "Neil Khot": 79,
+    "Neal": 568,
+    "Neil Khot": 38,
     "Noah Goldblatt": 80,
     "Oliver": 528,
     "Owen": 250,
@@ -56452,12 +56341,12 @@
      553
     ],
     "Neal": [
-     1045,
-     577
+     1086,
+     590
     ],
     "Neil Khot": [
-     97,
-     63
+     56,
+     50
     ],
     "Noah Goldblatt": [
      242,
@@ -56491,8 +56380,8 @@
     "Gavin": 1.932,
     "Kent": 1.309,
     "Nate": 2.967,
-    "Neal": 1.811,
-    "Neil Khot": 1.54,
+    "Neal": 1.841,
+    "Neil Khot": 1.12,
     "Noah Goldblatt": 1.36,
     "Oliver": 2.2,
     "Owen": 1.332,
@@ -56587,12 +56476,12 @@
      553
     ],
     "Neal": [
-     1045,
-     577
+     1086,
+     590
     ],
     "Neil Khot": [
-     97,
-     63
+     56,
+     50
     ],
     "Noah Goldblatt": [
      242,
@@ -56644,8 +56533,8 @@
     "Micah": 0.861,
     "Michael Hopfinger": 0.762,
     "Nate": 2.967,
-    "Neal": 1.811,
-    "Neil Khot": 1.54,
+    "Neal": 1.841,
+    "Neil Khot": 1.12,
     "Noah Goldblatt": 1.36,
     "Oliver": 2.2,
     "Owen": 1.332,
@@ -56766,12 +56655,12 @@
      464
     ],
     "Neal": [
-     1045,
-     185
+     1086,
+     193
     ],
     "Neil Khot": [
-     97,
-     27
+     56,
+     19
     ],
     "Noah Goldblatt": [
      242,
@@ -56829,8 +56718,8 @@
     "Micah": 3.145,
     "Michael Sun": 1.364,
     "Nate": 3.537,
-    "Neal": 5.649,
-    "Neil Khot": 3.593,
+    "Neal": 5.627,
+    "Neil Khot": 2.947,
     "Noah Goldblatt": 4.654,
     "Oliver": 2.588,
     "Owen": 1.657,
@@ -56913,8 +56802,8 @@
     "Micah": 14,
     "Michael Hopfinger": 49,
     "Nate": 72,
-    "Neal": 36,
-    "Neil Khot": 2,
+    "Neal": 37,
+    "Neil Khot": 1,
     "Noah Biggers": 1,
     "Noah Goldblatt": 7,
     "Noah Judd": 8,
@@ -56960,7 +56849,7 @@
     "King": 22,
     "Matthew Bain": 22,
     "Max": 24,
-    "Neal": 48,
+    "Neal": 50,
     "Noah Goldblatt": 26,
     "Oliver": 21
    }
@@ -57007,7 +56896,7 @@
     "Gavin": 40,
     "Matthew Bain": 52,
     "Max": 42,
-    "Neal": 87,
+    "Neal": 89,
     "Noah Goldblatt": 43,
     "Parker": 28
    }
@@ -57031,7 +56920,7 @@
     "Matthew Bain": 39,
     "Michael Hopfinger": 46,
     "Nate": 54,
-    "Neal": 126,
+    "Neal": 134,
     "Noah Goldblatt": 41,
     "Oliver": 58,
     "Owen": 40,
@@ -57058,7 +56947,7 @@
     "Ish": 30,
     "Matthew Bain": 148,
     "Micah": 59,
-    "Neal": 169,
+    "Neal": 173,
     "Noah Goldblatt": 41,
     "Owen": 45,
     "Parker": 36
@@ -57113,7 +57002,7 @@
     "Max": 40,
     "Micah": 78,
     "Michael Hopfinger": 51,
-    "Neal": 232,
+    "Neal": 233,
     "Noah Goldblatt": 48,
     "Parker": 47
    }
@@ -57191,7 +57080,7 @@
     "Micah": 69,
     "Michael Hopfinger": 77,
     "Nate": 156,
-    "Neal": 216,
+    "Neal": 220,
     "Noah Goldblatt": 85,
     "Oliver": 75,
     "Owen": 145,
@@ -57218,7 +57107,7 @@
     "Micah": 97,
     "Michael Hopfinger": 61,
     "Nate": 82,
-    "Neal": 219,
+    "Neal": 221,
     "Oliver": 78,
     "Owen": 61
    }
@@ -57248,7 +57137,7 @@
     "Micah": 90,
     "Michael Hopfinger": 154,
     "Nate": 339,
-    "Neal": 123,
+    "Neal": 126,
     "Noah Goldblatt": 61,
     "Oliver": 277,
     "Owen": 284,
@@ -57293,25 +57182,27 @@
    "tour": "",
    "values": {
     "Aashay Rathi": 74,
-    "Andrew Carneiro": 126,
+    "Andrew Carneiro": 134,
     "Ben Horton": 64,
-    "Brian Chen": 138,
+    "Brian Chen": 146,
     "Bryce": 108,
-    "Caleb Promislow": 246,
-    "Centurion": 169,
-    "Daniel": 216,
-    "Dylan Edwards": 219,
-    "Gavin": 123,
-    "King": 87,
-    "Matthew Bain": 232,
+    "Caleb Promislow": 247,
+    "Centurion": 173,
+    "Daniel": 220,
+    "Dax": 50,
+    "Dylan Edwards": 221,
+    "Ethan Berson": 50,
+    "Gavin": 126,
+    "King": 89,
+    "Matthew Bain": 233,
     "Max": 113,
     "Micah": 128,
     "Michael Hopfinger": 168,
     "Nate": 198,
     "Noah Goldblatt": 137,
-    "Oliver": 131,
-    "Owen": 94,
-    "Parker": 209
+    "Oliver": 139,
+    "Owen": 105,
+    "Parker": 218
    }
   },
   {
@@ -57335,7 +57226,7 @@
     "Kent": 87,
     "Michael Hopfinger": 194,
     "Nate": 389,
-    "Neal": 131,
+    "Neal": 139,
     "Owen": 259,
     "Parker": 277
    }
@@ -57361,7 +57252,7 @@
     "Micah": 55,
     "Michael Hopfinger": 110,
     "Nate": 318,
-    "Neal": 94,
+    "Neal": 105,
     "Oliver": 259,
     "Parker": 208
    }
@@ -57386,7 +57277,7 @@
     "Max": 54,
     "Michael Hopfinger": 221,
     "Nate": 361,
-    "Neal": 209,
+    "Neal": 218,
     "Noah Goldblatt": 80,
     "Oliver": 277,
     "Owen": 208
