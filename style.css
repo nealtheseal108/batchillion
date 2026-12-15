@@ -481,3 +481,7 @@ dialog ol li::marker { font: 800 17px var(--num); color: var(--ink); }
 .sr-bar { height: 6px; border-radius: 3px; background: var(--carolina-tint); overflow: hidden; margin-top: 3px; }
 .sr-bar i { display: block; height: 100%; background: var(--carolina); border-radius: 3px; }
 .sr-n { font: 800 20px/1 var(--num); font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
+/* Older stat sheets: every past sheet stays playable */
+.older { margin: 0 0 12px; }
+.older summary { cursor: pointer; font: 800 14px/1.2 var(--num); letter-spacing: .14em; text-transform: uppercase; color: var(--navy); padding: 6px 0; }
+.older .picks { margin-top: 8px; }

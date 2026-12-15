@@ -287,7 +287,7 @@
   // Only Players rounds spend names for good. On a stat sheet a name counts once per round (so typing the
   // same teammate seven times isn't free points), and any name is fine again next round. Sheets I-IV
   // (legacyReuse) keep their old rule (any name, any number of times) so rounds played there keep their scores.
-  // "retired" only hides a sheet from the picker; it still scores and keeps its leaderboard.
+  // "retired" moves a sheet to the Older stat sheets list; it is still playable, scores and keeps its leaderboard.
   const spends = (set) => (set || "classes") === "classes";
   const oncePerRound = (set) => !spends(set) && !setOf(set).legacyReuse;
   // Live stat sheets: only a player's first finished round on each sheet counts on its leaderboard; replays
@@ -487,7 +487,8 @@
         <p class="kicker">BATCHILLION #${dayNum()}${practice ? " · PRACTICE" : ""}${st ? ` · STREAK ${st}` : ""}</p>
         <p class="prompt">You're up, <em>${esc(me.player)}</em>. Pick a round. The rarer the pick, the deeper the huck.</p>
         <p class="hint">${today.rounds.length ? `Today: ${today.rounds.length} round${today.rounds.length > 1 ? "s" : ""}, ${today.yards} yards. ` : ""}Players: ${left ? `${left} teammate${left > 1 ? "s" : ""} left for you; a name you use there is gone for good.` : "you've used every teammate."} Stat sheets: any name, once per round.</p>
-        <div class="picks">${openRounds().map((r, i) => `<button class="btn pick${i ? " ghost" : ""}" data-set="${r.id}" type="button" ${spends(r.id) && !left ? "disabled" : ""}><span>${esc(r.title)}${r.unlock ? ' <b class="new">new</b>' : ""}</span><small>${spends(r.id) ? "names are gone for good" : "a name counts once per round"}</small><small>max ${maxFor(r.id, h.used)} yds${firstOnly(r.id) && firstRowOf(me.player, r.id) ? " · replays are practice" : ""}</small></button>`).join("")}</div>
+        <div class="picks">${openRounds().map((r, i) => pickBtn(r, i, h, left)).join("")}</div>
+        ${olderRounds().length ? `<details class="older"><summary>Older stat sheets (${olderRounds().length})</summary><div class="picks">${olderRounds().map((r) => pickBtn(r, 1, h, left, true)).join("")}</div></details>` : ""}
         <div class="row"><button class="linkish" id="out" type="button">not ${esc(me.player)}? sign out</button></div>
       </div>`);
     const first = stage.querySelector("[data-set]"); if (first) first.focus();
@@ -518,9 +519,11 @@
   // played on them still score against their original prompts).
   const unlocked = () => ROUNDS.filter((r) => !r.unlock || dayIndex(dayKey) >= dayIndex(r.unlock));
   const openRounds = () => unlocked().filter((r) => !r.retired);
+  // Every older sheet stays playable any day (Neal, 12/14), newest first, below today's picks.
+  const olderRounds = () => unlocked().filter((r) => r.retired).reverse();
+  const pickBtn = (r, i, h, left, old) => `<button class="btn pick${i ? " ghost" : ""}" data-set="${r.id}" type="button" ${spends(r.id) && !left ? "disabled" : ""}><span>${esc(r.title)}${r.unlock && !old ? ' <b class="new">new</b>' : ""}</span><small>${spends(r.id) ? "names are gone for good" : "a name counts once per round"}</small><small>max ${maxFor(r.id, h.used)} yds${firstOnly(r.id) && firstRowOf(me.player, r.id) ? " · replays are practice" : ""}</small></button>`;
   // Opens a round of the chosen type on the server (or picks up one left open), then plays it.
   async function startRound(btn, set = "classes") {
-    if (setOf(set).retired) return home();
     if (practice) return play([], 0, set);
     if (btn) btn.disabled = true;
     // iOS only raises the keyboard for focus() inside the tap itself, so hold it with a stand-in box.
@@ -922,7 +925,7 @@
         }).join("")}</ul></details>
         ${res.some(appealable) ? `<p class="hint">You get one appeal a day. ${esc(window.APPEAL_WHO)} ranks it and your score updates.</p>` : ""}
         <div class="row">
-          ${!R.retired && (left || !spends(round.set)) ? `<button class="btn" id="again" type="button">another ${esc(R.title.toLowerCase())}</button>` : ""}
+          ${(left || !spends(round.set)) ? `<button class="btn" id="again" type="button">another ${esc(R.title.toLowerCase())}</button>` : ""}
           <button class="btn ghost" id="rounds" type="button">pick a round</button>
           <button class="btn ghost" id="share" type="button">share</button>
           <button class="btn ghost" id="lb" type="button">leaderboard</button>
